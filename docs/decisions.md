@@ -57,3 +57,8 @@ Newest at the bottom. What was chosen, and why.
 - The tests now fail if a queued idea's window has passed (Dan's time zone). Backlog misses stay as `STATUS.md` warnings so they don't block unrelated work.
 - `docs/backlog-seed.md` deleted; its items are Issues #1-#7.
 - Not done: a `window_start` for Saint Nicholas (mid-Nov 2027) to stop it airing early. Decide when it rejoins the queue.
+
+## 2026-12-11: Audience fit for the backlog (Issue #16)
+- Researcher rated all 24 unrated backlog/hold ideas (no vidIQ); Dan approved: 5 high, 12 medium, 7 low. Suggested lanes saved where missing.
+- High: Evangelicals in American Politics, The Whiskey Wars, Jeffrey Dahmer's Fate, Ruby Bridges, Louis Zamperini. None is Pulpit & Scandal, which helps the queue's lane balance.
+- Dan approved a vidIQ proof check on the 5 highs (~50-75 credits).

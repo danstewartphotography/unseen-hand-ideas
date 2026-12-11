@@ -2,7 +2,8 @@
 title: "Van Gogh, the Failed Preacher"
 status: "backlog"
 framework: "unassigned"
-audience_fit: "unrated"
+audience_fit: "low"
+lane: "Famous Faith"
 proof: "moderate"
 window_end: null
 drive: null

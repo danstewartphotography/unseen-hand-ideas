@@ -2,7 +2,8 @@
 title: "Evangelicals in American Politics"
 status: "backlog"
 framework: "unassigned"
-audience_fit: "unrated"
+audience_fit: "high"
+lane: "Faith & Power"
 proof: "unchecked"
 window_end: null
 drive: null

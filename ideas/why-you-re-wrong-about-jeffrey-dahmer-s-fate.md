@@ -2,7 +2,8 @@
 title: "Why You're Wrong About Jeffrey Dahmer's Fate"
 status: "backlog"
 framework: "unassigned"
-audience_fit: "unrated"
+audience_fit: "high"
+lane: "Famous Faith"
 proof: "moderate"
 window_end: null
 drive: "https://drive.google.com/drive/folders/1LOt16ybPnPi6krgyyrrZ_Sopbew6HNQY"
