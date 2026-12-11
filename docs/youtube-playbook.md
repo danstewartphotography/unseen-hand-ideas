@@ -38,6 +38,14 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **One script document per video:** thumbnail and title ideas, YouTube's ad-friendliness checklist (answered honestly), sources and clip links, outline, then the script.
 - **Follow the evidence to its verdict.** Same scrutiny for every source, but no false balance: when the facts clearly favor one side, say so. Personality is welcome; feelings never outweigh facts.
 
+## Making the thumbnail
+- **Use the `model-matched-thumbnails` skill**, with Claude as the designer. Start once the title and script are locked. It replaces `thumbnail-brief-builder` whenever Claude makes the finished images.
+- **Steps:** find about 12 proven outlier thumbnails from other topics and look at each one, narrow to 6, build one thumbnail per model on one real photo, check each against its model, then pick 1 to 3 finals from the numbers for Dan to approve.
+- **Copy the model's layout, color grade, text boxes and arrows.** Use the channel's own typeface if it has one.
+- **One real photo per thumbnail**, with text and shading on top. No pasting cutouts onto other photos, no AI images unless Dan approves it for that video, and never an AI fake of a real person. Credit every CC-licensed photo in the description.
+- **Save finals to the video's Drive "Thumbnails" folder.** Never trash or move Drive files without asking Dan.
+- **A/B test the finals** with YouTube's Test & Compare from upload, and let YouTube pick the winner. Judge by the benchmarks below after 72 hours.
+
 ## Editing
 - **Clean audio beats fancy editing.** No wind, hum or background noise.
 - **Copy the editing style of a proven channel in your niche.** For history: slow zooms on classic paintings and photos with dramatic music.

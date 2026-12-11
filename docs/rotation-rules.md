@@ -36,9 +36,10 @@ Don't use the same structure on two videos in a row.
 - **Calls to action (rotate):** a comment question about the verdict · "Who should we cover next?" · a pointer to a related video · an invitation to check the sources. No subscribe boilerplate. One per video, right after the hook or midway, with a reason to act.
 
 ## 4. Thumbnails
+- **Made with the `model-matched-thumbnails` skill** (see `docs/youtube-playbook.md`). Copy each model's look, but keep our one typeface.
 - **One typeface** as the channel signature. Rotate everything else.
 - **Text color:** never the same main color twice in a row. Add yellow, cream, black-on-light to the past white and red.
-- **Main subject:** rotate person · place · object · document · archival photo. Use a face when the script is about a specific person or a famous person comes up in it.
+- **Main subject:** rotate person · place · object · document · archival photo. Use a face when the script is about a specific person or a famous person comes up in it. Faces are real archival photos, never AI. For subjects before photography (about 1850), a museum scan of a painting, engraving or manuscript counts as the real photo.
 - **Shot:** alternate close-up and wide.
 - **Model thumbnail:** never the same reference on two videos in a row.
 - **Text:** 2–4 words, never repeating a title word (even if the model thumbnail does), adding a fact paid off in the first 45 seconds.

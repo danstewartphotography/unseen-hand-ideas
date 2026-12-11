@@ -106,3 +106,7 @@ Newest at the bottom. What was chosen, and why.
 ## 2026-12-11: Thumbnails and money (Skool Step #6)
 - Dan: no paid thumbnail designer. Thumbnails are made with Claude or another AI tool.
 - Affiliates and sponsors aren't started yet. The course notes are kept as reference in `docs/monetization-notes.md` until Dan is ready.
+
+## 2026-12-11: Thumbnail workflow (model-matched-thumbnails skill)
+- Dan: add the `model-matched-thumbnails` skill as the thumbnail step for every channel. It replaces `thumbnail-brief-builder` when Claude makes the finished images.
+- Fitted to our rules: keep the channel's one typeface; real photo by default, AI only when Dan approves it for that video, never an AI fake of a real person; pre-photo subjects use museum scans; losing thumbnails are never trashed in Drive without asking; success is judged by the playbook benchmarks (4% CTR passes, 5% is a hit), not the skill's 4.5% default.
