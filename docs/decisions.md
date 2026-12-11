@@ -52,3 +52,8 @@ Newest at the bottom. What was chosen, and why.
 
 ## 2026-12-11: Lane balance in the 7-video queue
 - 4 of 7 queued are Pulpit & Scandal. Dan chose to leave it: new ideas will be slotted in between them. The existing 3-in-10 lane test catches it automatically once the queue reaches 10, so no test change.
+
+## 2026-12-11: Missed date windows in the gate (Issue #8)
+- The tests now fail if a queued idea's window has passed (Dan's time zone). Backlog misses stay as `STATUS.md` warnings so they don't block unrelated work.
+- `docs/backlog-seed.md` deleted; its items are Issues #1-#7.
+- Not done: a `window_start` for Saint Nicholas (mid-Nov 2027) to stop it airing early. Decide when it rejoins the queue.
