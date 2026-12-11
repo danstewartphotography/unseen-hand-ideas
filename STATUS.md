@@ -24,6 +24,8 @@ _Generated 2026-12-11 from the files in `ideas/`. Don't edit by hand; run `npm r
 
 | Idea | Status | Proof |
 |---|---|---|
+| Evangelicals in American Politics | backlog | strong |
+| The Whiskey Wars | backlog | strong |
 | America's Absence From the Bible Is Worse Than You Thought | backlog | moderate |
 | How A Christmas Carol Reinvented Christmas | backlog | moderate |
 | Russell Brand's Conversion | hold | moderate |
@@ -36,11 +38,11 @@ _Generated 2026-12-11 from the files in `ideas/`. Don't edit by hand; run `npm r
 | How Elvis Won Three Grammys Without a Rock Song | backlog | weak |
 | Louis Zamperini | backlog | weak |
 | Oral Roberts Needed $8M. A Dog Track Owner Gave $1.3M | backlog | weak |
+| Ruby Bridges | backlog | weak |
 | The Church Put a Dead Pope on Trial | backlog | weak |
 | Why Harriet Tubman Saw Visions After an Overseer's Blow | backlog | weak |
 | A Catholic Priest Came Up With the Big Bang | backlog | unchecked |
 | Daddy Yankee | backlog | unchecked |
-| Evangelicals in American Politics | backlog | unchecked |
 | Harvard Is Worse Than You Thought | backlog | unchecked |
 | Henry VIII Defended the Church. Then He Broke With Rome. | backlog | unchecked |
 | How a King Ended Up Whipped at Thomas Becket's Tomb | backlog | unchecked |
@@ -48,7 +50,6 @@ _Generated 2026-12-11 from the files in `ideas/`. Don't edit by hand; run `npm r
 | Kanye West (Ye) | backlog | unchecked |
 | Kendrick Lamar | backlog | unchecked |
 | Rick Rescorla | backlog | unchecked |
-| Ruby Bridges | backlog | unchecked |
 | Savonarola: Burned in the Square Where He Held His Bonfire | backlog | unchecked |
 | Shia LaBeouf | backlog | unchecked |
 | The Giants of Genesis | backlog | unchecked |
@@ -56,7 +57,6 @@ _Generated 2026-12-11 from the files in `ideas/`. Don't edit by hand; run `npm r
 | The Hidden Architecture of Washington D.C. | backlog | unchecked |
 | The Saudi "Tower of Babel" | backlog | unchecked |
 | The Story Behind "This Is My Father's World" | backlog | unchecked |
-| The Whiskey Wars | backlog | unchecked |
 | Was Joan of Arc a Heretic or a Saint? | backlog | unchecked |
 | Why Charles Spurgeon Almost Quit Preaching at 22 | backlog | unchecked |
 | William Tyndale | backlog | unchecked |
