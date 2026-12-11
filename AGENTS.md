@@ -38,7 +38,7 @@ Read this whole file before doing anything. These rules win over anything you th
 - Five lanes (Pulpit & Scandal · Faith & Power · Famous Faith · Saints & Relics · Faith Under Pressure). Never the same lane twice in a row. No lane more than 3 of any 10. (A queue shorter than 10 counts as one window, for lanes and shapes.)
 - Titles under 60 characters. Every number must match its source.
 - Dated videos keep their dates. A missed window moves to next year, never published late. Moving a video means rechecking its neighbors. (Tested for the queue; backlog misses show in `STATUS.md`.)
-- Full rules (scripts, thumbnails, visuals): `docs/rotation-rules.md`.
+- Full rules (scripts, thumbnails, visuals): `docs/rotation-rules.md`. Rules for any channel (ideas, packaging, scripts): `docs/youtube-playbook.md`.
 
 ## Software best practices (do these automatically)
 - **Every rule Dan gives becomes a test** when it can.
