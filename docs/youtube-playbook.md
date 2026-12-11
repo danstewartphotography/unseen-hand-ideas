@@ -38,10 +38,20 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **One script document per video:** thumbnail and title ideas, YouTube's ad-friendliness checklist (answered honestly), sources and clip links, outline, then the script.
 - **Follow the evidence to its verdict.** Same scrutiny for every source, but no false balance: when the facts clearly favor one side, say so. Personality is welcome; feelings never outweigh facts.
 
+## Making the thumbnail
+- **Use the `model-matched-thumbnails` skill**, with Claude as the designer. Start once the title and script are locked. It replaces `thumbnail-brief-builder` whenever Claude makes the finished images.
+- **Steps:** find about 12 proven outlier thumbnails and look at each one, narrow to 6, build one thumbnail per model on one photo, check each against its model, then pick 1 to 3 finals from the numbers for Dan to approve.
+- **Where models come from:** our niche or close ones first, so viewers know what to expect. Crossing into other niches is fine when the format clearly carries over (a person documentary can borrow a news or true-crime look, not a food one).
+- **Copy the model's look exactly:** layout, font, color grade, text boxes and arrows. Only the subject changes.
+- **Real people get real photos.** If the video is about a real person, use a real photo of them, never an AI version. Credit every CC-licensed photo in the description.
+- **AI images are fine for made-up people and scenes** when no real photo fits, as long as they look real. Nothing that obviously looks AI-made.
+- **Save finals to the video's Drive "Thumbnails" folder** and delete the unused versions.
+- **A/B test the finals** with YouTube's Test & Compare from upload, and let YouTube pick the winner. Judge by the benchmarks below after 72 hours.
+
 ## Editing
 - **Clean audio beats fancy editing.** No wind, hum or background noise.
 - **Copy the editing style of a proven channel in your niche.** For history: slow zooms on classic paintings and photos with dramatic music.
-- **No AI video or AI photos in the video** unless Dan asks for it. AI on thumbnails is decided case by case.
+- **No AI video or AI photos in the video** unless Dan asks for it. AI on thumbnails follows "Making the thumbnail" above.
 - **On-screen text: a few key words only** (e.g. just "200,000").
 - **Music matches each section's mood** (mystery, suspense, dark). Use Dan's Epidemic Sound subscription.
 - **Point the viewer's eye** with circles or highlights. Show real images early.

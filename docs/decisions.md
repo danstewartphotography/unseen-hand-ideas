@@ -106,3 +106,13 @@ Newest at the bottom. What was chosen, and why.
 ## 2026-12-11: Thumbnails and money (Skool Step #6)
 - Dan: no paid thumbnail designer. Thumbnails are made with Claude or another AI tool.
 - Affiliates and sponsors aren't started yet. The course notes are kept as reference in `docs/monetization-notes.md` until Dan is ready.
+
+## 2026-12-11: Thumbnail workflow (model-matched-thumbnails skill)
+- Dan: add the `model-matched-thumbnails` skill as the thumbnail step for every channel. It replaces `thumbnail-brief-builder` when Claude makes the finished images.
+- Dan's calls where the skill and our rules differed:
+  1. Font: use each model's font. This replaces "one typeface as the channel signature".
+  2. AI: real people always get a real photo. AI is fine for made-up people or scenes if they look real, never obviously AI-made.
+  3. Models: our niche or close ones first; other niches are fine when the format carries over.
+  4. Unused thumbnail versions in Drive can be deleted (exception added to guardrail 6).
+  5. Success is judged by the playbook benchmarks (4% CTR passes, 5% is a hit), not the skill's 4.5% default.
+- Pre-photo subjects: a museum scan of a painting, engraving or manuscript counts as the real photo.

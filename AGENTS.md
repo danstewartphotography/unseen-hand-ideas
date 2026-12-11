@@ -20,7 +20,7 @@ Read this whole file before doing anything. These rules win over anything you th
 3. **Videos, thumbnails and other media stay in Google Drive.** Never put them in GitHub. Each idea links to its Drive folder.
 4. **No new paid services or accounts** without asking Dan first.
 5. **No personal email.** Never connect to or read dan@danstewartphotography.com, dan@danstewart.co or stewa1dt@gmail.com.
-6. **Don't move, rename or delete anything in Google Drive** without asking.
+6. **Don't move, rename or delete anything in Google Drive** without asking. Exception: unused thumbnail versions Claude made can be deleted.
 7. **If a screen or app is ever built on top of this repo:** use the Untitled UI design system, and build it as a **separate repo** that only reads this one.
 8. **One task at a time.** Finish, test and show one piece before starting the next.
 
