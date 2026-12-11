@@ -9,6 +9,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Exact-title check.** Search the exact title on YouTube before committing. If a big video already uses it, rewrite the title or drop the idea. A small, low-view match is fine.
 - **Proven packaging first.** It's fine to start from a title and thumbnail that already worked and brainstorm many topics that fit it. Keep only titles that read naturally and fit the pattern's logic, and still follow the channel's rotation rules, unless the pattern runs as a proven series (see Packaging).
 - **Brainstorm with vidIQ and Claude; write scripts with Claude.** Not other AI tools.
+- **Thumbnails are made with Claude or another AI tool**, never a paid designer.
 - **Find ideas outside YouTube:** books, documentaries, articles, news specials, films. A topic another channel proved is fair game, but do your own research and find your own angle. Never reuse their script; only short clips.
 - **Current events:** publish fast, or make an evergreen history version with a nod to today at the end.
 - **You don't need to be an expert.** Being one step ahead of the viewer is enough; check every fact anyway.
@@ -59,3 +60,6 @@ General rules Dan approved from his course and testing. They apply to **every ch
 
 ## Optional growth tactic
 - **Positive video about a living, famous person with a big following**, then send them a short message with the link. A share can kick-start a new channel. Never frame it as negative clickbait. (Rarely fits The Unseen Hand, since most subjects have died.)
+
+## Money
+- Not started yet. Notes for later: `docs/monetization-notes.md`.
