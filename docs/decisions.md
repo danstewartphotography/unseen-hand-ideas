@@ -94,3 +94,7 @@ Newest at the bottom. What was chosen, and why.
   4. Scripts are written with Claude.
   5. Benchmarks: 4% CTR passes, 5% is a hit; retention 40%+; 60%+ still watching at 30 seconds. These replace the old 5% check after video 23.
 - Not decided: whether the rest of the coach's new advice becomes permanent playbook rules.
+
+## 2026-12-11: Script and voiceover rules from Skool Step #3
+- Dan approved for every channel (playbook): four proven hook types, show don't tell, simple words, a cliffhanger at the end of each section, credibility clips under about 10 seconds each, one call to action after the hook or midway, 8 to 16 minutes, voiceover delivery tips, how to brief AI for scripts, one script document per video.
+- The Unseen Hand: the four hook types are allowed alongside our openers, and the call-to-action placement applies.

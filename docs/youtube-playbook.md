@@ -25,6 +25,16 @@ General rules Dan approved from his course and testing. They apply to **every ch
 ## Scripts
 - **Aim for 90% entertainment, 10% teaching.** Story first. This never loosens the channel's fact and sourcing rules.
 - **Open with what viewers haven't heard**, not the part of the story they already know.
+- **Hooks: use one of four proven types:** minute by minute, climax first, controversial hot take, or how it happened.
+- **Show, don't tell.** Open on the most striking image or fact ("This is a..."), never a broad overview.
+- **Simple words.** Write so a child could follow it; explain any hard word right after using it.
+- **Cliffhangers.** End every section with a line that makes the viewer need the next one.
+- **Clips add credibility.** Use news or documentary clips that back up a claim. Keep any single clip under about 10 seconds on screen (cover longer ones with other footage) and credit the source if you lean on it.
+- **One call to action**, with a reason (such as teasing the next video), placed right after the hook or midway, not at the end.
+- **Length:** aim for 8 to 16 minutes.
+- **Voiceover:** speed up through lists, slow down for the key line, vary how sentences end, and mark the words to stress in the script.
+- **Writing with AI:** give it the opening fact, what the middle covers and how it ends. Never just "write a video about X."
+- **One script document per video:** thumbnail and title ideas, YouTube's ad-friendliness checklist (answered honestly), sources and clip links, outline, then the script.
 - **Follow the evidence to its verdict.** Same scrutiny for every source, but no false balance: when the facts clearly favor one side, say so. Personality is welcome; feelings never outweigh facts.
 
 ## After launch: benchmarks
