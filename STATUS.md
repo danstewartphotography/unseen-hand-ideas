@@ -2,7 +2,7 @@
 
 _Generated 2026-12-11 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
 
-**20** published · **7** in the queue · **35** in backlog · **1** on hold · **9** skipped
+**20** published · **9** in the queue · **33** in backlog · **1** on hold · **9** skipped
 
 ## Needs Dan's attention
 
@@ -12,20 +12,21 @@ _Generated 2026-12-11 from the files in `ideas/`. Don't edit by hand; run `npm r
 
 | # | Title | Lane | Shape | Proof | Window |
 |---|---|---|---|---|---|
-| 23 | Aimee Semple McPherson: Presumed Dead for 36 Days | Pulpit & Scandal | A | moderate | any time |
-| 24 | Why the FBI Mailed Martin Luther King Jr. a Tape | Faith & Power | F | moderate | by 2027-01-18 |
-| 25 | Did Kathryn Kuhlman Heal Anyone? A Surgeon Checked. | Pulpit & Scandal | D | moderate | any time |
-| 26 | Bob Dylan's Fans Booed Him for Singing About Jesus | Famous Faith | B | strong | any time |
-| 27 | Jimmy Swaggart: Exposed by the Preacher He Exposed | Pulpit & Scandal | A | moderate | any time |
-| 28 | What Did Mother Teresa's Secret Letters Say? | Faith Under Pressure | D | moderate | any time |
-| 29 | Billy Sunday Left Pro Baseball. Then He Drew Millions. | Pulpit & Scandal | C | moderate | 2027-03-20 to 2027-03-31 |
+| 23 | Why the FBI Mailed Martin Luther King Jr. a Tape | Faith & Power | F | moderate | by 2027-01-18 |
+| 24 | Did Kathryn Kuhlman Heal Anyone? A Surgeon Checked. | Pulpit & Scandal | D | moderate | any time |
+| 25 | Bob Dylan's Fans Booed Him for Singing About Jesus | Famous Faith | B | strong | any time |
+| 26 | Jimmy Swaggart: Exposed by the Preacher He Exposed | Pulpit & Scandal | A | moderate | any time |
+| 27 | Why You're Wrong About Jeffrey Dahmer's Fate | Famous Faith | F | moderate | any time |
+| 28 | They Stayed Out of Politics. Then Came 1979. | Faith & Power | C | strong | any time |
+| 29 | What Did Mother Teresa's Secret Letters Say? | Faith Under Pressure | D | moderate | any time |
+| 30 | Why It's Still a Crime to Make Whiskey at Home | Faith & Power | F | strong | any time |
+| 31 | Billy Sunday Left Pro Baseball. Then He Drew Millions. | Pulpit & Scandal | C | moderate | 2027-03-20 to 2027-03-31 |
 
 ## Backlog (best proof first)
 
 | Idea | Status | Proof |
 |---|---|---|
-| Evangelicals in American Politics | backlog | strong |
-| The Whiskey Wars | backlog | strong |
+| Aimee Semple McPherson: Presumed Dead for 36 Days | backlog | moderate |
 | America's Absence From the Bible Is Worse Than You Thought | backlog | moderate |
 | How A Christmas Carol Reinvented Christmas | backlog | moderate |
 | Russell Brand's Conversion | hold | moderate |
@@ -33,7 +34,6 @@ _Generated 2026-12-11 from the files in `ideas/`. Don't edit by hand; run `npm r
 | Saint Patrick: Kidnapped at 16 and Enslaved in Ireland | backlog | moderate |
 | St. Augustine: The Sinner Who Shaped the West | backlog | moderate |
 | Van Gogh, the Failed Preacher | backlog | moderate |
-| Why You're Wrong About Jeffrey Dahmer's Fate | backlog | moderate |
 | How Elisabeth Elliot Moved In With Her Husband's Killers | backlog | weak |
 | How Elvis Won Three Grammys Without a Rock Song | backlog | weak |
 | Louis Zamperini | backlog | weak |

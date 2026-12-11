@@ -1,7 +1,6 @@
 ---
 title: "Aimee Semple McPherson: Presumed Dead for 36 Days"
-status: "queued"
-queue: 23
+status: "backlog"
 lane: "Pulpit & Scandal"
 shape: "A"
 framework: "The Fallen"

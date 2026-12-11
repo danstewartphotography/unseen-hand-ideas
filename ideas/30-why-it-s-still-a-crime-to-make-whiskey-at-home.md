@@ -1,7 +1,9 @@
 ---
-title: "The Whiskey Wars"
-status: "backlog"
-framework: "unassigned"
+title: "Why It's Still a Crime to Make Whiskey at Home"
+status: "queued"
+queue: 30
+framework: "The Faithful"
+shape: "F"
 audience_fit: "high"
 lane: "Faith & Power"
 proof: "strong"
@@ -9,7 +11,9 @@ window_end: null
 drive: null
 ---
 
-# The Whiskey Wars
+# Why It's Still a Crime to Make Whiskey at Home
+
+Topic: The Whiskey Wars. Recheck the title at publish time: appeals court struck down the home-distilling ban Apr 2026; Supreme Court ruling expected by June 2027.
 
 ## Proof
 

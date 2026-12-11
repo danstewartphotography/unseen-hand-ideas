@@ -62,3 +62,10 @@ Newest at the bottom. What was chosen, and why.
 - Researcher rated all 24 unrated backlog/hold ideas (no vidIQ); Dan approved: 5 high, 12 medium, 7 low. Suggested lanes saved where missing.
 - High: Evangelicals in American Politics, The Whiskey Wars, Jeffrey Dahmer's Fate, Ruby Bridges, Louis Zamperini. None is Pulpit & Scandal, which helps the queue's lane balance.
 - Dan approved a vidIQ proof check on the 5 highs (~50-75 credits).
+
+## 2026-12-11: Queue refilled to 9 (Issue #16)
+- vidIQ on the 5 high-fit backlog ideas (14 searches, 70 credits): Evangelicals in politics strong, Whiskey Wars strong, Dahmer moderate, Ruby Bridges weak (big numbers were all kids' content), Zamperini weak.
+- Dan approved adding the 3 that passed and moving McPherson to the backlog. With her in, 10 videos would hold 4 Pulpit & Scandal and no order passes the lane cap.
+- New order (queue 23-31): MLK/FBI, Kuhlman, Dylan, Swaggart, Dahmer, Evangelicals ("They Stayed Out of Politics. Then Came 1979."), Mother Teresa, Whiskey Wars ("Why It's Still a Crime to Make Whiskey at Home"), Billy Sunday.
+- Labels applied as the Researcher proposed: Evangelicals and Whiskey Wars The Faithful, Dahmer The Fallen.
+- Dates assume MLK airs by Jan 18 (first slot) and Billy Sunday lands in late March (last slot); no cadence is recorded.

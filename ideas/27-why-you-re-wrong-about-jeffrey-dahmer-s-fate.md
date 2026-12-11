@@ -1,7 +1,9 @@
 ---
 title: "Why You're Wrong About Jeffrey Dahmer's Fate"
-status: "backlog"
-framework: "unassigned"
+status: "queued"
+queue: 27
+framework: "The Fallen"
+shape: "F"
 audience_fit: "high"
 lane: "Famous Faith"
 proof: "moderate"

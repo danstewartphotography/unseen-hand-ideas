@@ -1,7 +1,9 @@
 ---
-title: "Evangelicals in American Politics"
-status: "backlog"
-framework: "unassigned"
+title: "They Stayed Out of Politics. Then Came 1979."
+status: "queued"
+queue: 28
+framework: "The Faithful"
+shape: "C"
 audience_fit: "high"
 lane: "Faith & Power"
 proof: "strong"
@@ -9,7 +11,9 @@ window_end: null
 drive: null
 ---
 
-# Evangelicals in American Politics
+# They Stayed Out of Politics. Then Came 1979.
+
+Topic: Evangelicals in American Politics. Keep strictly non-partisan. Moral Majority founded June 1979.
 
 ## Proof
 

@@ -1,7 +1,7 @@
 ---
 title: "Bob Dylan's Fans Booed Him for Singing About Jesus"
 status: "queued"
-queue: 26
+queue: 25
 lane: "Famous Faith"
 shape: "B"
 framework: "The Faithful"
