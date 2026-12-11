@@ -1,6 +1,6 @@
 # Packaging & script rotation rules
 
-Copied from the Google Doc "~ Packaging & Script Rotation Rules" (approved Nov 27, 2026). These keep every upload clearly different from the last, so the channel never looks templated. YouTube asks that each video's substance be "materially varied." It does not require a face or a host.
+Copied from the Google Doc "~ Packaging & Script Rotation Rules" (approved Nov 27, 2026). These keep every upload clearly different from the last, so the channel never looks templated (except a proven series, section 1). YouTube asks that each video's substance be "materially varied." It does not require a face or a host.
 
 Rules marked **[tested]** are enforced by `src/rules.test.ts`.
 
@@ -18,7 +18,7 @@ Rules marked **[tested]** are enforced by `src/rules.test.ts`.
 - No shape takes more than 3 of any 10 titles. **[tested]**
 - Under 60 characters. **[tested]** Every number must match its source.
 - The first 45 seconds must pay off the title's promise, and the rest of the video must keep it.
-- Ideas brainstormed from one proven title pattern still obey the shape rotation above, so spread them out, unless that pattern has already won on this channel's numbers. Then it may run as a series: give those ideas the same `series:` name and the shape checks skip repeats within that series. **[tested]** General idea and packaging rules for every channel: `docs/youtube-playbook.md`.
+- Ideas brainstormed from one proven title pattern still obey the shape rotation above, so spread them out, unless that pattern has already won on real numbers. Then it may run as a series: give those ideas the same `series:` name and the shape checks skip repeats within that series. **[tested]** General idea and packaging rules for every channel: `docs/youtube-playbook.md`.
 
 ## 2. Script structures: rotate four
 1. **Climax first:** open on the turning point, then tell the story in order back up to it.

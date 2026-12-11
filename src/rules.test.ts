@@ -40,6 +40,9 @@ describe("the rules themselves work", () => {
         expect(checkShapeRepeat([s(1, "a"), s(2, "b"), s(3, "a")])).toHaveLength(0);
         expect(checkShapeCap([1, 2, 3, 4, 5].map((n) => s(n, n % 2 ? "a" : "b")))).toHaveLength(0);
         expect(checkShapeRepeat([s(1, "a"), q(2, "F", "b")])).toHaveLength(1);
+        // a series counts once toward the cap: 3 ordinary F titles + a series of F is 4 F's
+        const mixed = [q(1, "F", "a"), s(2, "b"), q(3, "A", "a"), s(4, "b"), q(5, "F", "a"), q(6, "B", "b"), q(7, "F", "a")];
+        expect(checkShapeCap(mixed)).toHaveLength(1);
     });
     it("catches a queued idea with no framework label", () => {
         expect(checkFrameworkLabel([q(1, "A", "x")])).toHaveLength(1);

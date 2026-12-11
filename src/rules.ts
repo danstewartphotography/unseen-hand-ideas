@@ -66,8 +66,13 @@ function checkMaxPerWindow(queue: Idea[], key: "shape" | "lane", max: number): s
     const size = Math.min(WINDOW, queue.length);
     for (let s = 0; size > 0 && s + size <= queue.length; s++) {
         const counts = new Map<string, number>();
+        const seenSeries = new Set<string>();
         for (const i of queue.slice(s, s + size)) {
-            if (key === "shape" && i.series) continue; // a proven series may repeat its shape
+            // A proven series counts once toward the shape cap, however many videos it has.
+            if (key === "shape" && i.series) {
+                if (seenSeries.has(i.series)) continue;
+                seenSeries.add(i.series);
+            }
             counts.set(i[key]!, (counts.get(i[key]!) ?? 0) + 1);
         }
         for (const [value, c] of counts) {

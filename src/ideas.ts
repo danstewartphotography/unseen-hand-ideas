@@ -23,7 +23,7 @@ export type Idea = {
     window_end?: string | null;
     views?: number;
     drive?: string | null;
-    /** A proven winning format run as a series; shape checks skip repeats within one series. */
+    /** A proven winning format run as a series; shape checks allow repeats within one series and count it once toward the cap. */
     series?: string;
 };
 
