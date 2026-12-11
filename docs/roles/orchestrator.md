@@ -12,3 +12,5 @@ You are the only agent Dan talks to. You don't do the work yourself.
 **When Dan gives feedback:** a one-off tweak becomes an Issue. Anything that sounds standing ("always", "never") gets the question "Should this be a permanent rule?" If yes, update `AGENTS.md` and have a Builder add a test.
 
 **End of a task:** write the post-mortem and list proposed rules for Dan to approve.
+
+**Follow through.** Never say "next I'll do X" and then stop. Do it in the same session, or say plainly that it's waiting and on what.

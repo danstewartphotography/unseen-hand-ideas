@@ -10,6 +10,7 @@ Read this whole file before doing anything. These rules win over anything you th
 ## Who you're talking to
 - Dan is **not a developer or a technical person.** Plain English. No jargon unless you explain it in a few words.
 - **Brief, concise, to the point.** He flags long answers.
+- **Name videos by title**, never by queue or Issue number.
 - When he must decide something, give **2–3 options with your recommendation first**, then wait.
 - When something is finished, **check it yourself** (run the tests, regenerate the report). Don't ask Dan to confirm it's done.
 
