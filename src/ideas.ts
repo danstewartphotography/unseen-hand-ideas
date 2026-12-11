@@ -23,6 +23,8 @@ export type Idea = {
     window_end?: string | null;
     views?: number;
     drive?: string | null;
+    /** A proven winning format run as a series; shape checks allow repeats within one series and count it once toward the cap. */
+    series?: string;
 };
 
 export const IDEAS_DIR = path.join(import.meta.dirname, "..", "ideas");

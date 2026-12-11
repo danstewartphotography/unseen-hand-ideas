@@ -48,7 +48,7 @@ export function checkShapeRepeat(queue: Idea[]): string[] {
     const problems: string[] = [];
     queue.forEach((i, n) => {
         for (const prev of queue.slice(Math.max(0, n - 2), n)) {
-            if (prev.shape === i.shape) problems.push(`#${i.queue} uses title shape ${i.shape}, same as #${prev.queue}`);
+            if (prev.shape === i.shape && !(i.series && prev.series === i.series)) problems.push(`#${i.queue} uses title shape ${i.shape}, same as #${prev.queue}`);
         }
     });
     return problems;
@@ -66,7 +66,15 @@ function checkMaxPerWindow(queue: Idea[], key: "shape" | "lane", max: number): s
     const size = Math.min(WINDOW, queue.length);
     for (let s = 0; size > 0 && s + size <= queue.length; s++) {
         const counts = new Map<string, number>();
-        for (const i of queue.slice(s, s + size)) counts.set(i[key]!, (counts.get(i[key]!) ?? 0) + 1);
+        const seenSeries = new Set<string>();
+        for (const i of queue.slice(s, s + size)) {
+            // A proven series counts once toward the shape cap, however many videos it has.
+            if (key === "shape" && i.series) {
+                if (seenSeries.has(i.series)) continue;
+                seenSeries.add(i.series);
+            }
+            counts.set(i[key]!, (counts.get(i[key]!) ?? 0) + 1);
+        }
         for (const [value, c] of counts) {
             if (c > max) problems.add(`${key} "${value}" is used ${c} times in #${queue[s].queue}-#${queue[s + size - 1].queue} (max ${max} per ${WINDOW})`);
         }
