@@ -1,7 +1,6 @@
 ---
 title: "How Elisabeth Elliot Moved In With Her Husband's Killers"
-status: "queued"
-queue: 32
+status: "backlog"
 lane: "Faith Under Pressure"
 shape: "E"
 framework: "The Faithful"

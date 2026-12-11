@@ -1,7 +1,6 @@
 ---
 title: "How a King Ended Up Whipped at Thomas Becket's Tomb"
-status: "queued"
-queue: 39
+status: "backlog"
 lane: "Faith & Power"
 shape: "E"
 framework: "The Faithful"

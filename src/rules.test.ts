@@ -9,6 +9,7 @@ import {
     checkLaneCap,
     checkLaneRepeat,
     checkMissedWindows,
+    checkQueueQuality,
     checkShapeCap,
     checkShapeRepeat,
     checkTitleLength,
@@ -42,6 +43,13 @@ describe("the rules themselves work", () => {
         expect(checkAudienceFit([q(1, "A", "x")])).toHaveLength(1);
         expect(checkAudienceFit([{ ...q(1, "A", "x"), audience_fit: "low" }])).toHaveLength(0);
     });
+    it("catches a queued idea with low fit or weak/unchecked proof", () => {
+        const good = { ...q(1, "A", "x"), audience_fit: "medium", proof: "moderate" } as Idea;
+        expect(checkQueueQuality([good])).toHaveLength(0);
+        expect(checkQueueQuality([{ ...good, audience_fit: "low" } as Idea])).toHaveLength(1);
+        expect(checkQueueQuality([{ ...good, proof: "weak" } as Idea])).toHaveLength(1);
+        expect(checkQueueQuality([{ ...good, proof: "unchecked" } as Idea])).toHaveLength(1);
+    });
     it("catches a missed date window", () => {
         expect(checkMissedWindows([{ ...q(1, "A", "x"), window_end: "2026-12-06" }], "2026-12-10")).toHaveLength(1);
     });
@@ -60,4 +68,5 @@ describe("Dan's actual idea bank follows the rules", () => {
     it("no lane more than 3 of any 10", () => expect(checkLaneCap(queue)).toEqual([]));
     it("every queued idea has a framework label", () => expect(checkFrameworkLabel(queue)).toEqual([]));
     it("every queued idea has an audience-fit rating", () => expect(checkAudienceFit(queue)).toEqual([]));
+    it("no queued idea has low fit or weak/unchecked proof", () => expect(checkQueueQuality(queue)).toEqual([]));
 });

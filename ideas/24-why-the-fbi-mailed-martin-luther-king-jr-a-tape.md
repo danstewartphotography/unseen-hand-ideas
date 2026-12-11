@@ -1,7 +1,7 @@
 ---
 title: "Why the FBI Mailed Martin Luther King Jr. a Tape"
 status: "queued"
-queue: 28
+queue: 24
 lane: "Faith & Power"
 shape: "F"
 framework: "The Faithful"

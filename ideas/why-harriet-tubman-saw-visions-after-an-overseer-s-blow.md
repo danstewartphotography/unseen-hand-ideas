@@ -1,7 +1,6 @@
 ---
 title: "Why Harriet Tubman Saw Visions After an Overseer's Blow"
-status: "queued"
-queue: 34
+status: "backlog"
 lane: "Faith & Power"
 shape: "F"
 framework: "The Faithful"

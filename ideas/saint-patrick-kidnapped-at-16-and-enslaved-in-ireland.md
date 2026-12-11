@@ -1,7 +1,6 @@
 ---
 title: "Saint Patrick: Kidnapped at 16 and Enslaved in Ireland"
-status: "queued"
-queue: 35
+status: "backlog"
 lane: "Saints & Relics"
 shape: "A"
 framework: "The Faithful"

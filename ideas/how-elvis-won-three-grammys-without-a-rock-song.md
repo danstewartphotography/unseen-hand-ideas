@@ -1,7 +1,6 @@
 ---
 title: "How Elvis Won Three Grammys Without a Rock Song"
-status: "queued"
-queue: 27
+status: "backlog"
 lane: "Famous Faith"
 shape: "E"
 framework: "The Faithful"

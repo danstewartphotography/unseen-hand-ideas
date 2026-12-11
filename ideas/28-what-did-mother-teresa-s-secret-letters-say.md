@@ -1,7 +1,7 @@
 ---
 title: "What Did Mother Teresa's Secret Letters Say?"
 status: "queued"
-queue: 26
+queue: 28
 lane: "Faith Under Pressure"
 shape: "D"
 framework: "The Faithful"

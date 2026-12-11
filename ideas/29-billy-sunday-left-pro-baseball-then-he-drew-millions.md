@@ -1,7 +1,7 @@
 ---
 title: "Billy Sunday Left Pro Baseball. Then He Drew Millions."
 status: "queued"
-queue: 37
+queue: 29
 lane: "Pulpit & Scandal"
 shape: "C"
 framework: "The Faithful"

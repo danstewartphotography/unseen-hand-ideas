@@ -1,7 +1,6 @@
 ---
 title: "The Church Put a Dead Pope on Trial"
-status: "queued"
-queue: 30
+status: "backlog"
 lane: "Saints & Relics"
 shape: "B"
 framework: "The Fallen"

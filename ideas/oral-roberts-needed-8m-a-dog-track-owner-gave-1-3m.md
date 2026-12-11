@@ -1,7 +1,6 @@
 ---
 title: "Oral Roberts Needed $8M. A Dog Track Owner Gave $1.3M"
-status: "queued"
-queue: 25
+status: "backlog"
 lane: "Pulpit & Scandal"
 shape: "C"
 framework: "The Fallen"
