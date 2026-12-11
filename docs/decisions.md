@@ -76,3 +76,8 @@ Newest at the bottom. What was chosen, and why.
 ## 2026-12-11: Lessons from the Skool course, "Find Video Ideas" lesson
 - Dan approved five calls where the course and our rules differed: brainstorming from one proven title pattern is fine but ideas still rotate shapes; "Why you're wrong about…" counts toward the 1-in-4 belief-correcting cap; thumbnail text still never repeats a title word; brainstorm with vidIQ and Claude, not Gemini; new rule: search the exact title on YouTube before queueing and drop or retitle if a big video already uses it.
 - Not tested: these need judgment or a live YouTube search. Transcript kept off GitHub (course material is confidential).
+
+## 2026-12-11: General YouTube playbook from Skool Step #2
+- Dan wants course lessons written as rules for **any** channel he runs, not just this one. New `docs/youtube-playbook.md` holds them; `docs/rotation-rules.md` keeps channel-specific rules and points to it.
+- Approved: name the emotion per idea; overplayed topics need a fresh angle (smaller story, opposite side, new argument, new information); mass-market subjects with untold stories; whole video keeps the packaging's promise; thumbnail contrast; faces when the script is about a person or a famous person comes up (replaces "lean away from single faces"); scripts aim for 90% entertainment, 10% teaching; positive video plus outreach kept as an optional tactic for other channels.
+- Not tested yet: an "emotion" field on idea files could be checked later.

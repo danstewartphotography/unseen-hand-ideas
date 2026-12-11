@@ -17,9 +17,8 @@ Rules marked **[tested]** are enforced by `src/rules.test.ts`.
 - A new title never uses the same shape as either of the two videos before it. **[tested]**
 - No shape takes more than 3 of any 10 titles. **[tested]**
 - Under 60 characters. **[tested]** Every number must match its source.
-- The first 45 seconds must pay off the title's promise.
-- Brainstorming many topics from one proven title pattern is fine, but those ideas still obey the shape rotation above, so spread them out.
-- Before an idea is queued, search its exact title on YouTube. If a big video already uses it, rewrite the title or drop the idea. A small, low-view match is fine.
+- The first 45 seconds must pay off the title's promise, and the rest of the video must keep it.
+- Ideas brainstormed from one proven title pattern still obey the shape rotation above, so spread them out. General idea and packaging rules for every channel: `docs/youtube-playbook.md`.
 
 ## 2. Script structures: rotate four
 1. **Climax first:** open on the turning point, then tell the story in order back up to it.
@@ -39,7 +38,7 @@ Don't use the same structure on two videos in a row.
 ## 4. Thumbnails
 - **One typeface** as the channel signature. Rotate everything else.
 - **Text color:** never the same main color twice in a row. Add yellow, cream, black-on-light to the past white and red.
-- **Main subject:** rotate person · place · object · document · archival photo. Lean away from single faces.
+- **Main subject:** rotate person · place · object · document · archival photo. Use a face when the script is about a specific person or a famous person comes up in it.
 - **Shot:** alternate close-up and wide.
 - **Model thumbnail:** never the same reference on two videos in a row.
 - **Text:** 2–4 words, never repeating a title word (even if the model thumbnail does), adding a fact paid off in the first 45 seconds.
