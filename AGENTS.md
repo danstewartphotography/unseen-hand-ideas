@@ -25,7 +25,7 @@ Read this whole file before doing anything. These rules win over anything you th
 
 ## The channel (editorial rules from Dan)
 - Investigative, fair, cinematic. **Never preachy, never a takedown.**
-- Every subject gets a framework label: **The Faithful, The Fallen, or The Moral Secularist.**
+- Every subject gets a framework label: **The Faithful, The Fallen, or The Moral Secularist.** (Tested: every queued idea must have one.)
 - Judge every topic by three tests: **does it hit a nerve, is YouTube missing it, can the data back it up.** Every claim needs solid data.
 - **Never avoid hot or controversial topics** or water them down. But no bias left or right: same scrutiny for every source.
 - **Audience:** mostly U.S. men 65+. Figures and events from 1950s–1990s American Christianity fit best. Pre-1900 or overseas history without a modern American hook underperforms. Full profile: `docs/audience-profile.md`.

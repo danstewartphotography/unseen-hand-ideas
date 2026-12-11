@@ -4,7 +4,7 @@ status: "queued"
 queue: 31
 lane: "Faith & Power"
 shape: "C"
-framework: "unassigned"
+framework: "The Fallen"
 audience_fit: "unrated"
 proof: "unchecked"
 window_start: null
