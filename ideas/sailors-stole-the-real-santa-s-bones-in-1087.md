@@ -4,7 +4,7 @@ status: "backlog"
 lane: "Saints & Relics"
 shape: "B"
 framework: "unassigned"
-audience_fit: "unrated"
+audience_fit: "low"
 proof: "moderate"
 window_start: null
 window_end: "2027-12-06"

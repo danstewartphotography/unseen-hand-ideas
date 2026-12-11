@@ -2,7 +2,8 @@
 title: "Rick Rescorla"
 status: "backlog"
 framework: "unassigned"
-audience_fit: "unrated"
+audience_fit: "medium"
+lane: "Faith Under Pressure"
 proof: "unchecked"
 window_end: null
 drive: null

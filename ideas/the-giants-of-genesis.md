@@ -2,7 +2,8 @@
 title: "The Giants of Genesis"
 status: "backlog"
 framework: "unassigned"
-audience_fit: "unrated"
+audience_fit: "low"
+lane: "Saints & Relics"
 proof: "unchecked"
 window_end: null
 drive: null

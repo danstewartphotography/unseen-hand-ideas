@@ -2,7 +2,8 @@
 title: "Russell Brand's Conversion"
 status: "hold"
 framework: "unassigned"
-audience_fit: "unrated"
+audience_fit: "medium"
+lane: "Famous Faith"
 proof: "moderate"
 window_end: null
 drive: null

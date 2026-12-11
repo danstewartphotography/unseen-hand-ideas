@@ -1,7 +1,7 @@
 ---
 title: "Did Kathryn Kuhlman Heal Anyone? A Surgeon Checked."
 status: "queued"
-queue: 25
+queue: 24
 lane: "Pulpit & Scandal"
 shape: "D"
 framework: "The Fallen"

@@ -2,7 +2,8 @@
 title: "St. Augustine: The Sinner Who Shaped the West"
 status: "backlog"
 framework: "unassigned"
-audience_fit: "unrated"
+audience_fit: "low"
+lane: "Saints & Relics"
 proof: "moderate"
 window_end: null
 drive: null

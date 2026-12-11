@@ -1,7 +1,7 @@
 ---
 title: "Jimmy Swaggart: Exposed by the Preacher He Exposed"
 status: "queued"
-queue: 27
+queue: 26
 lane: "Pulpit & Scandal"
 shape: "A"
 framework: "The Fallen"
