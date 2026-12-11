@@ -18,7 +18,7 @@ Rules marked **[tested]** are enforced by `src/rules.test.ts`.
 - No shape takes more than 3 of any 10 titles. **[tested]**
 - Under 60 characters. **[tested]** Every number must match its source.
 - The first 45 seconds must pay off the title's promise, and the rest of the video must keep it.
-- Ideas brainstormed from one proven title pattern still obey the shape rotation above, so spread them out. General idea and packaging rules for every channel: `docs/youtube-playbook.md`.
+- Ideas brainstormed from one proven title pattern still obey the shape rotation above, so spread them out, unless that pattern has already won on this channel's numbers. Then it may run as a series: give those ideas the same `series:` name and the shape checks skip repeats within that series. **[tested]** General idea and packaging rules for every channel: `docs/youtube-playbook.md`.
 
 ## 2. Script structures: rotate four
 1. **Climax first:** open on the turning point, then tell the story in order back up to it.
@@ -62,5 +62,5 @@ Never the same lane twice in a row. **[tested]** No lane more than about 3 of an
 
 ## 7. Dates and testing
 - Dated videos keep their dates. A missed window moves to next year, never published late. **[flagged in STATUS.md]**
-- After video 23, check CTR and average view duration. If it clears 5% CTR and holds retention, follow the order; if not, revisit packaging.
+- After video 23, check the numbers against the benchmarks in `docs/youtube-playbook.md` (CTR 4% passes, 5% is a hit; retention 40%+; 60%+ still watching at 30 seconds). If it passes, follow the order; if not, revisit packaging.
 - Log every upload: title shape, structure, hook, closer, lane, thumbnail subject, shot, text color, and 7-day CTR, retention and average view duration. Review after 10 uploads.

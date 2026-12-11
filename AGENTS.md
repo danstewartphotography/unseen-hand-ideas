@@ -28,13 +28,13 @@ Read this whole file before doing anything. These rules win over anything you th
 - Investigative, fair, cinematic. **Never preachy, never a takedown.**
 - Every subject gets a framework label: **The Faithful, The Fallen, or The Moral Secularist.** (Tested: every queued idea must have one.)
 - Judge every topic by three tests: **does it hit a nerve, is YouTube missing it, can the data back it up.** Every claim needs solid data.
-- **Never avoid hot or controversial topics** or water them down. But no bias left or right: same scrutiny for every source.
+- **Never avoid hot or controversial topics** or water them down. No bias left or right: same scrutiny for every source. Follow the evidence to its verdict: when the facts clearly favor one side, say so, with no false balance. Dan's personality can show; feelings never outweigh facts.
 - **Audience:** mostly U.S. men 65+. Figures and events from 1950s–1990s American Christianity fit best. Pre-1900 or overseas history without a modern American hook underperforms. Full profile: `docs/audience-profile.md`. (Tested: every queued idea must be rated high / medium / low.)
-- **Proof** comes from vidIQ outlier checks (big views relative to the channel's size). Discount news clips, music compilations, podcasts and tiny channels. Brainstorm ideas with vidIQ and Claude, not other AI tools.
+- **Proof** comes from vidIQ outlier checks (big views relative to the channel's size). Discount news clips, music compilations, podcasts and tiny channels. Brainstorm ideas with vidIQ and Claude, and write scripts with Claude, not other AI tools.
 - **The queue only holds proven, on-audience ideas.** After a real vidIQ check, anything with low audience fit or weak/unchecked proof goes back to the backlog (never deleted). (Tested.)
 
 ## Packaging & rotation rules (enforced by tests in `src/rules.test.ts`)
-- Six title shapes (A Name: claim · B Statement · C X. Then Y. · D Question · E How · F Why). A new title never uses the same shape as either of the two before it. No shape more than 3 of any 10.
+- Six title shapes (A Name: claim · B Statement · C X. Then Y. · D Question · E How · F Why). A new title never uses the same shape as either of the two before it. No shape more than 3 of any 10. Exception: a format that has proven itself on real numbers can run as a series (mark those ideas `series:`).
 - Five lanes (Pulpit & Scandal · Faith & Power · Famous Faith · Saints & Relics · Faith Under Pressure). Never the same lane twice in a row. No lane more than 3 of any 10. (A queue shorter than 10 counts as one window, for lanes and shapes.)
 - Titles under 60 characters. Every number must match its source.
 - Dated videos keep their dates. A missed window moves to next year, never published late. Moving a video means rechecking its neighbors. (Tested for the queue; backlog misses show in `STATUS.md`.)

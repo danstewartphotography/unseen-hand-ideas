@@ -84,3 +84,13 @@ Newest at the bottom. What was chosen, and why.
 
 ## 2026-12-11: Playbook additions from the rest of Skool Step #2
 - Dan approved four more any-channel rules: find ideas outside YouTube and repackage, don't copy; idea-first videos are titled from a concrete angle inside the story and open on it; current events fast or as an evergreen history version; open with what viewers haven't heard. All 43 Step #2 videos are now transcribed (kept on Dan's drive, not GitHub).
+
+## 2026-12-11: Decisions from Dan's coach calls (Issue #22)
+- Source: all 25 full Fathom transcripts of Dan's coaching calls (Feb–Nov 2026). The advice report and notes for each call stay in the project files, not GitHub.
+- Dan decided five clashes between the coach and our rules:
+  1. A competitor's proven topic is fair game with our own research and angle. Never reuse their script or structure.
+  2. Bias: same scrutiny for every source, but follow the evidence to its verdict with no false balance. Dan's personality can show.
+  3. A format that wins on real numbers can run as a series on every channel, The Unseen Hand included. Ideas in a series share a `series:` name, and the shape checks skip repeats within it (tested).
+  4. Scripts are written with Claude.
+  5. Benchmarks: 4% CTR passes, 5% is a hit; retention 40%+; 60%+ still watching at 30 seconds. These replace the old 5% check after video 23.
+- Not decided: whether the rest of the coach's new advice becomes permanent playbook rules.
