@@ -41,6 +41,7 @@ Read this whole file before doing anything. These rules win over anything you th
 ## Software best practices (do these automatically)
 - **Every rule Dan gives becomes a test** when it can.
 - **Nothing merges unless the gate passes:** typecheck + tests (`.github/workflows/ci.yml`). Fix failures before saying you're done.
+- **Once Dan approves a change** and the gate and a Reviewer pass, merge it without asking him again. Changes he hasn't approved still wait for him.
 - After any change to `ideas/`, run `npm run report` so `STATUS.md` stays current.
 - Small changes, clear commit messages, one Issue per piece of work.
 - Record decisions in `docs/decisions.md`.
