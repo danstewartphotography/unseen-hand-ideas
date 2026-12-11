@@ -31,3 +31,6 @@ Newest at the bottom. What was chosen, and why.
 - Close calls Dan kept as proposed: Kuhlman (Fallen), McPherson (Fallen), Savonarola (Fallen), MLK (Faithful).
 - The three labels aren't defined anywhere yet. Working meaning: Faithful = faith held or drove them; Fallen = a believer or church figure who fell; Moral Secularist = a non-religious person whose story turns on moral conviction.
 - New test: every queued idea must have a label.
+
+## 2026-12-11: Merging approved changes
+- Dan chose: once he approves a change and the checks and Reviewer pass, the orchestrator merges it without a second yes. Added to `AGENTS.md`.
