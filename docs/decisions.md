@@ -17,3 +17,7 @@ Newest at the bottom. What was chosen, and why.
 ## Open questions for Dan
 - Should the Upload Test Log (performance numbers) also move here, or stay in Google Sheets?
 - Should we fill in publish dates for the 20 published videos, so rotation checks start from the last real upload?
+
+## 2026-12-11: Missed Saint Nicholas window (Issue #1)
+- **#24 "Sailors Stole the Real Santa's Bones"** missed Dec 6, 2026. Dan chose to park it in the backlog with a Dec 6, 2027 window, rather than put it at the end of the queue (the queue runs out long before Dec 2027, so it would have aired in spring).
+- **#42 "A Catholic Priest Came Up With the Big Bang"** moved into slot 24. Same title shape (B), so nothing else had to move and every dated video kept its slot. All rotation tests pass.
