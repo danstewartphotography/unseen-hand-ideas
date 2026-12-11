@@ -5,7 +5,7 @@ queue: 26
 lane: "Faith Under Pressure"
 shape: "D"
 framework: "The Faithful"
-audience_fit: "unrated"
+audience_fit: "medium"
 proof: "moderate"
 window_start: null
 window_end: null

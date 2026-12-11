@@ -5,7 +5,7 @@ queue: 38
 lane: "Saints & Relics"
 shape: "D"
 framework: "The Faithful"
-audience_fit: "unrated"
+audience_fit: "low"
 proof: "unchecked"
 window_start: null
 window_end: null

@@ -5,7 +5,7 @@ queue: 30
 lane: "Saints & Relics"
 shape: "B"
 framework: "The Fallen"
-audience_fit: "unrated"
+audience_fit: "low"
 proof: "weak"
 window_start: null
 window_end: null

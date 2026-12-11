@@ -5,7 +5,7 @@ queue: 29
 lane: "Pulpit & Scandal"
 shape: "A"
 framework: "The Fallen"
-audience_fit: "unrated"
+audience_fit: "high"
 proof: "weak"
 window_start: null
 window_end: null

@@ -2,6 +2,7 @@
 import { describe, expect, it } from "vitest";
 import { type Idea, loadIdeas, queueOf } from "./ideas";
 import {
+    checkAudienceFit,
     checkDuplicates,
     checkFields,
     checkFrameworkLabel,
@@ -37,6 +38,10 @@ describe("the rules themselves work", () => {
         expect(checkFrameworkLabel([q(1, "A", "x")])).toHaveLength(1);
         expect(checkFrameworkLabel([{ ...q(1, "A", "x"), framework: "The Fallen" }])).toHaveLength(0);
     });
+    it("catches a queued idea with no audience-fit rating", () => {
+        expect(checkAudienceFit([q(1, "A", "x")])).toHaveLength(1);
+        expect(checkAudienceFit([{ ...q(1, "A", "x"), audience_fit: "low" }])).toHaveLength(0);
+    });
     it("catches a missed date window", () => {
         expect(checkMissedWindows([{ ...q(1, "A", "x"), window_end: "2026-12-06" }], "2026-12-10")).toHaveLength(1);
     });
@@ -54,4 +59,5 @@ describe("Dan's actual idea bank follows the rules", () => {
     it("no title shape more than 3 of any 10", () => expect(checkShapeCap(queue)).toEqual([]));
     it("no lane more than 3 of any 10", () => expect(checkLaneCap(queue)).toEqual([]));
     it("every queued idea has a framework label", () => expect(checkFrameworkLabel(queue)).toEqual([]));
+    it("every queued idea has an audience-fit rating", () => expect(checkAudienceFit(queue)).toEqual([]));
 });
