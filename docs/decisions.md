@@ -81,3 +81,6 @@ Newest at the bottom. What was chosen, and why.
 - Dan wants course lessons written as rules for **any** channel he runs, not just this one. New `docs/youtube-playbook.md` holds them; `docs/rotation-rules.md` keeps channel-specific rules and points to it.
 - Approved: name the emotion per idea; overplayed topics need a fresh angle (smaller story, opposite side, new argument, new information); mass-market subjects with untold stories; whole video keeps the packaging's promise; thumbnail contrast; faces when the script is about a person or a famous person comes up (replaces "lean away from single faces"); scripts aim for 90% entertainment, 10% teaching; positive video plus outreach kept as an optional tactic for other channels.
 - Not tested yet: an "emotion" field on idea files could be checked later.
+
+## 2026-12-11: Playbook additions from the rest of Skool Step #2
+- Dan approved four more any-channel rules: find ideas outside YouTube and repackage, don't copy; idea-first videos are titled from a concrete angle inside the story and open on it; current events fast or as an evergreen history version; open with what viewers haven't heard. All 43 Step #2 videos are now transcribed (kept on Dan's drive, not GitHub).
