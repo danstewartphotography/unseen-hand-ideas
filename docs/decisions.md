@@ -69,3 +69,6 @@ Newest at the bottom. What was chosen, and why.
 - New order (queue 23-31): MLK/FBI, Kuhlman, Dylan, Swaggart, Dahmer, Evangelicals ("They Stayed Out of Politics. Then Came 1979."), Mother Teresa, Whiskey Wars ("Why It's Still a Crime to Make Whiskey at Home"), Billy Sunday.
 - Labels applied as the Researcher proposed: Evangelicals and Whiskey Wars The Faithful, Dahmer The Fallen.
 - Dates assume MLK airs by Jan 18 (first slot) and Billy Sunday lands in late March (last slot); no cadence is recorded.
+
+## 2026-12-11: Caps apply to short queues
+- Dan approved: when the queue has fewer than 10 videos, the "max 3 per 10" lane and shape caps apply to the whole queue. Tested.

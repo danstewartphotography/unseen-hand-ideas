@@ -15,7 +15,7 @@ Rated audience fit for 24 backlog ideas (free), ran vidIQ on the 5 high ones (70
 ## Proposed new rules (Dan approves each)
 | Proposed rule | Where it goes (AGENTS.md / test / role file) | Approved? |
 |---|---|---|
-| When the queue has fewer than 10 videos, the "max 3 per 10" caps apply to the whole queue. | test (`src/rules.ts`) | |
+| When the queue has fewer than 10 videos, the "max 3 per 10" caps apply to the whole queue. | test (`src/rules.ts`) | Yes |
 
 ## Next
 - Before filming: recheck the Whiskey title against the court ruling, and prove Dahmer's prison-baptism angle.
