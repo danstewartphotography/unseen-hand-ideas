@@ -69,4 +69,7 @@ describe("Dan's actual idea bank follows the rules", () => {
     it("every queued idea has a framework label", () => expect(checkFrameworkLabel(queue)).toEqual([]));
     it("every queued idea has an audience-fit rating", () => expect(checkAudienceFit(queue)).toEqual([]));
     it("no queued idea has low fit or weak/unchecked proof", () => expect(checkQueueQuality(queue)).toEqual([]));
+    // Today's date in Dan's time zone. Only queued ideas fail the gate; backlog ones are flagged in STATUS.md.
+    const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Detroit" });
+    it("no queued idea has missed its date window", () => expect(checkMissedWindows(queue, today)).toEqual([]));
 });

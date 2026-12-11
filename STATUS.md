@@ -1,6 +1,6 @@
 # Unseen Hand idea bank: status
 
-_Generated 2026-12-10 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
+_Generated 2026-12-11 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
 
 **20** published · **7** in the queue · **35** in backlog · **1** on hold · **9** skipped
 
