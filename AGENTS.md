@@ -28,7 +28,7 @@ Read this whole file before doing anything. These rules win over anything you th
 - Every subject gets a framework label: **The Faithful, The Fallen, or The Moral Secularist.** (Tested: every queued idea must have one.)
 - Judge every topic by three tests: **does it hit a nerve, is YouTube missing it, can the data back it up.** Every claim needs solid data.
 - **Never avoid hot or controversial topics** or water them down. But no bias left or right: same scrutiny for every source.
-- **Audience:** mostly U.S. men 65+. Figures and events from 1950s–1990s American Christianity fit best. Pre-1900 or overseas history without a modern American hook underperforms. Full profile: `docs/audience-profile.md`.
+- **Audience:** mostly U.S. men 65+. Figures and events from 1950s–1990s American Christianity fit best. Pre-1900 or overseas history without a modern American hook underperforms. Full profile: `docs/audience-profile.md`. (Tested: every queued idea must be rated high / medium / low.)
 - **Proof** comes from vidIQ outlier checks (big views relative to the channel's size). Discount news clips, music compilations, podcasts and tiny channels.
 
 ## Packaging & rotation rules (enforced by tests in `src/rules.test.ts`)

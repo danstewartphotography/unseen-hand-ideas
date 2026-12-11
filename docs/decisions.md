@@ -34,3 +34,9 @@ Newest at the bottom. What was chosen, and why.
 
 ## 2026-12-11: Merging approved changes
 - Dan chose: once he approves a change and the checks and Reviewer pass, the orchestrator merges it without a second yes. Added to `AGENTS.md`.
+
+## 2026-12-11: Audience-fit ratings for the queue (Issue #4)
+- Researcher rated against `docs/audience-profile.md`; Dan accepted: 6 high, 5 medium, 8 low.
+- Judgment call: older *American* stories (McPherson, Tubman, Billy Sunday) rated medium, since every weak example in the profile is non-U.S.
+- Ratings are judgment against the profile, not measured data. Dan wants low-fit or unproven videos dropped once the vidIQ proof check (Issue #5) is done.
+- New test: every queued idea must have a rating.

@@ -5,7 +5,7 @@ queue: 36
 lane: "Famous Faith"
 shape: "B"
 framework: "The Faithful"
-audience_fit: "unrated"
+audience_fit: "high"
 proof: "unchecked"
 window_start: null
 window_end: null

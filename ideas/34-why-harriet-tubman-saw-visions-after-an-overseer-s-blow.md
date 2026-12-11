@@ -5,7 +5,7 @@ queue: 34
 lane: "Faith & Power"
 shape: "F"
 framework: "The Faithful"
-audience_fit: "unrated"
+audience_fit: "medium"
 proof: "unchecked"
 window_start: "2027-02-01"
 window_end: "2027-02-28"

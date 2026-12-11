@@ -85,3 +85,8 @@ export function checkMissedWindows(ideas: Idea[], today: string): string[] {
 export function checkFrameworkLabel(queue: Idea[]): string[] {
     return queue.filter((i) => i.framework === "unassigned").map((i) => `#${i.queue} "${i.title}" has no Faithful / Fallen / Moral Secularist label`);
 }
+
+/** Every queued idea has an audience-fit rating (high / medium / low) from docs/audience-profile.md (Issue #4). */
+export function checkAudienceFit(queue: Idea[]): string[] {
+    return queue.filter((i) => i.audience_fit === "unrated").map((i) => `#${i.queue} "${i.title}" has no audience-fit rating`);
+}
