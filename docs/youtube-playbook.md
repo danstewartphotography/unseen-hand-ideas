@@ -37,6 +37,21 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **One script document per video:** thumbnail and title ideas, YouTube's ad-friendliness checklist (answered honestly), sources and clip links, outline, then the script.
 - **Follow the evidence to its verdict.** Same scrutiny for every source, but no false balance: when the facts clearly favor one side, say so. Personality is welcome; feelings never outweigh facts.
 
+## Editing
+- **Clean audio beats fancy editing.** No wind, hum or background noise.
+- **Copy the editing style of a proven channel in your niche.** For history: slow zooms on classic paintings and photos with dramatic music.
+- **No AI video or AI photos in the video** unless Dan asks for it. AI on thumbnails is decided case by case.
+- **On-screen text: a few key words only** (e.g. just "200,000").
+- **Music matches each section's mood** (mystery, suspense, dark). Use Dan's Epidemic Sound subscription.
+- **Point the viewer's eye** with circles or highlights. Show real images early.
+- **Copyright:** add your own commentary, keep clips to about 10 seconds, credit sources, and trim anything YouTube Studio flags.
+- **No outro.** End on the closing beat; any call to action there is a few words.
+
+## Publishing
+- **Answer YouTube's "altered content" and ad-friendliness questions honestly.** Never fake a real person.
+- **Don't watch the numbers hour by hour.** After a day, review the title, thumbnail and hook with fresh eyes, and improve at least one thing in every upload.
+- **Community posts use an image.** Put links in a pinned comment, not in the post.
+
 ## After launch: benchmarks
 - **CTR:** 4% passes, 5% is a hit.
 - **Retention:** 40% or more average.

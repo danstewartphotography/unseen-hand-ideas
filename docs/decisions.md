@@ -98,3 +98,7 @@ Newest at the bottom. What was chosen, and why.
 ## 2026-12-11: Script and voiceover rules from Skool Step #3
 - Dan approved for every channel (playbook): four proven hook types, show don't tell, simple words, a cliffhanger at the end of each section, credibility clips under about 10 seconds each, one call to action after the hook or midway, 8 to 16 minutes, voiceover delivery tips, how to brief AI for scripts, one script document per video.
 - The Unseen Hand: the four hook types are allowed alongside our openers, and the call-to-action placement applies.
+
+## 2026-12-11: Editing and publishing rules from Skool Steps #4 and #5
+- Dan approved for every channel (playbook): clean audio first, copy a proven channel's editing style, few words on screen, music matched to each section (Dan has Epidemic Sound), point the viewer's eye, copyright care, no outro, honest altered-content answers, review packaging after a day and improve one thing each upload, community posts with images and links in a pinned comment.
+- Dan: no AI video or AI photos in videos unless he asks. AI on thumbnails is case by case. This replaces "no AI images of real people or events" in the rotation rules.
