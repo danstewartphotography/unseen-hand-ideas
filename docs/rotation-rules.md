@@ -29,11 +29,11 @@ Rules marked **[tested]** are enforced by `src/rules.test.ts`.
 Don't use the same structure on two videos in a row.
 
 ## 3. Openers, hook questions, closers
-- **Openers (rotate):** an object or document · a quote in the subject's own words · a number · a scene set at a place · a present-day mirror. "The most [superlative] person in America…" is retired for now.
+- **Openers (rotate):** an object or document · a quote in the subject's own words · a number · a scene set at a place · a present-day mirror. "The most [superlative] person in America…" is retired for now. The playbook's four hook types (minute by minute, climax first, hot take, how it happened) are also allowed.
 - **Hook question shapes (rotate):** How did…? · Which was it, A or B? · Why would…? · What did they know? · Who…? Never the same shape as the last two scripts.
 - **Belief-correcting setups** ("They had no idea…", "They have it backwards", "Why you're wrong about…") limited to 1 in 4 scripts.
 - **Closers (rotate):** verdict to the viewer · return to the opening object · hand off to the next video · end on an open fact · the subject's own last words. A one-line moral closer is limited to 1 in 4. No "not X, he was Y" lines.
-- **Calls to action (rotate):** a comment question about the verdict · "Who should we cover next?" · a pointer to a related video · an invitation to check the sources. No subscribe boilerplate.
+- **Calls to action (rotate):** a comment question about the verdict · "Who should we cover next?" · a pointer to a related video · an invitation to check the sources. No subscribe boilerplate. One per video, right after the hook or midway, with a reason to act.
 
 ## 4. Thumbnails
 - **One typeface** as the channel signature. Rotate everything else.
