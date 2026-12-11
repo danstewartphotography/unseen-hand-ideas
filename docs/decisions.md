@@ -1,0 +1,19 @@
+# Decision log
+
+Newest at the bottom. What was chosen, and why.
+
+## 2026-12-10: Project setup
+- **Practice project:** move the Unseen Hand idea bank from Google Drive to GitHub. The channel is paused, so nothing breaks if we get it wrong.
+- **One Markdown file per idea** in `ideas/`, with fields at the top (status, lane, title shape, proof, date window, Drive link). Agents read Markdown far more cheaply than Google Docs.
+- **Imported from Drive** (`tools/import_from_drive.py`): Production Order (Nov 27), Idea Ranking (Nov 9), Upload Test Log, Audience Profile. 72 ideas: 20 published, 20 queued, 32 backlog/hold/skip. Duplicate category docs (Tubman, Joan of Arc) were merged into their queued versions. Nothing in Drive was changed.
+- **Rotation rules as tests:** title shapes, lanes, title length, duplicates, date windows (`src/rules.ts`).
+- **No app yet.** If Dan wants a screen later, it gets its own repo, uses Untitled UI, and only reads this one.
+
+## Found during import
+- **#32 and #33 disagree between sources.** The Production Order has #32 Elliot (shape E), #33 Kuhlman (D). The Upload Test Log has them swapped. We used the Production Order.
+- **Published videos have no publish dates** in the log, so rotation checks only cover the queue for now.
+- **#24 Saint Nicholas missed its Dec 6 window.** Per Dan's rule it moves to next year, which means rechecking #23 and #25's neighbors.
+
+## Open questions for Dan
+- Should the Upload Test Log (performance numbers) also move here, or stay in Google Sheets?
+- Should we fill in publish dates for the 20 published videos, so rotation checks start from the last real upload?

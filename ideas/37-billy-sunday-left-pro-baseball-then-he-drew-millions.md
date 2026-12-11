@@ -1,0 +1,19 @@
+---
+title: "Billy Sunday Left Pro Baseball. Then He Drew Millions."
+status: "queued"
+queue: 37
+lane: "Pulpit & Scandal"
+shape: "C"
+framework: "unassigned"
+audience_fit: "unrated"
+proof: "unchecked"
+window_start: "2027-03-20"
+window_end: "2027-03-31"
+drive: "https://drive.google.com/drive/folders/1Fs8LHeHYam4evV0VPChxuJ8P3NNwQ2UQ"
+---
+
+# Billy Sunday Left Pro Baseball. Then He Drew Millions.
+
+## Notes
+
+MLB opening day.

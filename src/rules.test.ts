@@ -1,0 +1,51 @@
+// The quality gate runs these on every change. If one fails, the change can't be merged.
+import { describe, expect, it } from "vitest";
+import { type Idea, loadIdeas, queueOf } from "./ideas";
+import {
+    checkDuplicates,
+    checkFields,
+    checkLaneCap,
+    checkLaneRepeat,
+    checkMissedWindows,
+    checkShapeCap,
+    checkShapeRepeat,
+    checkTitleLength,
+} from "./rules";
+
+const q = (n: number, shape: string, lane: string, title = `Title ${n}`): Idea =>
+    ({ file: `${n}.md`, title, status: "queued", queue: n, shape, lane, framework: "unassigned", audience_fit: "unrated" }) as Idea;
+
+describe("the rules themselves work", () => {
+    it("catches a title shape repeated within two videos", () => {
+        expect(checkShapeRepeat([q(1, "A", "Famous Faith"), q(2, "B", "Faith & Power"), q(3, "A", "Famous Faith")])).toHaveLength(1);
+        expect(checkShapeRepeat([q(1, "A", "x"), q(2, "B", "y"), q(3, "C", "x"), q(4, "A", "y")])).toHaveLength(0);
+    });
+    it("catches the same lane twice in a row", () => {
+        expect(checkLaneRepeat([q(1, "A", "Famous Faith"), q(2, "B", "Famous Faith")])).toHaveLength(1);
+    });
+    it("catches a title of 60+ characters", () => {
+        expect(checkTitleLength([q(1, "A", "x", "x".repeat(60))])).toHaveLength(1);
+        expect(checkTitleLength([q(1, "A", "x", "x".repeat(59))])).toHaveLength(0);
+    });
+    it("catches a shape used 4 times in 10", () => {
+        const lanes = ["a", "b"];
+        const shapes = ["A", "B", "A", "C", "A", "D", "A", "E", "F", "B"];
+        expect(checkShapeCap(shapes.map((s, n) => q(n + 1, s, lanes[n % 2])))).toHaveLength(1);
+    });
+    it("catches a missed date window", () => {
+        expect(checkMissedWindows([{ ...q(1, "A", "x"), window_end: "2026-12-06" }], "2026-12-10")).toHaveLength(1);
+    });
+});
+
+describe("Dan's actual idea bank follows the rules", () => {
+    const ideas = loadIdeas();
+    const queue = queueOf(ideas);
+
+    it("every idea file has valid fields", () => expect(checkFields(ideas)).toEqual([]));
+    it("no duplicate titles or queue numbers", () => expect(checkDuplicates(ideas)).toEqual([]));
+    it("queued titles are under 60 characters", () => expect(checkTitleLength(queue)).toEqual([]));
+    it("no title shape repeats within two videos", () => expect(checkShapeRepeat(queue)).toEqual([]));
+    it("no lane twice in a row", () => expect(checkLaneRepeat(queue)).toEqual([]));
+    it("no title shape more than 3 of any 10", () => expect(checkShapeCap(queue)).toEqual([]));
+    it("no lane more than 3 of any 10", () => expect(checkLaneCap(queue)).toEqual([]));
+});

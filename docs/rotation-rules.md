@@ -1,0 +1,65 @@
+# Packaging & script rotation rules
+
+Copied from the Google Doc "~ Packaging & Script Rotation Rules" (approved Nov 27, 2026). These keep every upload clearly different from the last, so the channel never looks templated. YouTube asks that each video's substance be "materially varied." It does not require a face or a host.
+
+Rules marked **[tested]** are enforced by `src/rules.test.ts`.
+
+## 1. Titles: six shapes, rotated
+| Code | Shape | Example |
+|---|---|---|
+| A | Name: claim | Aimee Semple McPherson: Presumed Dead for 36 Days |
+| B | Statement | The Church Put a Dead Pope on Trial |
+| C | X. Then Y. | Henry VIII Defended the Church. Then He Broke With Rome. |
+| D | Question | Was Joan of Arc a Heretic or a Saint? |
+| E | How | How a King Ended Up Whipped at Thomas Becket's Tomb |
+| F | Why | Why the FBI Mailed Martin Luther King Jr. a Tape |
+
+- A new title never uses the same shape as either of the two videos before it. **[tested]**
+- No shape takes more than 3 of any 10 titles. **[tested]**
+- Under 60 characters. **[tested]** Every number must match its source.
+- The first 45 seconds must pay off the title's promise.
+
+## 2. Script structures: rotate four
+1. **Climax first:** open on the turning point, then tell the story in order back up to it.
+2. **The trial:** the case for, the case against, and the viewer decides.
+3. **The ticking clock:** dated beats counting down to one moment.
+4. **The object:** one document, recording or artifact the video keeps returning to.
+
+Don't use the same structure on two videos in a row.
+
+## 3. Openers, hook questions, closers
+- **Openers (rotate):** an object or document · a quote in the subject's own words · a number · a scene set at a place · a present-day mirror. "The most [superlative] person in America…" is retired for now.
+- **Hook question shapes (rotate):** How did…? · Which was it, A or B? · Why would…? · What did they know? · Who…? Never the same shape as the last two scripts.
+- **Belief-correcting setups** ("They had no idea…", "They have it backwards") limited to 1 in 4 scripts.
+- **Closers (rotate):** verdict to the viewer · return to the opening object · hand off to the next video · end on an open fact · the subject's own last words. A one-line moral closer is limited to 1 in 4. No "not X, he was Y" lines.
+- **Calls to action (rotate):** a comment question about the verdict · "Who should we cover next?" · a pointer to a related video · an invitation to check the sources. No subscribe boilerplate.
+
+## 4. Thumbnails
+- **One typeface** as the channel signature. Rotate everything else.
+- **Text color:** never the same main color twice in a row. Add yellow, cream, black-on-light to the past white and red.
+- **Main subject:** rotate person · place · object · document · archival photo. Lean away from single faces.
+- **Shot:** alternate close-up and wide.
+- **Model thumbnail:** never the same reference on two videos in a row.
+- **Text:** 2–4 words, never repeating a title word, adding a fact paid off in the first 45 seconds.
+
+## 5. Topic lanes
+| Lane | What fits |
+|---|---|
+| Pulpit & Scandal | Evangelists, televangelists, healers, reputations on trial |
+| Faith & Power | Church against state, presidents, kings, civil rights |
+| Famous Faith | Musicians, athletes, celebrities and the faith behind them |
+| Saints & Relics | Saints, popes, martyrs, early and medieval church history |
+| Faith Under Pressure | Doubt, persecution, faith and science |
+
+Never the same lane twice in a row. **[tested]** No lane more than about 3 of any 10. **[tested]**
+
+## 6. Visuals
+- Mix footage types in every video: real clips, photos, documents, maps, motion graphics.
+- No still holds longer than about 6 seconds without a camera move or cut.
+- No AI-generated images of real people or real events.
+- **Pre-photo topics (before about 1850):** no slideshow of paintings. Use real locations, manuscript scans, museum objects, animated maps. Label paintings with artist and date.
+
+## 7. Dates and testing
+- Dated videos keep their dates. A missed window moves to next year, never published late. **[flagged in STATUS.md]**
+- After video 23, check CTR and average view duration. If it clears 5% CTR and holds retention, follow the order; if not, revisit packaging.
+- Log every upload: title shape, structure, hook, closer, lane, thumbnail subject, shot, text color, and 7-day CTR, retention and average view duration. Review after 10 uploads.

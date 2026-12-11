@@ -1,0 +1,82 @@
+// Dan's "~ Packaging & Script Rotation Rules" (approved Nov 27, 2026), written as code.
+// Each function returns a list of problems. Empty list = rule is met.
+import { AUDIENCE_FIT, FRAMEWORK, type Idea, LANES, PROOF, SHAPES, STATUSES } from "./ideas";
+
+export const MAX_TITLE_LENGTH = 60;
+const WINDOW = 10;
+
+/** Every idea file has valid fields. */
+export function checkFields(ideas: Idea[]): string[] {
+    const problems: string[] = [];
+    for (const i of ideas) {
+        const bad = (field: string) => problems.push(`${i.file}: bad or missing "${field}"`);
+        if (!i.title) bad("title");
+        if (!STATUSES.includes(i.status)) bad("status");
+        if (!FRAMEWORK.includes(i.framework)) bad("framework");
+        if (!AUDIENCE_FIT.includes(i.audience_fit)) bad("audience_fit");
+        if (i.proof !== undefined && !PROOF.includes(i.proof)) bad("proof");
+        if (i.status === "queued" || i.status === "published") {
+            if (!i.lane || !LANES.includes(i.lane)) bad("lane");
+            if (!i.shape || !SHAPES.includes(i.shape)) bad("shape");
+        }
+        if (i.status === "queued" && !Number.isInteger(i.queue)) bad("queue");
+    }
+    return problems;
+}
+
+/** No two queued ideas share a queue number; no title appears twice. */
+export function checkDuplicates(ideas: Idea[]): string[] {
+    const problems: string[] = [];
+    const seen = new Map<string, string>();
+    for (const i of ideas) {
+        const keys = [`title:${i.title.toLowerCase()}`, ...(i.status === "queued" ? [`queue:${i.queue}`] : [])];
+        for (const k of keys) {
+            if (seen.has(k)) problems.push(`${i.file} duplicates ${seen.get(k)} (${k})`);
+            else seen.set(k, i.file);
+        }
+    }
+    return problems;
+}
+
+/** Titles: under 60 characters (queued ideas only). */
+export function checkTitleLength(queue: Idea[]): string[] {
+    return queue.filter((i) => i.title.length >= MAX_TITLE_LENGTH).map((i) => `#${i.queue} title is ${i.title.length} characters (must be under ${MAX_TITLE_LENGTH})`);
+}
+
+/** Titles: a new title never uses the same shape as either of the two videos before it. */
+export function checkShapeRepeat(queue: Idea[]): string[] {
+    const problems: string[] = [];
+    queue.forEach((i, n) => {
+        for (const prev of queue.slice(Math.max(0, n - 2), n)) {
+            if (prev.shape === i.shape) problems.push(`#${i.queue} uses title shape ${i.shape}, same as #${prev.queue}`);
+        }
+    });
+    return problems;
+}
+
+/** Lanes: never the same lane on two videos in a row. */
+export function checkLaneRepeat(queue: Idea[]): string[] {
+    return queue.slice(1).flatMap((i, n) => (queue[n].lane === i.lane ? [`#${i.queue} and #${queue[n].queue} are both "${i.lane}"`] : []));
+}
+
+/** Counts per rolling window of 10. Shapes: max 3 per 10. Lanes: "about 3", so max 3 per 10 here too. */
+function checkMaxPerWindow(queue: Idea[], key: "shape" | "lane", max: number): string[] {
+    const problems = new Set<string>();
+    for (let s = 0; s + WINDOW <= queue.length; s++) {
+        const counts = new Map<string, number>();
+        for (const i of queue.slice(s, s + WINDOW)) counts.set(i[key]!, (counts.get(i[key]!) ?? 0) + 1);
+        for (const [value, c] of counts) {
+            if (c > max) problems.add(`${key} "${value}" is used ${c} times in #${queue[s].queue}-#${queue[s + WINDOW - 1].queue} (max ${max} per ${WINDOW})`);
+        }
+    }
+    return [...problems];
+}
+export const checkShapeCap = (queue: Idea[]) => checkMaxPerWindow(queue, "shape", 3);
+export const checkLaneCap = (queue: Idea[]) => checkMaxPerWindow(queue, "lane", 3);
+
+/** Date windows: a dated idea whose window has passed must be moved to next year, not published late. */
+export function checkMissedWindows(ideas: Idea[], today: string): string[] {
+    return ideas
+        .filter((i) => (i.status === "queued" || i.status === "backlog") && i.window_end && i.window_end < today)
+        .map((i) => `${i.queue ? `#${i.queue} ` : ""}"${i.title}" missed its window (${i.window_end}). Move it to next year's window.`);
+}
