@@ -16,4 +16,4 @@ drive: "https://drive.google.com/drive/folders/1fUmAM8uiGHW61f6lTm5kI7PFfxqg7YXj
 
 ## Proof
 
-Best result a sermon re-upload, 20.4K.
+Best result a sermon re-upload, 20.4K. Last two years: only tiny channels and podcasts (Dannah Gresh "The Courage, Convocation, and Controversy of Elisabeth Elliot" 6.4K, 27x).

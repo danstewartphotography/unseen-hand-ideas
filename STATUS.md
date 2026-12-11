@@ -17,16 +17,16 @@ _Generated 2026-12-10 from the files in `ideas/`. Don't edit by hand; run `npm r
 | 25 | Oral Roberts Needed $8M. A Dog Track Owner Gave $1.3M | Pulpit & Scandal | C | weak | any time |
 | 26 | What Did Mother Teresa's Secret Letters Say? | Faith Under Pressure | D | moderate | any time |
 | 27 | How Elvis Won Three Grammys Without a Rock Song | Famous Faith | E | weak | by 2027-01-08 |
-| 28 | Why the FBI Mailed Martin Luther King Jr. a Tape | Faith & Power | F | weak | by 2027-01-18 |
-| 29 | Jimmy Swaggart: Exposed by the Preacher He Exposed | Pulpit & Scandal | A | weak | any time |
+| 28 | Why the FBI Mailed Martin Luther King Jr. a Tape | Faith & Power | F | moderate | by 2027-01-18 |
+| 29 | Jimmy Swaggart: Exposed by the Preacher He Exposed | Pulpit & Scandal | A | moderate | any time |
 | 30 | The Church Put a Dead Pope on Trial | Saints & Relics | B | weak | any time |
 | 31 | Henry VIII Defended the Church. Then He Broke With Rome. | Faith & Power | C | unchecked | any time |
 | 32 | How Elisabeth Elliot Moved In With Her Husband's Killers | Faith Under Pressure | E | weak | any time |
 | 33 | Did Kathryn Kuhlman Heal Anyone? A Surgeon Checked. | Pulpit & Scandal | D | moderate | any time |
-| 34 | Why Harriet Tubman Saw Visions After an Overseer's Blow | Faith & Power | F | unchecked | 2027-02-01 to 2027-02-28 |
+| 34 | Why Harriet Tubman Saw Visions After an Overseer's Blow | Faith & Power | F | weak | 2027-02-01 to 2027-02-28 |
 | 35 | Saint Patrick: Kidnapped at 16 and Enslaved in Ireland | Saints & Relics | A | moderate | by 2027-03-17 |
-| 36 | Bob Dylan's Fans Booed Him for Singing About Jesus | Famous Faith | B | unchecked | any time |
-| 37 | Billy Sunday Left Pro Baseball. Then He Drew Millions. | Pulpit & Scandal | C | unchecked | 2027-03-20 to 2027-03-31 |
+| 36 | Bob Dylan's Fans Booed Him for Singing About Jesus | Famous Faith | B | strong | any time |
+| 37 | Billy Sunday Left Pro Baseball. Then He Drew Millions. | Pulpit & Scandal | C | moderate | 2027-03-20 to 2027-03-31 |
 | 38 | Was Joan of Arc a Heretic or a Saint? | Saints & Relics | D | unchecked | any time |
 | 39 | How a King Ended Up Whipped at Thomas Becket's Tomb | Faith & Power | E | unchecked | any time |
 | 40 | Why Charles Spurgeon Almost Quit Preaching at 22 | Pulpit & Scandal | F | unchecked | any time |
