@@ -10,10 +10,18 @@ Newest at the bottom. What was chosen, and why.
 - **No app yet.** If Dan wants a screen later, it gets its own repo, uses Untitled UI, and only reads this one.
 
 ## Found during import
-- **#32 and #33 disagree between sources.** The Production Order has #32 Elliot (shape E), #33 Kuhlman (D). The Upload Test Log has them swapped. We used the Production Order.
+- **#32 and #33 disagree between sources.** The Production Order has #32 Elliot (shape E), #33 Kuhlman (D). The Upload Test Log has them swapped. We used the Production Order. Settled 2026-12-11, see below.
 - **Published videos have no publish dates** in the log, so rotation checks only cover the queue for now.
 - **#24 Saint Nicholas missed its Dec 6 window.** Per Dan's rule it moves to next year, which means rechecking #23 and #25's neighbors.
 
 ## Open questions for Dan
 - Should the Upload Test Log (performance numbers) also move here, or stay in Google Sheets?
 - Should we fill in publish dates for the 20 published videos, so rotation checks start from the last real upload?
+
+## 2026-12-11: Missed Saint Nicholas window (Issue #1)
+- **#24 "Sailors Stole the Real Santa's Bones"** missed Dec 6, 2026. Dan chose to park it in the backlog with a Dec 6, 2027 window, rather than put it at the end of the queue (the queue runs out long before Dec 2027, so it would have aired in spring).
+- **#42 "A Catholic Priest Came Up With the Big Bang"** moved into slot 24. Same title shape (B), so nothing else had to move and every dated video kept its slot. All rotation tests pass.
+
+## 2026-12-11: #32 vs #33 order (Issue #2)
+- **Dan chose the Production Order:** #32 Elisabeth Elliot, then #33 Kathryn Kuhlman. The Upload Test Log is wrong on this.
+- Swapping them would have put 4 Pulpit & Scandal videos in #23-#32, breaking the 3-in-10 lane rule.
