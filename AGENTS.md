@@ -35,7 +35,7 @@ Read this whole file before doing anything. These rules win over anything you th
 
 ## Packaging & rotation rules (enforced by tests in `src/rules.test.ts`)
 - Six title shapes (A Name: claim · B Statement · C X. Then Y. · D Question · E How · F Why). A new title never uses the same shape as either of the two before it. No shape more than 3 of any 10.
-- Five lanes (Pulpit & Scandal · Faith & Power · Famous Faith · Saints & Relics · Faith Under Pressure). Never the same lane twice in a row. No lane more than 3 of any 10.
+- Five lanes (Pulpit & Scandal · Faith & Power · Famous Faith · Saints & Relics · Faith Under Pressure). Never the same lane twice in a row. No lane more than 3 of any 10. (A queue shorter than 10 counts as one window, for lanes and shapes.)
 - Titles under 60 characters. Every number must match its source.
 - Dated videos keep their dates. A missed window moves to next year, never published late. Moving a video means rechecking its neighbors. (Tested for the queue; backlog misses show in `STATUS.md`.)
 - Full rules (scripts, thumbnails, visuals): `docs/rotation-rules.md`.

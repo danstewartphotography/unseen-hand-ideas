@@ -50,6 +50,11 @@ describe("the rules themselves work", () => {
         expect(checkQueueQuality([{ ...good, proof: "weak" } as Idea])).toHaveLength(1);
         expect(checkQueueQuality([{ ...good, proof: "unchecked" } as Idea])).toHaveLength(1);
     });
+    it("applies the 3-per-10 caps to a queue shorter than 10", () => {
+        const lanes = ["P", "x", "P", "y", "P", "z", "P"];
+        expect(checkLaneCap(lanes.map((l, n) => q(n + 1, "ABCDEFA"[n], l)))).toHaveLength(1);
+        expect(checkLaneCap(lanes.slice(0, 6).map((l, n) => q(n + 1, "ABCDEF"[n], l)))).toHaveLength(0);
+    });
     it("catches a missed date window", () => {
         expect(checkMissedWindows([{ ...q(1, "A", "x"), window_end: "2026-12-06" }], "2026-12-10")).toHaveLength(1);
     });

@@ -59,14 +59,16 @@ export function checkLaneRepeat(queue: Idea[]): string[] {
     return queue.slice(1).flatMap((i, n) => (queue[n].lane === i.lane ? [`#${i.queue} and #${queue[n].queue} are both "${i.lane}"`] : []));
 }
 
-/** Counts per rolling window of 10. Shapes: max 3 per 10. Lanes: "about 3", so max 3 per 10 here too. */
+/** Counts per rolling window of 10. Shapes: max 3 per 10. Lanes: "about 3", so max 3 per 10 here too.
+ *  Dan's rule (2026-12-11): a queue shorter than 10 is checked as one window. */
 function checkMaxPerWindow(queue: Idea[], key: "shape" | "lane", max: number): string[] {
     const problems = new Set<string>();
-    for (let s = 0; s + WINDOW <= queue.length; s++) {
+    const size = Math.min(WINDOW, queue.length);
+    for (let s = 0; size > 0 && s + size <= queue.length; s++) {
         const counts = new Map<string, number>();
-        for (const i of queue.slice(s, s + WINDOW)) counts.set(i[key]!, (counts.get(i[key]!) ?? 0) + 1);
+        for (const i of queue.slice(s, s + size)) counts.set(i[key]!, (counts.get(i[key]!) ?? 0) + 1);
         for (const [value, c] of counts) {
-            if (c > max) problems.add(`${key} "${value}" is used ${c} times in #${queue[s].queue}-#${queue[s + WINDOW - 1].queue} (max ${max} per ${WINDOW})`);
+            if (c > max) problems.add(`${key} "${value}" is used ${c} times in #${queue[s].queue}-#${queue[s + size - 1].queue} (max ${max} per ${WINDOW})`);
         }
     }
     return [...problems];
