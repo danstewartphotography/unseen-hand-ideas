@@ -4,7 +4,7 @@ status: "queued"
 queue: 36
 lane: "Famous Faith"
 shape: "B"
-framework: "unassigned"
+framework: "The Faithful"
 audience_fit: "unrated"
 proof: "unchecked"
 window_start: null

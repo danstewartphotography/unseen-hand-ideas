@@ -4,7 +4,7 @@ status: "queued"
 queue: 40
 lane: "Pulpit & Scandal"
 shape: "F"
-framework: "unassigned"
+framework: "The Faithful"
 audience_fit: "unrated"
 proof: "unchecked"
 window_start: null

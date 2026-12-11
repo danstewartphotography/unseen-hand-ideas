@@ -4,7 +4,7 @@ status: "queued"
 queue: 38
 lane: "Saints & Relics"
 shape: "D"
-framework: "unassigned"
+framework: "The Faithful"
 audience_fit: "unrated"
 proof: "unchecked"
 window_start: null

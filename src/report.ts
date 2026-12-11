@@ -27,7 +27,7 @@ export function buildReport(ideas: Idea[], today: string): string {
         "## Needs Dan's attention",
         "",
         ...(missed.length ? missed.map((m) => `- ${m}`) : ["- No missed date windows."]),
-        `- ${noFramework} of ${queue.length} queued ideas have no Faithful / Fallen / Moral Secularist label yet.`,
+        ...(noFramework ? [`- ${noFramework} of ${queue.length} queued ideas have no Faithful / Fallen / Moral Secularist label yet.`] : []),
         `- ${noFit} of ${queue.length} queued ideas have no audience-fit rating yet.`,
         "",
         "## Production queue",

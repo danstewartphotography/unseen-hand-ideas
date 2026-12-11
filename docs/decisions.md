@@ -25,3 +25,9 @@ Newest at the bottom. What was chosen, and why.
 ## 2026-12-11: #32 vs #33 order (Issue #2)
 - **Dan chose the Production Order:** #32 Elisabeth Elliot, then #33 Kathryn Kuhlman. The Upload Test Log is wrong on this.
 - Swapping them would have put 4 Pulpit & Scandal videos in #23-#32, breaking the 3-in-10 lane rule.
+
+## 2026-12-11: Framework labels for the queue (Issue #3)
+- Researcher proposed, Dan approved "for now": 12 The Faithful, 7 The Fallen, 0 The Moral Secularist.
+- Close calls Dan kept as proposed: Kuhlman (Fallen), McPherson (Fallen), Savonarola (Fallen), MLK (Faithful).
+- The three labels aren't defined anywhere yet. Working meaning: Faithful = faith held or drove them; Fallen = a believer or church figure who fell; Moral Secularist = a non-religious person whose story turns on moral conviction.
+- New test: every queued idea must have a label.

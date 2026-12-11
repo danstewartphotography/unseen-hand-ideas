@@ -4,7 +4,7 @@ status: "queued"
 queue: 24
 lane: "Faith Under Pressure"
 shape: "B"
-framework: "unassigned"
+framework: "The Faithful"
 audience_fit: "unrated"
 proof: "unchecked"
 window_start: null

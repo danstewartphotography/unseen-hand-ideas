@@ -7,7 +7,6 @@ _Generated 2026-12-10 from the files in `ideas/`. Don't edit by hand; run `npm r
 ## Needs Dan's attention
 
 - No missed date windows.
-- 19 of 19 queued ideas have no Faithful / Fallen / Moral Secularist label yet.
 - 19 of 19 queued ideas have no audience-fit rating yet.
 
 ## Production queue

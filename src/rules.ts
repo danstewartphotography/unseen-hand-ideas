@@ -80,3 +80,8 @@ export function checkMissedWindows(ideas: Idea[], today: string): string[] {
         .filter((i) => (i.status === "queued" || i.status === "backlog") && i.window_end && i.window_end < today)
         .map((i) => `${i.queue ? `#${i.queue} ` : ""}"${i.title}" missed its window (${i.window_end}). Move it to next year's window.`);
 }
+
+/** Every queued idea has a framework label: The Faithful, The Fallen or The Moral Secularist (Issue #3). */
+export function checkFrameworkLabel(queue: Idea[]): string[] {
+    return queue.filter((i) => i.framework === "unassigned").map((i) => `#${i.queue} "${i.title}" has no Faithful / Fallen / Moral Secularist label`);
+}

@@ -4,7 +4,7 @@ status: "queued"
 queue: 25
 lane: "Pulpit & Scandal"
 shape: "C"
-framework: "unassigned"
+framework: "The Fallen"
 audience_fit: "unrated"
 proof: "weak"
 window_start: null

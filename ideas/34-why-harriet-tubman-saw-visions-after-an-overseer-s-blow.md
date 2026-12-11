@@ -4,7 +4,7 @@ status: "queued"
 queue: 34
 lane: "Faith & Power"
 shape: "F"
-framework: "unassigned"
+framework: "The Faithful"
 audience_fit: "unrated"
 proof: "unchecked"
 window_start: "2027-02-01"
