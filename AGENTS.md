@@ -30,7 +30,7 @@ Read this whole file before doing anything. These rules win over anything you th
 - Judge every topic by three tests: **does it hit a nerve, is YouTube missing it, can the data back it up.** Every claim needs solid data.
 - **Never avoid hot or controversial topics** or water them down. But no bias left or right: same scrutiny for every source.
 - **Audience:** mostly U.S. men 65+. Figures and events from 1950s–1990s American Christianity fit best. Pre-1900 or overseas history without a modern American hook underperforms. Full profile: `docs/audience-profile.md`. (Tested: every queued idea must be rated high / medium / low.)
-- **Proof** comes from vidIQ outlier checks (big views relative to the channel's size). Discount news clips, music compilations, podcasts and tiny channels.
+- **Proof** comes from vidIQ outlier checks (big views relative to the channel's size). Discount news clips, music compilations, podcasts and tiny channels. Brainstorm ideas with vidIQ and Claude, not other AI tools.
 - **The queue only holds proven, on-audience ideas.** After a real vidIQ check, anything with low audience fit or weak/unchecked proof goes back to the backlog (never deleted). (Tested.)
 
 ## Packaging & rotation rules (enforced by tests in `src/rules.test.ts`)

@@ -18,6 +18,8 @@ Rules marked **[tested]** are enforced by `src/rules.test.ts`.
 - No shape takes more than 3 of any 10 titles. **[tested]**
 - Under 60 characters. **[tested]** Every number must match its source.
 - The first 45 seconds must pay off the title's promise.
+- Brainstorming many topics from one proven title pattern is fine, but those ideas still obey the shape rotation above, so spread them out.
+- Before an idea is queued, search its exact title on YouTube. If a big video already uses it, rewrite the title or drop the idea. A small, low-view match is fine.
 
 ## 2. Script structures: rotate four
 1. **Climax first:** open on the turning point, then tell the story in order back up to it.
@@ -30,7 +32,7 @@ Don't use the same structure on two videos in a row.
 ## 3. Openers, hook questions, closers
 - **Openers (rotate):** an object or document · a quote in the subject's own words · a number · a scene set at a place · a present-day mirror. "The most [superlative] person in America…" is retired for now.
 - **Hook question shapes (rotate):** How did…? · Which was it, A or B? · Why would…? · What did they know? · Who…? Never the same shape as the last two scripts.
-- **Belief-correcting setups** ("They had no idea…", "They have it backwards") limited to 1 in 4 scripts.
+- **Belief-correcting setups** ("They had no idea…", "They have it backwards", "Why you're wrong about…") limited to 1 in 4 scripts.
 - **Closers (rotate):** verdict to the viewer · return to the opening object · hand off to the next video · end on an open fact · the subject's own last words. A one-line moral closer is limited to 1 in 4. No "not X, he was Y" lines.
 - **Calls to action (rotate):** a comment question about the verdict · "Who should we cover next?" · a pointer to a related video · an invitation to check the sources. No subscribe boilerplate.
 
@@ -40,7 +42,7 @@ Don't use the same structure on two videos in a row.
 - **Main subject:** rotate person · place · object · document · archival photo. Lean away from single faces.
 - **Shot:** alternate close-up and wide.
 - **Model thumbnail:** never the same reference on two videos in a row.
-- **Text:** 2–4 words, never repeating a title word, adding a fact paid off in the first 45 seconds.
+- **Text:** 2–4 words, never repeating a title word (even if the model thumbnail does), adding a fact paid off in the first 45 seconds.
 
 ## 5. Topic lanes
 | Lane | What fits |

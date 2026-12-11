@@ -72,3 +72,7 @@ Newest at the bottom. What was chosen, and why.
 
 ## 2026-12-11: Caps apply to short queues
 - Dan approved: when the queue has fewer than 10 videos, the "max 3 per 10" lane and shape caps apply to the whole queue. Tested.
+
+## 2026-12-11: Lessons from the Skool course, "Find Video Ideas" lesson
+- Dan approved five calls where the course and our rules differed: brainstorming from one proven title pattern is fine but ideas still rotate shapes; "Why you're wrong about…" counts toward the 1-in-4 belief-correcting cap; thumbnail text still never repeats a title word; brainstorm with vidIQ and Claude, not Gemini; new rule: search the exact title on YouTube before queueing and drop or retitle if a big video already uses it.
+- Not tested: these need judgment or a live YouTube search. Transcript kept off GitHub (course material is confidential).
