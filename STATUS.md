@@ -2,7 +2,7 @@
 
 _Generated 2026-12-10 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
 
-**20** published · **19** in the queue · **23** in backlog · **1** on hold · **9** skipped
+**20** published · **7** in the queue · **35** in backlog · **1** on hold · **9** skipped
 
 ## Needs Dan's attention
 
@@ -13,24 +13,12 @@ _Generated 2026-12-10 from the files in `ideas/`. Don't edit by hand; run `npm r
 | # | Title | Lane | Shape | Proof | Window |
 |---|---|---|---|---|---|
 | 23 | Aimee Semple McPherson: Presumed Dead for 36 Days | Pulpit & Scandal | A | moderate | any time |
-| 24 | A Catholic Priest Came Up With the Big Bang | Faith Under Pressure | B | unchecked | any time |
-| 25 | Oral Roberts Needed $8M. A Dog Track Owner Gave $1.3M | Pulpit & Scandal | C | weak | any time |
-| 26 | What Did Mother Teresa's Secret Letters Say? | Faith Under Pressure | D | moderate | any time |
-| 27 | How Elvis Won Three Grammys Without a Rock Song | Famous Faith | E | weak | by 2027-01-08 |
-| 28 | Why the FBI Mailed Martin Luther King Jr. a Tape | Faith & Power | F | weak | by 2027-01-18 |
-| 29 | Jimmy Swaggart: Exposed by the Preacher He Exposed | Pulpit & Scandal | A | weak | any time |
-| 30 | The Church Put a Dead Pope on Trial | Saints & Relics | B | weak | any time |
-| 31 | Henry VIII Defended the Church. Then He Broke With Rome. | Faith & Power | C | unchecked | any time |
-| 32 | How Elisabeth Elliot Moved In With Her Husband's Killers | Faith Under Pressure | E | weak | any time |
-| 33 | Did Kathryn Kuhlman Heal Anyone? A Surgeon Checked. | Pulpit & Scandal | D | moderate | any time |
-| 34 | Why Harriet Tubman Saw Visions After an Overseer's Blow | Faith & Power | F | unchecked | 2027-02-01 to 2027-02-28 |
-| 35 | Saint Patrick: Kidnapped at 16 and Enslaved in Ireland | Saints & Relics | A | moderate | by 2027-03-17 |
-| 36 | Bob Dylan's Fans Booed Him for Singing About Jesus | Famous Faith | B | unchecked | any time |
-| 37 | Billy Sunday Left Pro Baseball. Then He Drew Millions. | Pulpit & Scandal | C | unchecked | 2027-03-20 to 2027-03-31 |
-| 38 | Was Joan of Arc a Heretic or a Saint? | Saints & Relics | D | unchecked | any time |
-| 39 | How a King Ended Up Whipped at Thomas Becket's Tomb | Faith & Power | E | unchecked | any time |
-| 40 | Why Charles Spurgeon Almost Quit Preaching at 22 | Pulpit & Scandal | F | unchecked | any time |
-| 41 | Savonarola: Burned in the Square Where He Held His Bonfire | Saints & Relics | A | unchecked | any time |
+| 24 | Why the FBI Mailed Martin Luther King Jr. a Tape | Faith & Power | F | moderate | by 2027-01-18 |
+| 25 | Did Kathryn Kuhlman Heal Anyone? A Surgeon Checked. | Pulpit & Scandal | D | moderate | any time |
+| 26 | Bob Dylan's Fans Booed Him for Singing About Jesus | Famous Faith | B | strong | any time |
+| 27 | Jimmy Swaggart: Exposed by the Preacher He Exposed | Pulpit & Scandal | A | moderate | any time |
+| 28 | What Did Mother Teresa's Secret Letters Say? | Faith Under Pressure | D | moderate | any time |
+| 29 | Billy Sunday Left Pro Baseball. Then He Drew Millions. | Pulpit & Scandal | C | moderate | 2027-03-20 to 2027-03-31 |
 
 ## Backlog (best proof first)
 
@@ -40,18 +28,28 @@ _Generated 2026-12-10 from the files in `ideas/`. Don't edit by hand; run `npm r
 | How A Christmas Carol Reinvented Christmas | backlog | moderate |
 | Russell Brand's Conversion | hold | moderate |
 | Sailors Stole the Real Santa's Bones in 1087 | backlog | moderate |
+| Saint Patrick: Kidnapped at 16 and Enslaved in Ireland | backlog | moderate |
 | St. Augustine: The Sinner Who Shaped the West | backlog | moderate |
 | Van Gogh, the Failed Preacher | backlog | moderate |
 | Why You're Wrong About Jeffrey Dahmer's Fate | backlog | moderate |
+| How Elisabeth Elliot Moved In With Her Husband's Killers | backlog | weak |
+| How Elvis Won Three Grammys Without a Rock Song | backlog | weak |
 | Louis Zamperini | backlog | weak |
+| Oral Roberts Needed $8M. A Dog Track Owner Gave $1.3M | backlog | weak |
+| The Church Put a Dead Pope on Trial | backlog | weak |
+| Why Harriet Tubman Saw Visions After an Overseer's Blow | backlog | weak |
+| A Catholic Priest Came Up With the Big Bang | backlog | unchecked |
 | Daddy Yankee | backlog | unchecked |
 | Evangelicals in American Politics | backlog | unchecked |
 | Harvard Is Worse Than You Thought | backlog | unchecked |
+| Henry VIII Defended the Church. Then He Broke With Rome. | backlog | unchecked |
+| How a King Ended Up Whipped at Thomas Becket's Tomb | backlog | unchecked |
 | Jordan Peterson | backlog | unchecked |
 | Kanye West (Ye) | backlog | unchecked |
 | Kendrick Lamar | backlog | unchecked |
 | Rick Rescorla | backlog | unchecked |
 | Ruby Bridges | backlog | unchecked |
+| Savonarola: Burned in the Square Where He Held His Bonfire | backlog | unchecked |
 | Shia LaBeouf | backlog | unchecked |
 | The Giants of Genesis | backlog | unchecked |
 | The Gospel of Wealth (Carnegie and Rockefeller) | backlog | unchecked |
@@ -59,4 +57,6 @@ _Generated 2026-12-10 from the files in `ideas/`. Don't edit by hand; run `npm r
 | The Saudi "Tower of Babel" | backlog | unchecked |
 | The Story Behind "This Is My Father's World" | backlog | unchecked |
 | The Whiskey Wars | backlog | unchecked |
+| Was Joan of Arc a Heretic or a Saint? | backlog | unchecked |
+| Why Charles Spurgeon Almost Quit Preaching at 22 | backlog | unchecked |
 | William Tyndale | backlog | unchecked |

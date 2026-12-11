@@ -40,3 +40,12 @@ Newest at the bottom. What was chosen, and why.
 - Judgment call: older *American* stories (McPherson, Tubman, Billy Sunday) rated medium, since every weak example in the profile is non-U.S.
 - Ratings are judgment against the profile, not measured data. Dan wants low-fit or unproven videos dropped once the vidIQ proof check (Issue #5) is done.
 - New test: every queued idea must have a rating.
+
+## 2026-12-11: Proof checks and queue cut (Issues #5, #6)
+- **Proof thresholds used** (21 vidIQ outlier searches, 105 credits): strong = 2+ on-topic results at 50K+ views and 3x+, one at 10x+; moderate = 1+ on-topic result at 30K+ and 2x+; weak = nothing that counts after discounting news, music compilations, podcasts and tiny channels.
+- **Results:** Dylan strong; MLK/FBI, Swaggart (borderline), Billy Sunday moderate; Oral Roberts, Elvis, Elliot, Tubman weak.
+- **New permanent rule from Dan:** low fit or weak/unchecked proof leaves the queue for the backlog. Added to `AGENTS.md` with a test.
+- **Queue cut from 19 to 7**, Dan approved: McPherson, MLK/FBI, Kuhlman, Dylan, Swaggart, Mother Teresa, Billy Sunday (queue 23-29). 12 moved to backlog with lane/shape/labels kept.
+- Swaggart kept despite borderline proof: topical after his July 2025 death and a new Netflix documentary.
+- **Watch:** 4 of 7 queued are Pulpit & Scandal. The 3-in-10 lane cap will bite once the queue grows past 10.
+- **Dates not checked against real calendar:** no upload cadence is recorded. MLK (by Jan 18) is slot 24; Billy Sunday (Mar 20-31) is last.

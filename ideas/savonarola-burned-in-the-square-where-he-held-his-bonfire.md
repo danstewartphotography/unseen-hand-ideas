@@ -1,7 +1,6 @@
 ---
 title: "Savonarola: Burned in the Square Where He Held His Bonfire"
-status: "queued"
-queue: 41
+status: "backlog"
 lane: "Saints & Relics"
 shape: "A"
 framework: "The Fallen"

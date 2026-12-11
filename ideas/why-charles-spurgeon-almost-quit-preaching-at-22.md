@@ -1,7 +1,6 @@
 ---
 title: "Why Charles Spurgeon Almost Quit Preaching at 22"
-status: "queued"
-queue: 40
+status: "backlog"
 lane: "Pulpit & Scandal"
 shape: "F"
 framework: "The Faithful"

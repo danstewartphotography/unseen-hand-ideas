@@ -1,7 +1,6 @@
 ---
 title: "Was Joan of Arc a Heretic or a Saint?"
-status: "queued"
-queue: 38
+status: "backlog"
 lane: "Saints & Relics"
 shape: "D"
 framework: "The Faithful"

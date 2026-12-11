@@ -90,3 +90,14 @@ export function checkFrameworkLabel(queue: Idea[]): string[] {
 export function checkAudienceFit(queue: Idea[]): string[] {
     return queue.filter((i) => i.audience_fit === "unrated").map((i) => `#${i.queue} "${i.title}" has no audience-fit rating`);
 }
+
+/** Dan's rule (2026-12-11): a queued idea needs real proof (moderate or strong) and an audience fit above low.
+ *  Anything weaker goes back to the backlog, never deleted. */
+export function checkQueueQuality(queue: Idea[]): string[] {
+    const problems: string[] = [];
+    for (const i of queue) {
+        if (i.audience_fit === "low") problems.push(`#${i.queue} "${i.title}" has low audience fit; move it to the backlog`);
+        if (i.proof !== "moderate" && i.proof !== "strong") problems.push(`#${i.queue} "${i.title}" has ${i.proof ?? "no"} proof; move it to the backlog`);
+    }
+    return problems;
+}

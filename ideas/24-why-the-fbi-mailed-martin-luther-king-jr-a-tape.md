@@ -1,12 +1,12 @@
 ---
 title: "Why the FBI Mailed Martin Luther King Jr. a Tape"
 status: "queued"
-queue: 28
+queue: 24
 lane: "Faith & Power"
 shape: "F"
 framework: "The Faithful"
 audience_fit: "high"
-proof: "weak"
+proof: "moderate"
 window_start: null
 window_end: "2027-01-18"
 drive: "https://drive.google.com/drive/folders/1arr0_k9IO6yrv6VhIkDhi7JY8G99raJU"
@@ -16,7 +16,7 @@ drive: "https://drive.google.com/drive/folders/1arr0_k9IO6yrv6VhIkDhi7JY8G99raJU
 
 ## Proof
 
-Only news clips (NBC Chicago 84.2K, 97x). Biggest name on the list.
+Wicked Histories "Martin Luther King: The Untold True Story of his Private Life & The Women the FBI Watched" 167.9K (2.6x); WW2 Memento "JFK vs. Hoover: The Director Who Blackmailed Presidents" 77.9K (16x, adjacent). Biggest name on the list.
 
 ## Notes
 

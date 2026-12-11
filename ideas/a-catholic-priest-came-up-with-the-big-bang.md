@@ -1,7 +1,6 @@
 ---
 title: "A Catholic Priest Came Up With the Big Bang"
-status: "queued"
-queue: 24
+status: "backlog"
 lane: "Faith Under Pressure"
 shape: "B"
 framework: "The Faithful"

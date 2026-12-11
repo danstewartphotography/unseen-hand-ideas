@@ -1,7 +1,6 @@
 ---
 title: "How Elvis Won Three Grammys Without a Rock Song"
-status: "queued"
-queue: 27
+status: "backlog"
 lane: "Famous Faith"
 shape: "E"
 framework: "The Faithful"
@@ -16,4 +15,4 @@ drive: "https://drive.google.com/drive/folders/1prddAFiS-SAOR_LRXJmmkeFCRNBf6oad
 
 ## Proof
 
-Only gospel-music compilations (ElvisMixer 103.3K, 12x).
+Only gospel-music compilations and reactions (ElvisMixer "Acoustic Elvis - Gospel" 120.7K, 12x; Sebs Duran reaction 118.2K, 3.7x). Elvis bios do well (Amplified "The Elvis Presley You Never Knew" 101K, 11x) but none on his faith or Grammys.
