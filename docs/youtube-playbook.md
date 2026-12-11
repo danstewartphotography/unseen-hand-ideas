@@ -40,7 +40,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 
 ## Making the thumbnail
 - **Use the `model-matched-thumbnails` skill**, with Claude as the designer. Start once the title and script are locked. It replaces `thumbnail-brief-builder` whenever Claude makes the finished images.
-- **Steps:** find about 12 proven outlier thumbnails and look at each one, narrow to 6, build one thumbnail per model on one real photo, check each against its model, then pick 1 to 3 finals from the numbers for Dan to approve.
+- **Steps:** find about 12 proven outlier thumbnails and look at each one, narrow to 6, build one thumbnail per model on one photo, check each against its model, then pick 1 to 3 finals from the numbers for Dan to approve.
 - **Where models come from:** our niche or close ones first, so viewers know what to expect. Crossing into other niches is fine when the format clearly carries over (a person documentary can borrow a news or true-crime look, not a food one).
 - **Copy the model's look exactly:** layout, font, color grade, text boxes and arrows. Only the subject changes.
 - **Real people get real photos.** If the video is about a real person, use a real photo of them, never an AI version. Credit every CC-licensed photo in the description.
