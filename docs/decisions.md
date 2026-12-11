@@ -49,3 +49,6 @@ Newest at the bottom. What was chosen, and why.
 - Swaggart kept despite borderline proof: topical after his July 2025 death and a new Netflix documentary.
 - **Watch:** 4 of 7 queued are Pulpit & Scandal. The 3-in-10 lane cap will bite once the queue grows past 10.
 - **Dates not checked against real calendar:** no upload cadence is recorded. MLK (by Jan 18) is slot 24; Billy Sunday (Mar 20-31) is last.
+
+## 2026-12-11: Lane balance in the 7-video queue
+- 4 of 7 queued are Pulpit & Scandal. Dan chose to leave it: new ideas will be slotted in between them. The existing 3-in-10 lane test catches it automatically once the queue reaches 10, so no test change.
