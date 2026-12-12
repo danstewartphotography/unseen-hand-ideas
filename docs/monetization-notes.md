@@ -16,4 +16,5 @@ Reference only, not rules yet. Dan hasn't started affiliates or sponsors. When h
 - Best fits: products tied to the niche, software and finance companies, investor-backed startups. Avoid anything against your values (gambling) and risky ones (crypto).
 - A sponsor read is 60 to 90 seconds, looks like a normal YouTube ad, and leans on proof (reviews, real numbers).
 - Get every deal in writing: length of the read, publish date, pay, and the counting window.
-- Open question for Dan: no sponsor tied to a person or group the video covers, to keep the reporting fair.
+- Dan (2026-12-12): a sponsor should relate to the video, even if only a small part of it.
+- Open until sponsors start: no sponsor tied to a person or group the video covers, to keep the reporting fair.
