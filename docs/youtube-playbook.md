@@ -88,7 +88,10 @@ General rules Dan approved from his course and testing. They apply to **every ch
   2. Give it a completely new title and thumbnail from a proven model.
   3. Change the hook by adding or cutting a line or two, and swap one or two clips and one music track, so YouTube treats it as new.
   4. Re-upload (timing doesn't matter) and note it in the upload log.
-  Don't overdo it: YouTube often shows older videos to new viewers once a channel grows. A promising video with a whole new idea can also be taken down and kept for later.
+  Don't overdo it: YouTube often shows older videos to new viewers once a channel grows. So:
+  - Only redo a video that is stuck by the numbers above, or one you have a clearly better title and thumbnail idea for. A promising video with a whole new idea can be taken down and kept for later.
+  - Keep anything still getting steady views, even small ones.
+  - At most one re-upload a week, posted between new videos, never in place of one.
 
 ## Optional growth tactic
 - **Positive video about a living, famous person with a big following**, then send them a short message with the link. A share can kick-start a new channel. Never frame it as negative clickbait.

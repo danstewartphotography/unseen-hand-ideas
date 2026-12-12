@@ -130,3 +130,6 @@ Newest at the bottom. What was chosen, and why.
 
 ## 2026-12-12: Stuck video check
 - From Edward (call 20 Nov, Skool message 29 Nov; re-upload method from the June calls). Dan picked option A: a day-7 check in the playbook for any channel. Under about 500 impressions or 50 views with no thumbnail-test winner means take it down, repackage (new title and thumbnail, hook and a few clips and one track changed) and re-upload.
+
+## 2026-12-12: Limits on re-uploads
+- Dan asked Claude to set the process. Added to the stuck video check: only stuck videos or ones with a clearly better packaging idea; keep anything with steady views; at most one re-upload a week, between new videos.
