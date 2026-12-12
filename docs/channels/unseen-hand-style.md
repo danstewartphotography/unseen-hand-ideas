@@ -2,10 +2,10 @@
 
 The editing style file for The Unseen Hand. Channel-specific: the general workflow in `docs/youtube-playbook.md` stays channel-neutral.
 
-- **Working copy (what the video editor reads):** `/Volumes/DSP TRAVEL/VP Editor/Styles/STYLE_unseen_hand.md` on Dan's drive. Measurements and contact sheets sit next to it in `darkdocs_ref`, `epichistory_ref`, `ntgg_ref`.
-- **Style test clip:** `/Volumes/DSP TRAVEL/VP Editor/Styles/Unseen Hand Style Test v2.mp4` (19 s, 1960 Universal Newsreel footage, placeholder voice).
+- **Working copy (what the video editor reads):** `/Volumes/DSP TRAVEL/VP Editor/Styles/STYLE_unseen_hand_v2.md` (v1 kept beside it) on Dan's drive. Measurements and contact sheets sit next to it in `darkdocs_ref`, `epichistory_ref`, `ntgg_ref`.
+- **Style test clip:** `/Volumes/DSP TRAVEL/VP Editor/Styles/Unseen Hand Style Test v2.mp4` (19 s, 1960 Universal Newsreel footage, placeholder voice). Phone copy in Drive: Faceless YouTube / ~ Channel - Unseen Hand / Style tests.
 - Built 2026-12-11 with the VP style-match tool, from frame-by-frame measurements plus contact-sheet and transcript review.
-- **Differs from the drive copy:** clips capped at about 10 s on screen (playbook rule), not 15 s. Fix the drive copy in the next version.
+- Clips stay on screen about 10 s at most (playbook rule). A longer soundbite keeps its audio and captions while the picture cuts to other footage.
 
 References (Dan's picks, a 3-way blend):
 1. Dark Docs, "The Most Dangerous Man the US Army Ever Created" (youtube.com/watch?v=B3huXX377GA, 22:20). Wins on: look, grade, pacing, camera motion.
