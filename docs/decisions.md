@@ -140,3 +140,6 @@ Newest at the bottom. What was chosen, and why.
 
 ## 2026-12-12: Standard voiceover settings
 - Dan: always use ElevenLabs Studio, Dan S. voice, Eleven v4, Stability 0 (Creative), Clone strength 30%, then Adobe Podcast Enhance on defaults. In the playbook for every channel.
+
+## 2026-12-12: Sound effects are sourced, not made
+- Dan: source real recorded sound effects (Epidemic Sound first) rather than creating them from scratch. Added to the playbook's sound effects rule for every channel.
