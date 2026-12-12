@@ -41,6 +41,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Clips add credibility.** Use news or documentary clips that back up a claim. Keep any single clip under about 10 seconds on screen (cover longer ones with other footage) and credit the source if you lean on it.
 - **One call to action**, with a reason (such as teasing the next video), placed right after the hook or midway, not at the end.
 - **Length:** 8 to 12 minutes for now (longer is fine when the story needs it). Write the script to fit.
+- **Voiceover settings (all channels):** Always made in ElevenLabs Studio (Dan's preference), Dan S. voice, Eleven v4, Stability all the way to Creative (0), Clone strength 30%. New projects start at 0.5 and 0, so change both before generating. Then Adobe Podcast Enhance on its default settings. Never a computer system voice, even for tests.
 - **Voiceover:** speed up through lists, slow down for the key line, vary how sentences end, and mark the words to stress in the script.
 - **Writing with AI:** give it the opening fact, what the middle covers and how it ends. Never just "write a video about X." Use deep research for the evidence. If it starts drifting from the rules, start a fresh chat.
 - **Final passes:** once the script is done, ask "Is there anything else my viewer would like to know about this story?" and add the good suggestions. Then do a couple of passes to remove AI-isms and filler lines.
