@@ -65,7 +65,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **No AI video or AI photos in the video** unless Dan asks for it. AI on thumbnails follows "Making the thumbnail" above.
 - **High-end animated graphics:** motion graphics, animated charts and maps, and text that animates in. Never plain text popping on and off; aim for a "whoa." Show a few key words or numbers when a stat, date, name or place is first said, matched exactly to the voiceover, marked in the script's [brackets], and checked for typos.
 - **Music matches each section's mood** (mystery, suspense, dark) and changes at least every section (2 to 3 minutes at most). The hook music is tense and loud enough. No songs with lyrics. Use Dan's Epidemic Sound subscription.
-- **Sound effects flow naturally** where they fit what's on screen (fire crackling over fire). Never stock swishes, harsh or cheesy sounds.
+- **Sound effects flow naturally** where they fit what's on screen (fire crackling over fire). Source real recorded sound effects (Dan's Epidemic Sound library first, then free public-domain libraries); never generate or synthesize them from scratch. Never stock swishes, harsh or cheesy sounds.
 - **Pace:** run the voiceover about 1.1 to 1.2 times speed, cut silences, and get to the point in the first seconds. Open on real footage of the actual event.
 - **Filters stay light;** never an old-film filter on modern footage. Reused clips are the exception: a stronger filter, on-screen text and none of their original music, for copyright.
 - **Point the viewer's eye** with circles or highlights. Show real images early.
