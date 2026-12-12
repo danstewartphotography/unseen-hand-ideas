@@ -116,3 +116,10 @@ Newest at the bottom. What was chosen, and why.
   4. Unused thumbnail versions in Drive can be deleted (exception added to guardrail 6).
   5. Success is judged by the playbook benchmarks (4% CTR passes, 5% is a hit), not the skill's 4.5% default.
 - Pre-photo subjects: a museum scan of a painting, engraving or manuscript counts as the real photo.
+
+## 2026-12-12: Coach feedback and final course rules
+- Source: coaches' replies on Dan's 187 Skool posts, his Skool messages with the coaches, and the Skool bonus lesson on AI editing. Raw exports stay on Dan's drive.
+- Dan approved for every channel (playbook): the coach rules on scripts, packaging and editing; final "anything else my viewer would like to know?" pass and AI-ism passes; [bracket] editor notes are ideas, not strict rules; natural context sound effects; high-end animated graphics for on-screen text; the four AI editor plugin rules; posting 1 to 2 times a week (3 fine); 8 to 12 minute videos for now.
+- Dan: his editing style is established; only graphics and how information comes on screen change per channel.
+- Dan: slang titles are fine when they perform; don't announce neutrality; the coaches' Gemini and AI-image advice is outdated (Claude for scripts, model-matched thumbnails).
+- Not rules yet: sponsor fit stays in `docs/monetization-notes.md`; weekly idea scout approved in principle, sources still open.

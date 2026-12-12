@@ -12,6 +12,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Thumbnails are made with Claude or another AI tool**, never a paid designer.
 - **Find ideas outside YouTube:** books, documentaries, articles, news specials, films. A topic another channel proved is fair game, but do your own research and find your own angle. Never reuse their script; only short clips.
 - **Current events:** publish fast, or make an evergreen history version with a nod to today at the end.
+- **Check the subject's recent track record.** Before committing, make sure recent videos on the subject did well.
 - **You don't need to be an expert.** Being one step ahead of the viewer is enough; check every fact anyway.
 
 ## Packaging
@@ -21,22 +22,31 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Faces:** use a face when the script is about a specific person or a famous person comes up in it.
 - **Contrast:** the subject must stand out from the background (thick outline or shadow, or a darkened or blurred background). Text needs a heavy shadow to read on a phone.
 - **Thumbnail text adds something new**, never a word already in the title.
+- **Start every thumbnail from a proven one** and stay close to it: fewer, bigger elements, realistic skin, upscaled, 16:9.
+- **Use the most recognizable face.** Avoid symbols YouTube may hide (such as swastikas).
+- **Don't give the payoff away in the title.** If few people know the person, lead with the story's tension, not their name.
+- **Slang in titles is fine** when it's likely to perform better. YouTube performance decides.
 - **Double down on a winner.** When a title and thumbnail format clearly wins on real numbers (see the benchmarks below), make more videos in it as a series. This applies to every channel and overrides title-shape rotation for that series.
 
 ## Scripts
 - **Aim for 90% entertainment, 10% teaching.** Story first. This never loosens the channel's fact and sourcing rules.
 - **Open with what viewers haven't heard**, not the part of the story they already know.
 - **Hooks: use one of four proven types:** minute by minute, climax first, controversial hot take, or how it happened.
-- **Show, don't tell.** Open on the most striking image or fact ("This is a..."), never a broad overview.
+- **Show, don't tell.** Open on the most striking image or fact ("This is a..."), never a broad overview. Show horror or wonder through facts and stories, not adjectives like "horrifying".
+- **The hook speaks to the title and thumbnail in its first lines,** and can end by asking the title's question outright.
+- **Build up to a complex verdict.** Don't state a nuanced argument in full at the start; let the evidence get there.
 - **Simple words.** Write so a child could follow it; explain any hard word right after using it.
+- **Conversational, not academic.** Use contractions, vary sentence length, avoid going technical, and keep the conclusion short.
 - **Cliffhangers.** End every section with a line that makes the viewer need the next one.
 - **Clips add credibility.** Use news or documentary clips that back up a claim. Keep any single clip under about 10 seconds on screen (cover longer ones with other footage) and credit the source if you lean on it.
 - **One call to action**, with a reason (such as teasing the next video), placed right after the hook or midway, not at the end.
-- **Length:** aim for 8 to 16 minutes.
+- **Length:** 8 to 12 minutes for now (longer is fine when the story needs it). Write the script to fit.
 - **Voiceover:** speed up through lists, slow down for the key line, vary how sentences end, and mark the words to stress in the script.
-- **Writing with AI:** give it the opening fact, what the middle covers and how it ends. Never just "write a video about X."
+- **Writing with AI:** give it the opening fact, what the middle covers and how it ends. Never just "write a video about X." Use deep research for the evidence. If it starts drifting from the rules, start a fresh chat.
+- **Final passes:** once the script is done, ask "Is there anything else my viewer would like to know about this story?" and add the good suggestions. Then do a couple of passes to remove AI-isms and filler lines.
+- **Editor notes go in [brackets]** in the script, with links. They're ideas for the editor to stay close to, not strict rules.
 - **One script document per video:** thumbnail and title ideas, YouTube's ad-friendliness checklist (answered honestly), sources and clip links, outline, then the script.
-- **Follow the evidence to its verdict.** Same scrutiny for every source, but no false balance: when the facts clearly favor one side, say so. Personality is welcome; feelings never outweigh facts.
+- **Follow the evidence to its verdict.** Same scrutiny for every source, but no false balance: when the facts clearly favor one side, say so. Don't announce neutrality ("let's follow the facts"); just let the evidence lead. Personality is welcome; feelings never outweigh facts.
 
 ## Making the thumbnail
 - **Use the `model-matched-thumbnails` skill**, with Claude as the designer. Start once the title and script are locked. It replaces `thumbnail-brief-builder` whenever Claude makes the finished images.
@@ -50,17 +60,23 @@ General rules Dan approved from his course and testing. They apply to **every ch
 
 ## Editing
 - **Clean audio beats fancy editing.** No wind, hum or background noise.
-- **Copy the editing style of a proven channel in your niche.** For history: slow zooms on classic paintings and photos with dramatic music.
+- **Dan's editing style is established** (pacing, graphics, video types). Per channel, only the graphics and how information comes on screen change, modeled on a proven channel in the niche. Keep a one-page style guide per channel: one font and three reference channels, each with an example.
 - **No AI video or AI photos in the video** unless Dan asks for it. AI on thumbnails follows "Making the thumbnail" above.
-- **On-screen text: a few key words only** (e.g. just "200,000").
-- **Music matches each section's mood** (mystery, suspense, dark). Use Dan's Epidemic Sound subscription.
+- **High-end animated graphics:** motion graphics, animated charts and maps, and text that animates in. Never plain text popping on and off; aim for a "whoa." Show a few key words or numbers when a stat, date, name or place is first said, matched exactly to the voiceover, marked in the script's [brackets], and checked for typos.
+- **Music matches each section's mood** (mystery, suspense, dark) and changes at least every section (2 to 3 minutes at most). The hook music is tense and loud enough. No songs with lyrics. Use Dan's Epidemic Sound subscription.
+- **Sound effects flow naturally** where they fit what's on screen (fire crackling over fire). Never stock swishes, harsh or cheesy sounds.
+- **Pace:** run the voiceover about 1.1 to 1.2 times speed, cut silences, and get to the point in the first seconds. Open on real footage of the actual event.
+- **Filters stay light;** never an old-film filter on modern footage. Reused clips are the exception: a stronger filter, on-screen text and none of their original music, for copyright.
 - **Point the viewer's eye** with circles or highlights. Show real images early.
 - **Copyright:** add your own commentary, keep clips to about 10 seconds, credit sources, and trim anything YouTube Studio flags.
+- **Editing with the VP AI editor plugin:** give it the voiceover (raw is fine), the script with [bracket] notes, and one style video (saved once per channel). Real footage only: it never makes AI images unless Dan asks. Music from Epidemic Sound. Dan reviews the first draft before upload, using its review app.
 - **No outro.** End on the closing beat; any call to action there is a few words.
 
 ## Publishing
 - **Answer YouTube's "altered content" and ad-friendliness questions honestly.** Never fake a real person.
 - **Don't watch the numbers hour by hour.** After a day, review the title, thumbnail and hook with fresh eyes, and improve at least one thing in every upload.
+- **Post 1 to 2 times a week** (3 is fine).
+- **Skip cross-posting and Shorts for now.** Replying to comments helps very little; it's optional.
 - **Community posts use an image.** Put links in a pinned comment, not in the post.
 
 ## After launch: benchmarks
