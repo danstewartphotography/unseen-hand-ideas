@@ -123,3 +123,7 @@ Newest at the bottom. What was chosen, and why.
 - Dan: his editing style is established; only graphics and how information comes on screen change per channel.
 - Dan: slang titles are fine when they perform; don't announce neutrality; the coaches' Gemini and AI-image advice is outdated (Claude for scripts, model-matched thumbnails).
 - Not rules yet: sponsor fit stays in `docs/monetization-notes.md`; weekly idea scout approved in principle, sources still open.
+
+## 2026-12-12: Unseen Hand style references; playbook stays channel-neutral
+- Dan picked three editing style references for The Unseen Hand: NOT THE GOOD GIRL, Dark Docs, Epic History. They live in `docs/rotation-rules.md`, not the playbook.
+- Dan will reuse this workflow on other channels, so the playbook stays channel-neutral. Two Unseen Hand mentions were moved out of it.
