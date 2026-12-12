@@ -83,6 +83,12 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **CTR:** 4% passes, 5% is a hit.
 - **Retention:** 40% or more average.
 - **First 30 seconds:** at least 60% still watching.
+- **Stuck video check (day 7):** a video with fewer than about 500 impressions or about 50 views, where the thumbnail test couldn't pick a winner, counts as stuck. A video still growing slowly is left alone. For a stuck video:
+  1. Take it down.
+  2. Give it a completely new title and thumbnail from a proven model.
+  3. Change the hook by adding or cutting a line or two, and swap one or two clips and one music track, so YouTube treats it as new.
+  4. Re-upload (timing doesn't matter) and note it in the upload log.
+  Don't overdo it: YouTube often shows older videos to new viewers once a channel grows. A promising video with a whole new idea can also be taken down and kept for later.
 
 ## Optional growth tactic
 - **Positive video about a living, famous person with a big following**, then send them a short message with the link. A share can kick-start a new channel. Never frame it as negative clickbait.
