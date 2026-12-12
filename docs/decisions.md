@@ -133,3 +133,7 @@ Newest at the bottom. What was chosen, and why.
 
 ## 2026-12-12: Limits on re-uploads
 - Dan asked Claude to set the process. Added to the stuck video check: only stuck videos or ones with a clearly better packaging idea; keep anything with steady views; at most one re-upload a week, between new videos.
+
+## 2026-12-12: The Unseen Hand editing style file
+- Built from Dan's three references as a blend: Dark Docs decides look, grade, pacing and camera; Epic History decides maps, animated graphics, section cards and music; NOT THE GOOD GIRL decides how TV clips, news footage and headlines are used. Dan's rules override all three.
+- Lives in `docs/channels/unseen-hand-style.md` (channel-specific); the editor's working copy is on Dan's DSP TRAVEL drive. Clips stay under about 10 s on screen per the playbook.
