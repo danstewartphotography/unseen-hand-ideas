@@ -1,6 +1,6 @@
 # YouTube playbook (any channel)
 
-General rules Dan approved from his course and testing. They apply to **every channel Dan runs**, not just The Unseen Hand. Channel-specific rules (title shapes, lanes, thumbnail rotation) live in `docs/rotation-rules.md` and win where the two differ.
+General rules Dan approved from his course and testing. They apply to **every channel Dan runs**, not just The Unseen Hand. Keep this file channel-neutral. Each channel's specifics (title shapes, lanes, thumbnail rotation, reference channels, graphics, audience) live in its own files, for The Unseen Hand `docs/rotation-rules.md` and `docs/audience-profile.md`, and win where the two differ.
 
 ## Choosing a video idea
 - **Name the emotion.** Every idea states the feeling it gives the viewer (anger, awe, fear, hope, outrage, feeling smart). An idea that leaves people bored is dropped.
@@ -11,7 +11,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Brainstorm with vidIQ and Claude; write scripts with Claude.** Not other AI tools.
 - **Thumbnails are made with Claude or another AI tool**, never a paid designer.
 - **Find ideas outside YouTube:** books, documentaries, articles, news specials, films. A topic another channel proved is fair game, but do your own research and find your own angle. Never reuse their script; only short clips.
-- **Current events:** publish fast, or make an evergreen history version with a nod to today at the end.
+- **Current events:** publish fast, or make an evergreen version with a nod to today at the end.
 - **Check the subject's recent track record.** Before committing, make sure recent videos on the subject did well.
 - **You don't need to be an expert.** Being one step ahead of the viewer is enough; check every fact anyway.
 
@@ -85,7 +85,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **First 30 seconds:** at least 60% still watching.
 
 ## Optional growth tactic
-- **Positive video about a living, famous person with a big following**, then send them a short message with the link. A share can kick-start a new channel. Never frame it as negative clickbait. (Rarely fits The Unseen Hand, since most subjects have died.)
+- **Positive video about a living, famous person with a big following**, then send them a short message with the link. A share can kick-start a new channel. Never frame it as negative clickbait.
 
 ## Money
 - Not started yet. Notes for later: `docs/monetization-notes.md`.

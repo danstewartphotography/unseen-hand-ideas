@@ -55,6 +55,8 @@ Don't use the same structure on two videos in a row.
 Never the same lane twice in a row. **[tested]** No lane more than about 3 of any 10. **[tested]**
 
 ## 6. Visuals
+- **Editing style references (3):** NOT THE GOOD GIRL, Dark Docs, Epic History. These guide graphics and how information comes on screen.
+- Growth tactic note: the playbook's "positive video about a living famous person" rarely fits here, since most subjects have died.
 - Mix footage types in every video: real clips, photos, documents, maps, motion graphics.
 - No still holds longer than about 6 seconds without a camera move or cut.
 - No AI video or AI photos in the video unless Dan asks for it. AI on thumbnails: see section 4 and the playbook.
