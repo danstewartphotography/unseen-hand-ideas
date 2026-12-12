@@ -127,3 +127,6 @@ Newest at the bottom. What was chosen, and why.
 ## 2026-12-12: Unseen Hand style references; playbook stays channel-neutral
 - Dan picked three editing style references for The Unseen Hand: NOT THE GOOD GIRL, Dark Docs, Epic History. They live in `docs/rotation-rules.md`, not the playbook.
 - Dan will reuse this workflow on other channels, so the playbook stays channel-neutral. Two Unseen Hand mentions were moved out of it.
+
+## 2026-12-12: Stuck video check
+- From Edward (call 20 Nov, Skool message 29 Nov; re-upload method from the June calls). Dan picked option A: a day-7 check in the playbook for any channel. Under about 500 impressions or 50 views with no thumbnail-test winner means take it down, repackage (new title and thumbnail, hook and a few clips and one track changed) and re-upload.
