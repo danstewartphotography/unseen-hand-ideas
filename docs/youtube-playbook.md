@@ -75,6 +75,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Point the viewer's eye** with circles or highlights, but only once the voiceover mentions that thing, and only when it helps (no labels the viewer doesn't need). Show real images early.
 - **Copyright:** add your own commentary, keep clips to about 10 seconds, credit sources, and trim anything YouTube Studio flags.
 - **Editing with the VP AI editor plugin:** give it the video editor brief (made from the script with the `editor-creative-brief` skill), the voiceover and the channel's style file (saved once per channel). Real footage only: it never makes AI images unless Dan asks. Music from Epidemic Sound. Dan reviews the first draft before upload, using its review app.
+- **Look decisions:** when setting or changing a channel's look, show short comparison videos with 4 labeled options per element (text, graphics, sound) rather than whole test videos. Dan picks or mixes per element.
 - **No outro.** End on the closing beat; any call to action there is a few words.
 
 ## Publishing

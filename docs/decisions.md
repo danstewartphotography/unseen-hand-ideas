@@ -152,3 +152,6 @@ Newest at the bottom. What was chosen, and why.
 
 ## 2026-12-12: Workflow order and the editor brief
 - Dan: title, then thumbnail, then script, then a video editor brief; the AI editor makes the video from the brief. Added as the playbook's workflow order for every channel; the thumbnail step now starts after the title, before the script.
+
+## 2026-12-13: Look decisions use comparison videos
+- Dan: for look decisions on any channel, show short comparison videos with 4 labeled options per element, not whole test videos. In the playbook.
