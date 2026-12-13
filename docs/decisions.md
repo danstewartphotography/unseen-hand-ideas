@@ -149,3 +149,6 @@ Newest at the bottom. What was chosen, and why.
 
 ## 2026-12-12: On-screen timing and placement rules
 - From Dan's notes on the Unseen Hand final style test, approved for every channel: text lands as the words are spoken; callouts only once the voiceover mentions the thing and only when needed; text and graphics never cover faces; graphics centered unless placed on purpose. The VP editor's QA checks these automatically where it can.
+
+## 2026-12-12: Workflow order and the editor brief
+- Dan: title, then thumbnail, then script, then a video editor brief; the AI editor makes the video from the brief. Added as the playbook's workflow order for every channel; the thumbnail step now starts after the title, before the script.

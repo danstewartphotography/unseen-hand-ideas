@@ -2,6 +2,10 @@
 
 General rules Dan approved from his course and testing. They apply to **every channel Dan runs**, not just The Unseen Hand. Keep this file channel-neutral. Each channel's specifics (title shapes, lanes, thumbnail rotation, reference channels, graphics, audience) live in its own files, for The Unseen Hand `docs/rotation-rules.md` and `docs/audience-profile.md`, and win where the two differ.
 
+## Workflow order (every video)
+1. Idea, 2. title, 3. thumbnail, 4. script, 5. voiceover, 6. **video editor brief** written from the locked script with the `editor-creative-brief` skill, 7. the AI editor makes the video from that brief, 8. Dan reviews, 9. publish. The brief is what the AI editor reads; it never edits from the script alone.
+- **Editor brief format** (modeled on Dan's Bad for Business and Statistically Speaking briefs, e.g. "13. S&L Crisis: Editor Brief" in Drive): header with the locked script, VO file and runtime, plus "follow the channel style file; this brief only adds what's specific to this video"; exceptions to the style, each labeled EXCEPTION; 0. Dan's last notes, built in; 1. vibe and pacing (and the twist to protect); 2. emotional arc by section, with the dark moments; 3. visuals and B-roll (what to look for, where, and one recurring motif graphic); 4. music by section, including where it stops; 5. sound effects, and what to avoid; 6. on-screen text: every number, quote cards, name tags; 7. editor notes by section with timestamps and first/last lines; 8. things to avoid; 9. upload package (chapters, tags, end screen, description). Save it as a Google Doc in the video's Drive folder and a Markdown copy beside the script.
+
 ## Choosing a video idea
 - **Name the emotion.** Every idea states the feeling it gives the viewer (anger, awe, fear, hope, outrage, feeling smart). An idea that leaves people bored is dropped.
 - **Not overplayed.** Best is a story YouTube hasn't covered. If it has been covered a lot, the idea needs one fresh angle: a smaller story inside the big one, the opposite side of the argument, a new argument, or new information since the big videos came out.
@@ -50,7 +54,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Follow the evidence to its verdict.** Same scrutiny for every source, but no false balance: when the facts clearly favor one side, say so. Don't announce neutrality ("let's follow the facts"); just let the evidence lead. Personality is welcome; feelings never outweigh facts.
 
 ## Making the thumbnail
-- **Use the `model-matched-thumbnails` skill**, with Claude as the designer. Start once the title and script are locked. It replaces `thumbnail-brief-builder` whenever Claude makes the finished images.
+- **Use the `model-matched-thumbnails` skill**, with Claude as the designer. Start once the title is locked, before the script. It replaces `thumbnail-brief-builder` whenever Claude makes the finished images.
 - **Steps:** find about 12 proven outlier thumbnails and look at each one, narrow to 6, build one thumbnail per model on one photo, check each against its model, then pick 1 to 3 finals from the numbers for Dan to approve.
 - **Where models come from:** our niche or close ones first, so viewers know what to expect. Crossing into other niches is fine when the format clearly carries over (a person documentary can borrow a news or true-crime look, not a food one).
 - **Copy the model's look exactly:** layout, font, color grade, text boxes and arrows. Only the subject changes.
@@ -70,7 +74,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Filters stay light;** never an old-film filter on modern footage. Reused clips are the exception: a stronger filter, on-screen text and none of their original music, for copyright.
 - **Point the viewer's eye** with circles or highlights, but only once the voiceover mentions that thing, and only when it helps (no labels the viewer doesn't need). Show real images early.
 - **Copyright:** add your own commentary, keep clips to about 10 seconds, credit sources, and trim anything YouTube Studio flags.
-- **Editing with the VP AI editor plugin:** give it the voiceover (raw is fine), the script with [bracket] notes, and one style video (saved once per channel). Real footage only: it never makes AI images unless Dan asks. Music from Epidemic Sound. Dan reviews the first draft before upload, using its review app.
+- **Editing with the VP AI editor plugin:** give it the video editor brief (made from the script with the `editor-creative-brief` skill), the voiceover and the channel's style file (saved once per channel). Real footage only: it never makes AI images unless Dan asks. Music from Epidemic Sound. Dan reviews the first draft before upload, using its review app.
 - **No outro.** End on the closing beat; any call to action there is a few words.
 
 ## Publishing
