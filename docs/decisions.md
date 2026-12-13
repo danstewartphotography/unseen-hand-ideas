@@ -146,3 +146,6 @@ Newest at the bottom. What was chosen, and why.
 
 ## 2026-12-12: Unseen Hand style elements picked
 - Dan judged element by element on the Premium blend test: text = Cinzel capitals + gold Montserrat sublines rising into focus over a thin gold line (the line must run exactly and fully under its own text; checked automatically); graphics = dark terrain maps and navy diagrams plus real photos with callouts and map insets; sound = quiet real ambience bed plus strong in-world sounds on key cuts. Two fonts (Cinzel + Montserrat) approved for this channel.
+
+## 2026-12-12: On-screen timing and placement rules
+- From Dan's notes on the Unseen Hand final style test, approved for every channel: text lands as the words are spoken; callouts only once the voiceover mentions the thing and only when needed; text and graphics never cover faces; graphics centered unless placed on purpose. The VP editor's QA checks these automatically where it can.
