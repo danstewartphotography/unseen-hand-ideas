@@ -2,8 +2,8 @@
 
 The editing style file for The Unseen Hand. Channel-specific: the general workflow in `docs/youtube-playbook.md` stays channel-neutral.
 
-- **Working copy (what the video editor reads):** `/Volumes/DSP TRAVEL/VP Editor/Styles/STYLE_unseen_hand_v2.md` (v1 kept beside it) on Dan's drive. Measurements and contact sheets sit next to it in `darkdocs_ref`, `epichistory_ref`, `ntgg_ref`.
-- **Style test clip:** `/Volumes/DSP TRAVEL/VP Editor/Styles/Unseen Hand Style Test v2.mp4` (19 s, 1960 Universal Newsreel footage, placeholder voice). Phone copy in Drive: Faceless YouTube / ~ Channel - Unseen Hand / Style tests.
+- **Working copy (what the video editor reads):** `/Volumes/DSP TRAVEL/VP Editor/Styles/STYLE_unseen_hand_v3.md` (v1 and v2 kept beside it) on Dan's drive. Measurements and contact sheets sit next to it in `darkdocs_ref`, `epichistory_ref`, `ntgg_ref`.
+- **Style test clip:** `/Volumes/DSP TRAVEL/VP Editor/Styles/Unseen Hand Style Test v4 - Final.mp4` (52 s, Great Seal bug, Dan's Studio voice). Element comparison reels (text, graphics, sound) sit beside it. Phone copy in Drive: Faceless YouTube / ~ Channel - Unseen Hand / Style tests.
 - Built 2026-12-11 with the VP style-match tool, from frame-by-frame measurements plus contact-sheet and transcript review.
 - Clips stay on screen about 10 s at most (playbook rule). A longer soundbite keeps its audio and captions while the picture cuts to other footage.
 
@@ -24,7 +24,7 @@ Format: 16:9 1920x1080, 30 fps. Length 8-12 min.
 - Audience mostly U.S. men 65+: content text at least 40 px on 1080p (credits 24 px are the only exception); key text 100+ px; never more than 2 lines of keyword text.
 
 ## Feel
-A calm, serious investigative documentary about hidden power. Real archival film and newsreels, always slowly moving, cut about every 3.5 s with a faster cold open. Light, slightly faded film look. When geography matters the picture becomes a terrain map that moves and builds (highlights glow in, labels settle, a black label box opens and points). Real TV news and hearing clips carry the proof, framed whole, graded harder and labelled. Big clean white keyword text animates out of a mask with a thin red rule. Music is present and orchestral-dark; the narrator leads.
+A calm, serious investigative documentary about hidden power. Real archival film and newsreels, always slowly moving, cut about every 3.5 s with a faster cold open. Light, slightly faded film look. When geography matters the picture becomes a terrain map that moves and builds (highlights glow in, labels settle, a black label box opens and points). Real TV news and hearing clips carry the proof, framed whole, graded harder and labelled. Carved Roman-style capitals rise into focus over a thin gold line that runs exactly under them. Real photos get slow pushes and callouts; places get a map. Music is present and orchestral-dark; the narrator leads.
 
 ## What the picture is made of (target share)
 - Archival film, newsreels, documentary footage 45%
@@ -51,15 +51,15 @@ A calm, serious investigative documentary about hidden power. Real archival film
 - Portrait photos: on black or a darkened blurred copy, about 85% height, slow push.
 - Articles and newspapers: real page full width, slow push to the line, highlighter sweep; outlet visible.
 
-## Text (all animated; Montserrat family)
-- Keyword text: Montserrat ExtraBold 110-130 px white CAPS, wide tracking, soft shadow. Words slide up out of a mask one by one (0.55 s, 0.14 s stagger), a thin red rule #B3271E draws from the center, shot darkens to 50%, then it all eases out. Max 2 lines of 1-4 words, about one every 45-60 s.
-- Number cards: number 160 px white, subline Montserrat SemiBold 56 px CAPS gold #E3B23C; numbers count up over 0.8-1.2 s.
-- Name tags on clips: top-left; name Montserrat Bold 58 px CAPS white, role Montserrat SemiBold 40 px CAPS gold, rise in over 0.4 s, 3-4 s on screen.
-- Captions on every talking clip (not on narration): Montserrat Bold 50 px white, 5 px outline, near the bottom.
-- Quote cards: Cormorant Garamond Bold 66 px white, max 3 lines, source in Montserrat SemiBold 40 px gold; lines fade up.
+## Text (Dan's pick 2026-12-12: Cinzel + Montserrat, rise into focus, thin gold rule)
+- Headline (titles, dates, numbers, names): Cinzel Black (big cards) or Cinzel Bold (name tags), ALL CAPS, white #FAF8F2, tracking 30-40, soft shadow. Title and date cards 150-190 px, number cards 220-250 px, name tags 76 px.
+- Sublines: Montserrat SemiBold CAPS, gold #E3B23C, 42-60 px, wide tracking. Both are free Google Fonts.
+- Motion: the headline rises about 28 px while it pulls from soft (blur 9) to sharp over 0.9 s; 0.45 s later a thin gold rule (#E3B23C, 5 px) draws under it (from the centre on centred cards, from the left on name tags, 0.55 s); 0.2 s later the subline rises into focus under the rule (0.7 s). Out: fade over 0.35 s or a hard cut. The shot behind darkens to about 50% on full-screen cards.
+- **The rule line (Dan's condition):** the gold line goes only under the line of text it belongs to and runs fully under it. Its ends match that line's measured letter edges (never shorter, never longer, never under the wrong line), 22 px below the lowest letter; the subline sits 26 px under the rule. Never use a fixed width. An automatic check (`rule_check.py`) must pass on every text moment (edges within 3 px) before a build is done.
+- Layouts: centred cards (headline + rule + subline; a second headline line may follow under the rule); name tags left-aligned at x 110 px, bottom-left on photos, top-left on clips with captions.
+- Numbers count up in Cinzel; the rule draws only once the final number lands.
+- Captions on talking clips (Montserrat Bold 50 px white, 5 px outline) and source credits (Montserrat Medium 24 px, white 60%, bottom-right) stay as before. Minimum content text 40 px.
 - Headlines and articles: gold highlighter at 45% sweeps the key line in 0.5 s.
-- Section title cards (4-6 per video): black, Cormorant Garamond Bold 96 px CAPS warm white, letters settle as it fades up over 0.8 s, gold rule draws under it, 2.5-3 s, music swells.
-- Source credit: Montserrat Medium 24 px white at 60%, bottom-right, on every archive piece and clip.
 
 ## Look (Dark Docs wins, kept light)
 - Measured: Dark Docs brightness 100/255, saturation 49, 11% black-and-white (faded 16 mm color).
@@ -67,23 +67,19 @@ A calm, serious investigative documentary about hidden power. Real archival film
 - Reused-clip grade (stronger): crushed curve, partial sepia, saturation 0.55, strong vignette, then name tag and captions on top.
 - Finish: light grain, light vignette. No film burns, light leaks, VHS lines or fake damage.
 
-## Maps (Epic History wins)
-- Real shaded terrain (Natural Earth, public domain). Dark water #1B2630, shaded land, borders warm white at 45%.
-- Highlight: crimson #A3271F over the terrain so relief shows, with a softly glowing edge. Second power gold #E3B23C, neutral steel blue #5B7FA3.
-- Area labels Montserrat Bold 60-72 px that settle as they fade up. Cities: white square with a pulsing ring.
-- Label box: black box, thin warm-white outline, Montserrat Bold 44-46 px CAPS, wipes open from the center, pointer drops to the spot.
-- Year tag top-right, 100 px. Routes in gold, dashed for secret routes, drawing on over 1.5 s.
-- Camera keeps drifting and pushing; the map keeps building while it holds.
-
-## Other graphics
-- Charts: dark background, one crimson or gold line drawing over 2 s, labels 48+ px, value counting with the line.
-- Timelines: thin warm-white line, gold year ticks, current year growing to 90 px.
-- Documents (FBI and CIA files, court papers): real scan on black, slow push, red underline or box drawn in 0.5 s, redactions kept.
+## Maps and graphics (Dan's pick 2026-12-12: option 1 + option 4)
+- **Option 1, maps and diagrams:** dark terrain relief map (Natural Earth, public domain), the country in focus highlighted red #A3271F, dark label boxes, corner date, slow camera push to the place. "How it worked" moments get navy line diagrams: navy #0E1821 ground, white line art drawn on, gold for the signal or beam, Montserrat caps labels.
+- **Option 4, real photos:** slow 2.5D push into the real photo (+8-35% over the shot) with an animated callout on the detail that matters (white ring draws on in 0.5 s, leader line, light label box #F5F0E4 wipes open with Montserrat ExtraBold 52 px dark text, flips to stay on screen). Place photos get a small rectangular map inset bottom-left with a 5 px white border, so viewers know where it is.
+- **When to use which:** a real photo with a callout whenever a real photo of the place or object exists; a diagram only for what can't be photographed; a map for every new place.
+- Timelines: thin warm-white line, gold year ticks, current year growing to 90 px. Charts: dark background, one crimson or gold line drawing over 2 s, labels 48+ px. Documents: real scan on black, slow push, red underline or box drawn in 0.5 s, redactions kept.
 
 ## Sound
 - Narration in the references: Dark Docs 157 words/min, NTGG 174. **Target:** about 150-160 words/min, natural pauses, 1-2 s breathers after big reveals.
 - Music (Epic History wins): orchestral, dark cinematic, present. About 11 dB under the voice, swells of +4 dB in pauses over 1 s and under section cards, changes at section turns with 1.5-2 s crossfades, never drops out. Epidemic Sound only.
-- Sound effects: natural and in-world, 1-3 per minute: paper and wood handling, a camera shutter on a photo, a typewriter under a typed document, room tone or crowd murmur under hearings, radio hiss under an intercept. Never swishes, whooshes, risers, booms or interface clicks.
+- Sound effects (Dan's pick 2026-12-12: option 1 + option 4), all real recordings (Epidemic Sound first, else CC0; never synthesized):
+  - Bed: a quiet ambience under every live shot or photo of a real place: street or crowd murmur (-37 to -33 dBFS), room tone indoors (-40 to -42), a clock in a residence (-40), chamber murmur in a hearing (-38), radio static in radio rooms (-34). Fade 0.2-0.6 s in and out. No bed under a pure map.
+  - Spots: in-world sounds at full level on key cuts: wood set down, a heavy door, footsteps on wood, a camera shutter on a portrait (-10 to -14 dBFS peaks), paper slides on documents.
+  - Never whooshes, booms, risers or interface clicks.
 - Clips level-matched to the voice, music ducked 6 dB more, cut on full sentences.
 - Final mix -14 LUFS, -1 dBTP max.
 
