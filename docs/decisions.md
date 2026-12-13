@@ -143,3 +143,6 @@ Newest at the bottom. What was chosen, and why.
 
 ## 2026-12-12: Sound effects are sourced, not made
 - Dan: source real recorded sound effects (Epidemic Sound first) rather than creating them from scratch. Added to the playbook's sound effects rule for every channel.
+
+## 2026-12-12: Unseen Hand style elements picked
+- Dan judged element by element on the Premium blend test: text = Cinzel capitals + gold Montserrat sublines rising into focus over a thin gold line (the line must run exactly and fully under its own text; checked automatically); graphics = dark terrain maps and navy diagrams plus real photos with callouts and map insets; sound = quiet real ambience bed plus strong in-world sounds on key cuts. Two fonts (Cinzel + Montserrat) approved for this channel.
