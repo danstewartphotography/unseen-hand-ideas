@@ -20,7 +20,7 @@ Built The Unseen Hand's editing style on Dan's Mac from three reference channels
 | Proposed rule | Where it goes | Approved? |
 |---|---|---|
 | Send the voiceover for approval before building any video on it | playbook (Editing) | open |
-| For look decisions, show element comparison reels with 4 labeled options rather than whole videos | playbook (Editing) | open |
+| For look decisions, show element comparison reels with 4 labeled options rather than whole videos | playbook (Editing) | Yes (Dan, 2026-12-13) |
 
 ## Next
 The MLK and FBI tapes video, in its own job: updated brief first, then title, thumbnail, script, voiceover, editor brief, edit. Dan can add DSP TRAVEL as a Remote Control folder in the Claude desktop app so jobs stop opening in the Bad for Business folder.
