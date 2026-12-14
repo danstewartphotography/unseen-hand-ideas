@@ -170,3 +170,9 @@ Newest at the bottom. What was chosen, and why.
 
 ## 2026-12-14: Script revisions use color-coded rounds
 - Dan: after v1, every round of feedback is edited into the same script doc, highlighted by round (yellow, green, blue, pink, orange) and logged in an Edit Key tab. Coach facts are checked against primary data, and the coach is never mentioned in the script. In the playbook's script section for every channel, with a check in `docs/video-checklist.md` (tested).
+
+## 2026-12-14: Drive main folder mirrors the queue
+- Dan: the main Unseen Hand Drive folder holds the production queue, in order. When he says "start the next project", take the lowest-numbered folder there.
+- Folders numbered to match the queue (23 MLK/FBI ... 31 Billy Sunday). New folders made for Evangelicals (28) and Whiskey Wars (30).
+- McPherson (backlog since 2026-12-11, script and VO done) and five Drive-only ideas not yet in this repo (Liturgy, Religious Test, Satanic Panic, Last Temptation, Ten Commandments) moved to the Ideas folder.
+- Dan (permanent rule): queue order is decided by the analytics and data, with no approval step from him. Added to `AGENTS.md`.

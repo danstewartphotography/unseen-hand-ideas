@@ -32,6 +32,7 @@ Read this whole file before doing anything. These rules win over anything you th
 - **Audience:** mostly U.S. men 65+. Figures and events from 1950s–1990s American Christianity fit best. Pre-1900 or overseas history without a modern American hook underperforms. Full profile: `docs/audience-profile.md`. (Tested: every queued idea must be rated high / medium / low.)
 - **Proof** comes from vidIQ outlier checks (big views relative to the channel's size). Discount news clips, music compilations, podcasts and tiny channels. Brainstorm ideas with vidIQ and Claude, and write scripts with Claude, not other AI tools.
 - **The queue only holds proven, on-audience ideas.** After a real vidIQ check, anything with low audience fit or weak/unchecked proof goes back to the backlog (never deleted). (Tested.)
+- **Queue order is set by the data** (proof, audience fit, rotation rules, dated windows), not by Dan's sign-off. Reorder it without asking him. The main Drive folder mirrors the queue, numbered in order; "start the next project" means the lowest number there.
 
 ## Packaging & rotation rules (enforced by tests in `src/rules.test.ts`)
 - Six title shapes (A Name: claim · B Statement · C X. Then Y. · D Question · E How · F Why). A new title never uses the same shape as either of the two before it. No shape more than 3 of any 10. Exception: a format that has proven itself on real numbers can run as a series (mark those ideas `series:`).
