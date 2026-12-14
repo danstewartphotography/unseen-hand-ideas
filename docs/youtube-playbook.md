@@ -54,6 +54,13 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Final passes (every script, in this order, before the voiceover):** 1) ask "Is there anything else my audience would enjoy or want to know about this story?" and add the good, well-sourced finds; 2) AI-isms round one; 3) AI-isms round two, a fresh full read after round one (AI-isms = "not X, it's Y" lines, filler, narrator vouching or announcing, clever phrasing). Note all three in the script document's header.
 - **Editor notes go in [brackets]** in the script, with links. They're ideas for the editor to stay close to, not strict rules.
 - **One script document per video:** thumbnail and title ideas, YouTube's ad-friendliness checklist (answered honestly), sources and clip links, outline, then the script.
+- **Script revisions and feedback (one doc, color-coded rounds):**
+  - **v1:** a Google Doc named "Script - [Title]" in the video's Drive folder, with no highlights and no Edit Key tab. Changes Dan asks for before any coach feedback are made plainly in v1; keep only the latest version.
+  - **After v1, edit in place:** never a new doc or version number. Each batch of feedback (from Dan or a coach) is one round. Colors in order: round 1 yellow, 2 green, 3 blue, 4 pink, 5 orange.
+  - **Highlighting:** highlight only the exact words that changed this round, never whole paragraphs. Earlier rounds keep their colors; re-color only text this round changes again. After editing, check the new text didn't pick up a neighboring highlight. Deletions can't be highlighted, so quote every cut in the Edit Key log.
+  - **Edit Key tab:** added the first time a round happens. The color key at the top, then one dated entry per round: round, color, date, who the feedback came from, and what changed, was added and was removed.
+  - **Applying coach feedback:** change only what the feedback points to. Check any factual claim from a coach against primary data first; if the data disagrees, tell Dan the correct figure and source before changing the script. Never mention the coach in the script, even indirectly ("someone I know"). After each round, sweep the changed lines for AI-isms and the banned phrases in the script rules.
+  - **When done:** tell Dan the round and color, the changes in a few lines, and the doc link.
 - **Follow the evidence to its verdict.** Same scrutiny for every source, but no false balance: when the facts clearly favor one side, say so. Don't announce neutrality ("let's follow the facts"); just let the evidence lead. Personality is welcome; feelings never outweigh facts.
 
 ## Making the thumbnail

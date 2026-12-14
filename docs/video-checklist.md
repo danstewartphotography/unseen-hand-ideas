@@ -39,6 +39,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Final passes done and noted in the header: extra-info check, AI-isms round one, AI-isms round two.
 - [ ] Editor notes in [brackets] with links; key words and numbers to show on screen marked.
 - [ ] Length fits the target at the planned voiceover speed (word count checked); YouTube's ad-friendliness checklist answered honestly.
+- [ ] After each feedback round: edited in the same doc, only the changed words highlighted in the round's color (no color bleed), Edit Key entry added with every cut quoted, coach facts checked against primary data, no mention of the coach, changed lines swept for AI-isms.
 
 ## 5. Voiceover
 - [ ] Settings confirmed on screen before generating (voice, model, stability, clone strength per the playbook).

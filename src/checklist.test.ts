@@ -36,6 +36,15 @@ describe("title and thumbnail come from one model video", () => {
     it("the playbook says so too", () => expect(playbook).toContain("title and thumbnail from the same model video"));
 });
 
+describe("script feedback rounds are color-coded in one doc", () => {
+    it("the playbook has the round colors in order", () => {
+        expect(playbook).toMatch(/round 1 yellow, 2 green, 3 blue, 4 pink, 5 orange/);
+    });
+    it("the script checks cover each feedback round", () => {
+        expect(sections.get("Script")).toMatch(/After each feedback round: edited in the same doc/);
+    });
+});
+
 describe("Dan's after-launch and recurring checks are on the list", () => {
     const after = sections.get("After launch") ?? "";
     const recurring = sections.get("Recurring") ?? "";
