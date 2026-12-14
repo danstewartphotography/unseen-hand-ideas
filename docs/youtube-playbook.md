@@ -27,7 +27,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Faces:** use a face when the script is about a specific person or a famous person comes up in it.
 - **Contrast:** the subject must stand out from the background (thick outline or shadow, or a darkened or blurred background). Text needs a heavy shadow to read on a phone.
 - **Thumbnail text adds something new**, never a word already in the title.
-- **Start every thumbnail from a proven one** and stay close to it: fewer, bigger elements, realistic skin, upscaled, 16:9.
+- **Take the title and thumbnail from the same model video:** one proven outlier gives both. Use its title with our subject swapped in, and build the thumbnail from its thumbnail, staying close to it: fewer, bigger elements, realistic skin, upscaled, 16:9.
 - **Use the most recognizable face.** Avoid symbols YouTube may hide (such as swastikas).
 - **Don't give the payoff away in the title.** If few people know the person, lead with the story's tension, not their name.
 - **Slang in titles is fine** when it's likely to perform better. YouTube performance decides.

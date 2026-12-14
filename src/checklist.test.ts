@@ -26,6 +26,16 @@ describe("every workflow step has checks", () => {
     it("the playbook points to the checklist", () => expect(playbook).toContain("docs/video-checklist.md"));
 });
 
+describe("title and thumbnail come from one model video", () => {
+    it("the title is the model's title with our subject", () => {
+        expect(sections.get("Title")).toMatch(/model's title with our subject swapped in/);
+    });
+    it("the thumbnail is built from the same model", () => {
+        expect(sections.get("Thumbnail")).toMatch(/same model as the title/);
+    });
+    it("the playbook says so too", () => expect(playbook).toContain("title and thumbnail from the same model video"));
+});
+
 describe("Dan's after-launch and recurring checks are on the list", () => {
     const after = sections.get("After launch") ?? "";
     const recurring = sections.get("Recurring") ?? "";
