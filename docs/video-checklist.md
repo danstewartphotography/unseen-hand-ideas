@@ -51,7 +51,12 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Watch the uploaded video once on YouTube (start, middle, end) for a bad render or missing audio.
 
 ## 9. After launch
-- [ ] 72 hours: CTR and retention against the playbook benchmarks.
+- [ ] 72 hours: compare CTR to the 4.5% goal and check the 30-second hold (60%+), then apply the packaging rule (playbook benchmarks): low CTR means fix the packaging (if the thumbnail is good, change the title, not the thumbnail); a low hold means the video itself is the problem, so note the hook fix for the next video.
 - [ ] Day 7: stuck video check.
-- [ ] Drive cleanup: list what will be trashed, then trash it.
+- [ ] Cleanup: trash the leftover files in the video's Drive folder (old versions, samples, option reels, extra thumbnails, temp sources). Keep the final video, final thumbnails, script, brief, voiceover and credits.
 - [ ] Post-mortem, with any new candidate rules for Dan.
+
+## Recurring (whole channel)
+- [ ] Every 2 weeks: analytics review. Sort each video into a bucket (hit, passing, packaging problem, video problem, stuck) and name the fix for each one that isn't a hit or passing.
+- [ ] Every week: idea scout. Find proven outlier topics (vidIQ and YouTube first), rate them against the channel's idea rules and audience, and add the strong ones to the channel's Drive ideas folder for Dan to vet.
+- [ ] Every Monday: monetization report on watch hours and subscribers, against YouTube's current Partner Program thresholds (look them up each time; they change).

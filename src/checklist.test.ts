@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 const checklist = readFileSync("docs/video-checklist.md", "utf8");
 const playbook = readFileSync("docs/youtube-playbook.md", "utf8");
 
-const steps = ["Idea", "Title", "Thumbnail", "Script", "Voiceover", "Editor brief", "Edit", "Upload", "After launch"];
+const steps = ["Idea", "Title", "Thumbnail", "Script", "Voiceover", "Editor brief", "Edit", "Upload", "After launch", "Recurring"];
 
 // Splits the checklist into its "## N. Step" sections.
 const sections = new Map(
@@ -24,4 +24,24 @@ describe("every workflow step has checks", () => {
         expect((sections.get(step) ?? "").match(/^- \[ \] /gm)?.length ?? 0).toBeGreaterThan(0);
     });
     it("the playbook points to the checklist", () => expect(playbook).toContain("docs/video-checklist.md"));
+});
+
+describe("Dan's after-launch and recurring checks are on the list", () => {
+    const after = sections.get("After launch") ?? "";
+    const recurring = sections.get("Recurring") ?? "";
+    it("72-hour CTR check against the 4.5% goal, with the 30-second hold", () => {
+        expect(after).toMatch(/72 hours.*4\.5%.*30-second hold/);
+    });
+    it("day-7 stuck video check", () => expect(after).toMatch(/Day 7: stuck video check/));
+    it("Drive folder cleanup", () => expect(after).toMatch(/Cleanup: trash the leftover files/));
+    it("analytics review every 2 weeks with buckets and fixes", () => {
+        expect(recurring).toMatch(/Every 2 weeks: analytics review.*bucket.*fix/);
+    });
+    it("weekly idea scout into the Drive ideas folder", () => {
+        expect(recurring).toMatch(/Every week: idea scout.*Drive ideas folder/);
+    });
+    it("Monday report on watch hours and subscribers", () => {
+        expect(recurring).toMatch(/Every Monday: .*watch hours and subscribers/);
+    });
+    it("the playbook's CTR goal is 4.5%", () => expect(playbook).toContain("4.5% is the goal"));
 });

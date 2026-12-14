@@ -89,9 +89,10 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Community posts use an image.** Put links in a pinned comment, not in the post.
 
 ## After launch: benchmarks
-- **CTR:** 4% passes, 5% is a hit.
+- **CTR:** 4.5% is the goal, 5% is a hit.
 - **Retention:** 40% or more average.
 - **First 30 seconds:** at least 60% still watching.
+- **Packaging rule (72-hour check):** if CTR is below the goal, the packaging is the problem: change the title first when the thumbnail is good, otherwise the thumbnail. If the 30-second hold is below 60%, the video is the problem: note the hook fix for the next video.
 - **Stuck video check (day 7):** a video with fewer than about 500 impressions or about 50 views, where the thumbnail test couldn't pick a winner, counts as stuck. A video still growing slowly is left alone. For a stuck video:
   1. Take it down.
   2. Give it a completely new title and thumbnail from a proven model.
