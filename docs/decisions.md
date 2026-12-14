@@ -167,3 +167,4 @@ Newest at the bottom. What was chosen, and why.
 - Dan: the main Unseen Hand Drive folder holds the production queue, in order. When he says "start the next project", take the lowest-numbered folder there.
 - Folders numbered to match the queue (23 MLK/FBI ... 31 Billy Sunday). New folders made for Evangelicals (28) and Whiskey Wars (30).
 - McPherson (backlog since 2026-12-11, script and VO done) and five Drive-only ideas not yet in this repo (Liturgy, Religious Test, Satanic Panic, Last Temptation, Ten Commandments) moved to the Ideas folder.
+- Dan (permanent rule): queue order is decided by the analytics and data, with no approval step from him. Added to `AGENTS.md`.
