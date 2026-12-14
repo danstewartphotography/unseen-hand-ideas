@@ -37,6 +37,10 @@ describe("title and thumbnail come from one model video", () => {
         expect(playbook).toMatch(/about 20 proven outlier videos as models, pick the top 12, and build the top 6/);
         expect(sections.get("Title")).toMatch(/about 20 .*top 12 .*top 6 .*remixed/);
     });
+    it("the course models come first", () => {
+        expect(playbook).toContain("Start from the course models.");
+        expect(sections.get("Title")).toMatch(/course model doc checked first. Only if none fit/);
+    });
     it("Claude makes thumbnails by default", () => expect(playbook).toContain("Claude makes the thumbnails by default"));
     it("the playbook says so too", () => expect(playbook).toContain("title and thumbnail from the same model video"));
 });
