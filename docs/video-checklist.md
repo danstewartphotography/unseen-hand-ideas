@@ -14,7 +14,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Repo tests pass (`npm test`) and `npm run report` is run after the idea file is added or moved.
 
 ## 2. Title (from the model video)
-- [ ] Models: about 20 proven outlier videos found, top 12 picked, top 6 built as title and thumbnail pairs, then the strongest remixed. The chosen model is one proven outlier video. Its title and its thumbnail are used together: the title is the model's title with our subject swapped in, keeping its structure and its hook word.
+- [ ] Models: the course model doc checked first. Only if none fit: about 20 proven outlier videos found, top 12 picked, top 6 built as title and thumbnail pairs, then the strongest remixed. The chosen model is one proven outlier video. Its title and its thumbnail are used together: the title is the model's title with our subject swapped in, keeping its structure and its hook word.
 - [ ] Reads naturally for our subject and keeps the model's logic; nothing forced in to fit.
 - [ ] Under 60 characters; title-shape and lane rotation pass (repo tests), unless it runs as a proven series.
 - [ ] Every number in it matches its source exactly.
