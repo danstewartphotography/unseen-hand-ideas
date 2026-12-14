@@ -159,3 +159,5 @@ Newest at the bottom. What was chosen, and why.
 ## 2026-12-14: Narrator personality for every script
 - Dan approved his narrator spec for all channels: first person, "what I assumed, what I checked, what changed my mind", with his limits kept exactly (no personal life details, never invent facts about him, no punching down). Lives in `docs/narrator-personality.md`, linked from the playbook's script step.
 - Changes Dan accepted: humor frequency is a per-channel tone dial (Unseen Hand: rare and dry, 2 to 3 light moments, never near victims; lighter channels keep 60 to 90 seconds); personal reactions stay short so the story leads; the pre-draft questions are optional, and if skipped Claude drafts the take and marks it [CONFIRM].
+
+- 2026-12-13: Script final passes are now a fixed order (Dan): extra-info check for the audience, then two rounds of AI-isms. Edited the existing playbook rule rather than adding a new one.
