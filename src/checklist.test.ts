@@ -37,8 +37,8 @@ describe("Dan's after-launch and recurring checks are on the list", () => {
     it("analytics review every 2 weeks with buckets and fixes", () => {
         expect(recurring).toMatch(/Every 2 weeks: analytics review.*bucket.*fix/);
     });
-    it("weekly idea scout into the Drive ideas folder", () => {
-        expect(recurring).toMatch(/Every week: idea scout.*Drive ideas folder/);
+    it("twice-weekly idea scout into the Drive ideas folder", () => {
+        expect(recurring).toMatch(/Mondays and Thursdays: idea scout.*never Dan's email.*Drive ideas folder/);
     });
     it("Monday report on watch hours and subscribers", () => {
         expect(recurring).toMatch(/Every Monday: .*watch hours and subscribers/);

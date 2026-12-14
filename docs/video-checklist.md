@@ -58,5 +58,5 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 
 ## Recurring (whole channel)
 - [ ] Every 2 weeks: analytics review. Sort each video into a bucket (hit, passing, packaging problem, video problem, stuck) and name the fix for each one that isn't a hit or passing.
-- [ ] Every week: idea scout. Find proven outlier topics (vidIQ and YouTube first), rate them against the channel's idea rules and audience, and add the strong ones to the channel's Drive ideas folder for Dan to vet.
+- [ ] Mondays and Thursdays: idea scout. Find proven outlier topics from YouTube searches, Google Trends and news sites (never Dan's email; a separate scout covers it), score and file each idea by the shared scout spec (kept privately in the project files, not in this public repo), and add strong ideas to the channel's Drive ideas folder or queue. For this channel, a confirmed strong idea also gets an `ideas/` file, and the repo tests must pass.
 - [ ] Every Monday: monetization report on watch hours and subscribers, against YouTube's current Partner Program thresholds (look them up each time; they change).
