@@ -161,3 +161,4 @@ Newest at the bottom. What was chosen, and why.
 - Changes Dan accepted: humor frequency is a per-channel tone dial (Unseen Hand: rare and dry, 2 to 3 light moments, never near victims; lighter channels keep 60 to 90 seconds); personal reactions stay short so the story leads; the pre-draft questions are optional, and if skipped Claude drafts the take and marks it [CONFIRM].
 
 - 2026-12-13: Script final passes are now a fixed order (Dan): extra-info check for the audience, then two rounds of AI-isms. Edited the existing playbook rule rather than adding a new one.
+- 2026-12-14: Adobe Enhance step standardized (Dan: "why is every thread trying to do this differently?"). Exact steps added under the voiceover rule in docs/youtube-playbook.md: Mac Remote Control session + handoff_serve.py pop-up helper.
