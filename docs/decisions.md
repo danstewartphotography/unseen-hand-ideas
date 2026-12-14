@@ -176,3 +176,4 @@ Newest at the bottom. What was chosen, and why.
 - Folders numbered to match the queue (23 MLK/FBI ... 31 Billy Sunday). New folders made for Evangelicals (28) and Whiskey Wars (30).
 - McPherson (backlog since 2026-12-11, script and VO done) and five Drive-only ideas not yet in this repo (Liturgy, Religious Test, Satanic Panic, Last Temptation, Ten Commandments) moved to the Ideas folder.
 - Dan (permanent rule): queue order is decided by the analytics and data, with no approval step from him. Added to `AGENTS.md`.
+- Dan (14 Dec): Claude is the default thumbnail maker over a one-shot from another AI tool. Models: find about 20, pick the top 12, build the top 6 as title and thumbnail pairs, then remix. Edited the playbook's thumbnail steps and the checklist (tested).
