@@ -33,6 +33,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Double down on a winner.** When a title and thumbnail format clearly wins on real numbers (see the benchmarks below), make more videos in it as a series. This applies to every channel and overrides title-shape rotation for that series.
 
 ## Scripts
+- **Narrator personality:** every script follows `docs/narrator-personality.md` (first person, "what I assumed, what I checked, what changed my mind"), at the tone dial set in the channel's file.
 - **Aim for 90% entertainment, 10% teaching.** Story first. This never loosens the channel's fact and sourcing rules.
 - **Open with what viewers haven't heard**, not the part of the story they already know.
 - **Hooks: use one of four proven types:** minute by minute, climax first, controversial hot take, or how it happened.

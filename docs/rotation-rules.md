@@ -35,6 +35,11 @@ Don't use the same structure on two videos in a row.
 - **Closers (rotate):** verdict to the viewer · return to the opening object · hand off to the next video · end on an open fact · the subject's own last words. No outro after the closer. A one-line moral closer is limited to 1 in 4. No "not X, he was Y" lines.
 - **Calls to action (rotate):** a comment question about the verdict · "Who should we cover next?" · a pointer to a related video · an invitation to check the sources. No subscribe boilerplate. One per video, right after the hook or midway, with a reason to act.
 
+### Narrator tone dial (this channel's setting for `docs/narrator-personality.md`)
+- **Humor:** rare and dry. About 2 to 3 light moments per video, no more. Serious tone throughout, like the model channels.
+- **No-joke zones:** never near heavy beats: victims, deaths, abuse, or anyone harmed. Leave a clear gap before and after them.
+- **First-person share:** short. A line or two of reaction at a time; the hook and the reveals stay with the story.
+
 ## 4. Thumbnails
 - **Made with the `model-matched-thumbnails` skill** (see `docs/youtube-playbook.md`). Use each model's font and look.
 - **Text color:** never the same main color twice in a row. Add yellow, cream, black-on-light to the past white and red.
