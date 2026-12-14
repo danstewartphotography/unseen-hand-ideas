@@ -162,3 +162,8 @@ Newest at the bottom. What was chosen, and why.
 
 - 2026-12-13: Script final passes are now a fixed order (Dan): extra-info check for the audience, then two rounds of AI-isms. Edited the existing playbook rule rather than adding a new one.
 - 2026-12-14: Adobe Enhance step standardized (Dan: "why is every thread trying to do this differently?"). Exact steps added under the voiceover rule in docs/youtube-playbook.md: Mac Remote Control session + handoff_serve.py pop-up helper.
+
+## 2026-12-14: Drive main folder mirrors the queue
+- Dan: the main Unseen Hand Drive folder holds the production queue, in order. When he says "start the next project", take the lowest-numbered folder there.
+- Folders numbered to match the queue (23 MLK/FBI ... 31 Billy Sunday). New folders made for Evangelicals (28) and Whiskey Wars (30).
+- McPherson (backlog since 2026-12-11, script and VO done) and five Drive-only ideas not yet in this repo (Liturgy, Religious Test, Satanic Panic, Last Temptation, Ten Commandments) moved to the Ideas folder.
