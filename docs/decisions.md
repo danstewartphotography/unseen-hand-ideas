@@ -163,6 +163,14 @@ Newest at the bottom. What was chosen, and why.
 - 2026-12-13: Script final passes are now a fixed order (Dan): extra-info check for the audience, then two rounds of AI-isms. Edited the existing playbook rule rather than adding a new one.
 - 2026-12-14: Adobe Enhance step standardized (Dan: "why is every thread trying to do this differently?"). Exact steps added under the voiceover rule in docs/youtube-playbook.md: Mac Remote Control session + handoff_serve.py pop-up helper.
 
+## 2026-12-14: Checks at every workflow step
+- Dan: every workflow step has checks Claude runs before Dan sees the work, in `docs/video-checklist.md` (tested). Dan named the after-launch checks: 72-hour CTR check against a 4.5% goal (replaces the old 4% pass line) plus the 30-second hold and the packaging rule, Drive cleanup, the day-7 stuck check, an analytics review every 2 weeks sorting videos into buckets with fixes, and a Monday monetization report on watch hours and subscribers.
+- Idea scout (Dan, 14 Dec): a second scout runs Mondays and Thursdays on YouTube searches, Google Trends and news sites, never email (the inbox scout covers that). It follows Dan's shared scout spec, kept in the private project files because this repo is public. Confirmed strong ideas go straight into the queue; for this channel they also get an `ideas/` file. The Monday report and the 2-week analytics review run as scheduled tasks too.
+- Dan (14 Dec): the title and thumbnail come from the same model video; the title is the model's title adapted to our subject. Edited the playbook's packaging rule. Dan approved the rest of the checklist ("correct, but more in-depth"), so each step now has detailed checks.
+
+## 2026-12-14: Script revisions use color-coded rounds
+- Dan: after v1, every round of feedback is edited into the same script doc, highlighted by round (yellow, green, blue, pink, orange) and logged in an Edit Key tab. Coach facts are checked against primary data, and the coach is never mentioned in the script. In the playbook's script section for every channel, with a check in `docs/video-checklist.md` (tested).
+
 ## 2026-12-14: Drive main folder mirrors the queue
 - Dan: the main Unseen Hand Drive folder holds the production queue, in order. When he says "start the next project", take the lowest-numbered folder there.
 - Folders numbered to match the queue (23 MLK/FBI ... 31 Billy Sunday). New folders made for Evangelicals (28) and Whiskey Wars (30).

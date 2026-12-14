@@ -1,0 +1,66 @@
+// Dan's rule: every workflow step has checks Claude runs before Dan sees the work.
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+
+const checklist = readFileSync("docs/video-checklist.md", "utf8");
+const playbook = readFileSync("docs/youtube-playbook.md", "utf8");
+
+const steps = ["Idea", "Title", "Thumbnail", "Script", "Voiceover", "Editor brief", "Edit", "Upload", "After launch", "Recurring"];
+
+// Splits the checklist into its "## N. Step" sections.
+const sections = new Map(
+    checklist
+        .split(/^## /m)
+        .slice(1)
+        .map((block) => {
+            const [heading, ...rest] = block.split("\n");
+            return [heading.replace(/^\d+\.\s*/, "").replace(/\s*\(.*\)$/, "").trim(), rest.join("\n")] as const;
+        }),
+);
+
+describe("every workflow step has checks", () => {
+    it("the checklist has every step, in order", () => expect([...sections.keys()]).toEqual(steps));
+    it.each(steps)("%s has at least one check", (step) => {
+        expect((sections.get(step) ?? "").match(/^- \[ \] /gm)?.length ?? 0).toBeGreaterThan(0);
+    });
+    it("the playbook points to the checklist", () => expect(playbook).toContain("docs/video-checklist.md"));
+});
+
+describe("title and thumbnail come from one model video", () => {
+    it("the title is the model's title with our subject", () => {
+        expect(sections.get("Title")).toMatch(/model's title with our subject swapped in/);
+    });
+    it("the thumbnail is built from the same model", () => {
+        expect(sections.get("Thumbnail")).toMatch(/same model as the title/);
+    });
+    it("the playbook says so too", () => expect(playbook).toContain("title and thumbnail from the same model video"));
+});
+
+describe("script feedback rounds are color-coded in one doc", () => {
+    it("the playbook has the round colors in order", () => {
+        expect(playbook).toMatch(/round 1 yellow, 2 green, 3 blue, 4 pink, 5 orange/);
+    });
+    it("the script checks cover each feedback round", () => {
+        expect(sections.get("Script")).toMatch(/After each feedback round: edited in the same doc/);
+    });
+});
+
+describe("Dan's after-launch and recurring checks are on the list", () => {
+    const after = sections.get("After launch") ?? "";
+    const recurring = sections.get("Recurring") ?? "";
+    it("72-hour CTR check against the 4.5% goal, with the 30-second hold", () => {
+        expect(after).toMatch(/72 hours.*4\.5%.*30-second hold/);
+    });
+    it("day-7 stuck video check", () => expect(after).toMatch(/Day 7: stuck video check/));
+    it("Drive folder cleanup", () => expect(after).toMatch(/Cleanup: trash the leftover files/));
+    it("analytics review every 2 weeks with buckets and fixes", () => {
+        expect(recurring).toMatch(/Every 2 weeks: analytics review.*bucket.*fix/);
+    });
+    it("twice-weekly idea scout into the Drive ideas folder", () => {
+        expect(recurring).toMatch(/Mondays and Thursdays: idea scout.*never Dan's email.*Drive ideas folder/);
+    });
+    it("Monday report on watch hours and subscribers", () => {
+        expect(recurring).toMatch(/Every Monday: .*watch hours and subscribers/);
+    });
+    it("the playbook's CTR goal is 4.5%", () => expect(playbook).toContain("4.5% is the goal"));
+});
