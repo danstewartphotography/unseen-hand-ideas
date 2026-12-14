@@ -27,7 +27,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Contrast: the subject stands out from the background; text has a heavy shadow.
 - [ ] Text adds something new (no word from the title), is short, and reads at phone size (check at 320 px wide).
 - [ ] The most recognizable face of the subject; no symbols YouTube may hide.
-- [ ] At least 1280×720, 16:9, upscaled; each option keeps its letter from first sheet to finals.
+- [ ] At least 1280×720, 16:9, upscaled; each option keeps its letter from first sheet to finals. Finals beyond the top pick still suit the locked title.
 - [ ] CC photo credits written down for the description; finals saved to the video's Drive "Thumbnails" folder.
 
 ## 4. Script
