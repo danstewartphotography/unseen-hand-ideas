@@ -4,6 +4,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 
 ## Workflow order (every video)
 1. Idea, 2. title, 3. thumbnail, 4. script, 5. voiceover, 6. **video editor brief** written from the locked script with the `editor-creative-brief` skill, 7. the AI editor makes the video from that brief, 8. Dan reviews, 9. publish. The brief is what the AI editor reads; it never edits from the script alone.
+- **Checks at every step:** Claude runs the checks in `docs/video-checklist.md` for each step and fixes anything that fails before Dan sees it. Each video keeps its ticked copy in its Drive folder.
 - **Editor brief format** (modeled on Dan's Bad for Business and Statistically Speaking briefs, e.g. "13. S&L Crisis: Editor Brief" in Drive): header with the locked script, VO file and runtime, plus "follow the channel style file; this brief only adds what's specific to this video"; exceptions to the style, each labeled EXCEPTION; 0. Dan's last notes, built in; 1. vibe and pacing (and the twist to protect); 2. emotional arc by section, with the dark moments; 3. visuals and B-roll (what to look for, where, and one recurring motif graphic); 4. music by section, including where it stops; 5. sound effects, and what to avoid; 6. on-screen text: every number, quote cards, name tags; 7. editor notes by section with timestamps and first/last lines; 8. things to avoid; 9. upload package (chapters, tags, end screen, description). Save it as a Google Doc in the video's Drive folder and a Markdown copy beside the script.
 
 ## Choosing a video idea
@@ -26,7 +27,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Faces:** use a face when the script is about a specific person or a famous person comes up in it.
 - **Contrast:** the subject must stand out from the background (thick outline or shadow, or a darkened or blurred background). Text needs a heavy shadow to read on a phone.
 - **Thumbnail text adds something new**, never a word already in the title.
-- **Start every thumbnail from a proven one** and stay close to it: fewer, bigger elements, realistic skin, upscaled, 16:9.
+- **Take the title and thumbnail from the same model video:** one proven outlier gives both. Use its title with our subject swapped in, and build the thumbnail from its thumbnail, staying close to it: fewer, bigger elements, realistic skin, upscaled, 16:9.
 - **Use the most recognizable face.** Avoid symbols YouTube may hide (such as swastikas).
 - **Don't give the payoff away in the title.** If few people know the person, lead with the story's tension, not their name.
 - **Slang in titles is fine** when it's likely to perform better. YouTube performance decides.
@@ -57,7 +58,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 
 ## Making the thumbnail
 - **Use the `model-matched-thumbnails` skill**, with Claude as the designer. Start once the title is locked, before the script. It replaces `thumbnail-brief-builder` whenever Claude makes the finished images.
-- **Steps:** find about 12 proven outlier thumbnails and look at each one, narrow to 6, build one thumbnail per model on one photo, check each against its model, then pick 1 to 3 finals from the numbers for Dan to approve.
+- **Steps:** find about 12 proven outlier videos and look at each title and thumbnail, narrow to 6, and build each option as a pair from its model: the model's title with our subject swapped in, plus a thumbnail on one photo. Check each against its model, then pick 1 to 3 finals from the numbers for Dan to approve. The top pick's title becomes the video's title; any other finals must suit that title too.
 - **Where models come from:** our niche or close ones first, so viewers know what to expect. Crossing into other niches is fine when the format clearly carries over (a person documentary can borrow a news or true-crime look, not a food one).
 - **Copy the model's look exactly:** layout, font, color grade, text boxes and arrows. Only the subject changes.
 - **Real people get real photos.** If the video is about a real person, use a real photo of them, never an AI version. Credit every CC-licensed photo in the description.
@@ -88,9 +89,10 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Community posts use an image.** Put links in a pinned comment, not in the post.
 
 ## After launch: benchmarks
-- **CTR:** 4% passes, 5% is a hit.
+- **CTR:** 4.5% is the goal, 5% is a hit.
 - **Retention:** 40% or more average.
 - **First 30 seconds:** at least 60% still watching.
+- **Packaging rule (72-hour check):** if CTR is below the goal, the packaging is the problem: change the title first when the thumbnail is good (the new title still fits the thumbnail's model), otherwise the thumbnail. If the 30-second hold is below 60%, the video is the problem: note the hook fix for the next video.
 - **Stuck video check (day 7):** a video with fewer than about 500 impressions or about 50 views, where the thumbnail test couldn't pick a winner, counts as stuck. A video still growing slowly is left alone. For a stuck video:
   1. Take it down.
   2. Give it a completely new title and thumbnail from a proven model.

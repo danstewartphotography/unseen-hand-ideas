@@ -69,5 +69,5 @@ Never the same lane twice in a row. **[tested]** No lane more than about 3 of an
 
 ## 7. Dates and testing
 - Dated videos keep their dates. A missed window moves to next year, never published late. **[flagged in STATUS.md]**
-- After video 23, check the numbers against the benchmarks in `docs/youtube-playbook.md` (CTR 4% passes, 5% is a hit; retention 40%+; 60%+ still watching at 30 seconds). If it passes, follow the order; if not, revisit packaging.
+- After video 23, check the numbers against the benchmarks in `docs/youtube-playbook.md` (CTR goal 4.5%, 5% is a hit; retention 40%+; 60%+ still watching at 30 seconds). If it passes, follow the order; if not, revisit packaging.
 - Log every upload: title shape, structure, hook, closer, lane, thumbnail subject, shot, text color, and 7-day CTR, retention and average view duration. Review after 10 uploads.

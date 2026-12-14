@@ -162,3 +162,8 @@ Newest at the bottom. What was chosen, and why.
 
 - 2026-12-13: Script final passes are now a fixed order (Dan): extra-info check for the audience, then two rounds of AI-isms. Edited the existing playbook rule rather than adding a new one.
 - 2026-12-14: Adobe Enhance step standardized (Dan: "why is every thread trying to do this differently?"). Exact steps added under the voiceover rule in docs/youtube-playbook.md: Mac Remote Control session + handoff_serve.py pop-up helper.
+
+## 2026-12-14: Checks at every workflow step
+- Dan: every workflow step has checks Claude runs before Dan sees the work, in `docs/video-checklist.md` (tested). Dan named the after-launch checks: 72-hour CTR check against a 4.5% goal (replaces the old 4% pass line) plus the 30-second hold and the packaging rule, Drive cleanup, the day-7 stuck check, an analytics review every 2 weeks sorting videos into buckets with fixes, and a Monday monetization report on watch hours and subscribers.
+- Idea scout (Dan, 14 Dec): a second scout runs Mondays and Thursdays on YouTube searches, Google Trends and news sites, never email (the inbox scout covers that). It follows Dan's shared scout spec, kept in the private project files because this repo is public. Confirmed strong ideas go straight into the queue; for this channel they also get an `ideas/` file. The Monday report and the 2-week analytics review run as scheduled tasks too.
+- Dan (14 Dec): the title and thumbnail come from the same model video; the title is the model's title adapted to our subject. Edited the playbook's packaging rule. Dan approved the rest of the checklist ("correct, but more in-depth"), so each step now has detailed checks.

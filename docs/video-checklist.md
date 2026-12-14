@@ -1,0 +1,81 @@
+# Video checklist (every video, every channel)
+
+Claude runs each step's checks **itself** and writes pass or fail before showing Dan anything from that step. A failed check is fixed first, never handed to Dan. Copy this list into the video's Drive folder as `CHECKS.md` at the start and tick it off as you go; the post-mortem links to it.
+
+Each check points to the rule it enforces. The rule lives in `docs/youtube-playbook.md` or the channel's own files; this list only says **when** to check it. Channel-specific numbers (title shapes, lanes, style file) come from the channel's files.
+
+## 1. Idea
+- [ ] Proof on real numbers: an outlier check (big views for the channel's size), ignoring news clips, music compilations, podcasts and tiny channels. Note the outliers found.
+- [ ] Track record: recent videos on the subject did well, not just one old hit.
+- [ ] Gap: YouTube hasn't covered it, or there's a fresh angle (a smaller story inside the big one, the other side, new information since the big videos).
+- [ ] The three tests answered in one line each: does it hit a nerve, is YouTube missing it, can the data back it up. The emotion it gives the viewer is named.
+- [ ] Audience fit rated against the channel's audience profile; channel label set (for this channel, the framework label).
+- [ ] Dates: any anniversary or news window is written down, and the slot keeps it.
+- [ ] Repo tests pass (`npm test`) and `npm run report` is run after the idea file is added or moved.
+
+## 2. Title (from the model video)
+- [ ] The model is one proven outlier video. Its title and its thumbnail are used together: the title is the model's title with our subject swapped in, keeping its structure and its hook word.
+- [ ] Reads naturally for our subject and keeps the model's logic; nothing forced in to fit.
+- [ ] Under 60 characters; title-shape and lane rotation pass (repo tests), unless it runs as a proven series.
+- [ ] Every number in it matches its source exactly.
+- [ ] Exact-title search on YouTube: no big video already uses our version.
+- [ ] Payoff not given away; a little-known person is led with the tension, not the name.
+
+## 3. Thumbnail (from the same model video)
+- [ ] Built from the same model as the title, and placed side by side with it: layout, font (matched by typing the model's words in look-alike fonts), color grade, text boxes, arrows and circles all match. Only the subject changes.
+- [ ] Real people are real photos, never AI faces. Anything AI-made (objects, scenes) looks real; nothing obviously AI.
+- [ ] Contrast: the subject stands out from the background; text has a heavy shadow.
+- [ ] Text adds something new (no word from the title), is short, and reads at phone size (check at 320 px wide).
+- [ ] The most recognizable face of the subject; no symbols YouTube may hide.
+- [ ] At least 1280×720, 16:9, upscaled; each option keeps its letter from first sheet to finals. Finals beyond the top pick still suit the locked title.
+- [ ] CC photo credits written down for the description; finals saved to the video's Drive "Thumbnails" folder.
+
+## 4. Script
+- [ ] Fact check: every number, date, name, place and quote is listed with its source link, and each one is checked against that source. Anything unconfirmed is fixed or cut, never left in.
+- [ ] Same scrutiny for every source; the verdict follows the evidence with no false balance; nothing softened for being controversial.
+- [ ] The hook speaks to the title and thumbnail in its first lines and opens on what viewers haven't heard; the whole script keeps the title's promise.
+- [ ] Every section ends on a cliffhanger; one call to action, not at the end; no outro.
+- [ ] Narrator personality and the channel's tone dial followed.
+- [ ] Final passes done and noted in the header: extra-info check, AI-isms round one, AI-isms round two.
+- [ ] Editor notes in [brackets] with links; key words and numbers to show on screen marked.
+- [ ] Length fits the target at the planned voiceover speed (word count checked); YouTube's ad-friendliness checklist answered honestly.
+
+## 5. Voiceover
+- [ ] Settings confirmed on screen before generating (voice, model, stability, clone strength per the playbook).
+- [ ] Transcript of the voiceover compared line by line with the script: no skipped or repeated lines, names and numbers said right, no glitches or odd breaths.
+- [ ] Length matches the estimate; any line that fails is regenerated, not left in.
+- [ ] Enhance run the standard way on default settings; final WAV and MP3 in the video's Drive folder.
+
+## 6. Editor brief
+- [ ] Made from the locked script and the final voiceover, in the playbook's brief format, pointing to the channel's style file.
+- [ ] Covers every script section with timestamps and first and last lines.
+- [ ] Dan's latest notes built in, and every standing edit rule from earlier videos listed.
+- [ ] Footage sources named for each section, with real footage first and licenses noted.
+
+## 7. Edit (before every preview Dan sees)
+- [ ] Repeat check: no clip or still used twice anywhere.
+- [ ] On-screen text: spelled right, matches the script, only says what the voiceover says, lands as the words are spoken, never covers a face or text already in the image.
+- [ ] Sound: loudness about -14 LUFS, no clipping, voice always clear over music, music under every section with smooth changes, no lyrics, sound effects are real recordings that fit the picture.
+- [ ] Picture: real footage only (no AI images unless Dan asked); every shot moves per the style file; each borrowed clip about 10 seconds or less; no black frames or gaps.
+- [ ] Sensitive images handled for ad safety (blurred or cut where needed), and explained on screen if the video promises more in the description.
+- [ ] Every one of Dan's notes swept across the whole video, with the list of spots shown before the rebuild.
+- [ ] Watched start to finish at full size and on a phone-size preview before it goes to Dan.
+- [ ] Credits list complete, with each license.
+
+## 8. Upload
+- [ ] Title and thumbnails are the locked versions; Test & Compare set with the finals.
+- [ ] Description: a short hook, sources, photo and footage credits, and any warning or link the video promises (each link opened to check it works).
+- [ ] Chapters, tags, end screen and cards set; altered-content and ad questions answered honestly.
+- [ ] Publish date and time checked, and any dated window respected.
+- [ ] Watch the uploaded video once on YouTube (start, middle, end) for a bad render or missing audio, and check Studio for copyright claims.
+
+## 9. After launch
+- [ ] 72 hours: compare CTR to the 4.5% goal and check the 30-second hold (60%+), then apply the packaging rule (playbook benchmarks): low CTR means fix the packaging (if the thumbnail is good, change the title, not the thumbnail); a low hold means the video itself is the problem, so note the hook fix for the next video.
+- [ ] Day 7: stuck video check.
+- [ ] Cleanup: trash the leftover files in the video's Drive folder (old versions, samples, option reels, extra thumbnails, temp sources). Keep the final video, final thumbnails, script, brief, voiceover and credits.
+- [ ] Post-mortem, with any new candidate rules for Dan.
+
+## Recurring (whole channel)
+- [ ] Every 2 weeks: analytics review. Sort each video into a bucket (hit, passing, packaging problem, video problem, stuck) and name the fix for each one that isn't a hit or passing.
+- [ ] Mondays and Thursdays: idea scout. Find proven outlier topics from YouTube searches, Google Trends and news sites (never Dan's email; a separate scout covers it), score and file each idea by the shared scout spec (kept privately in the project files, not in this public repo), and add strong ideas to the channel's Drive ideas folder or queue. For this channel, a confirmed strong idea also gets an `ideas/` file, and the repo tests must pass.
+- [ ] Every Monday: monetization report on watch hours and subscribers, against YouTube's current Partner Program thresholds (look them up each time; they change).
