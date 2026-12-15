@@ -62,6 +62,9 @@ describe("Dan's after-launch and recurring checks are on the list", () => {
     });
     it("day-7 stuck video check", () => expect(after).toMatch(/Day 7: stuck video check/));
     it("Drive folder cleanup", () => expect(after).toMatch(/Cleanup: trash the leftover files/));
+    it("Drive keeps the finals plus the latest low-res copy", () => {
+        expect(after).toMatch(/Keep only the finals.*most current low-resolution copy.*Working edit files stay on Dan's Mac/);
+    });
     it("analytics review every 2 weeks with buckets and fixes", () => {
         expect(recurring).toMatch(/Every 2 weeks: analytics review.*bucket.*fix/);
     });
