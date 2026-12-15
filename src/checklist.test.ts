@@ -33,9 +33,10 @@ describe("title and thumbnail come from one model video", () => {
     it("the thumbnail is built from the same model", () => {
         expect(sections.get("Thumbnail")).toMatch(/same model as the title/);
     });
-    it("models: 20 found, top 12 picked, top 6 built, then remixed", () => {
-        expect(playbook).toMatch(/about 20 proven outlier videos as models, pick the top 12, and build the top 6/);
-        expect(sections.get("Title")).toMatch(/about 20 .*top 12 .*top 6 .*remixed/);
+    it("models are million-view scenes; 10+ concepts scored, best 3 shown", () => {
+        expect(playbook).toMatch(/1M\+ views.*composed scene/);
+        expect(playbook).toMatch(/10\+ concepts.*pass bar is 8.*best 3/);
+        expect(sections.get("Title")).toMatch(/10\+ concepts .*pass bar 8.*best 3/);
     });
     it("the course models come first", () => {
         expect(playbook).toContain("Start from the course models.");

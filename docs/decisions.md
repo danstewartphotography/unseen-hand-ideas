@@ -177,3 +177,4 @@ Newest at the bottom. What was chosen, and why.
 - McPherson (backlog since 2026-12-11, script and VO done) and five Drive-only ideas not yet in this repo (Liturgy, Religious Test, Satanic Panic, Last Temptation, Ten Commandments) moved to the Ideas folder.
 - Dan (permanent rule): queue order is decided by the analytics and data, with no approval step from him. Added to `AGENTS.md`.
 - Dan (14 Dec): Claude is the default thumbnail maker over a one-shot from another AI tool. Models: find about 20, pick the top 12, build the top 6 as title and thumbnail pairs, then remix. Edited the playbook's thumbnail steps and the checklist (tested).
+- 2026-12-15: Thumbnail process upgraded (million-view composed-scene models, 10+ concepts scored, show 3, AI base scenes allowed if they don't look AI). Synced by hand from the template; the private course-doc line was kept.
