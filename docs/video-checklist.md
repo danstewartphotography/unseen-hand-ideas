@@ -45,6 +45,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Settings confirmed on screen before generating (voice, model, stability, clone strength per the playbook).
 - [ ] Transcript of the voiceover compared line by line with the script: no skipped or repeated lines, names and numbers said right, no glitches or odd breaths.
 - [ ] Length matches the estimate; any line that fails is regenerated, not left in.
+- [ ] Sped up to 1.15x (pitch unchanged) unless Dan picked another speed for this video.
 - [ ] Enhance run the standard way on default settings; final WAV and MP3 in the video's Drive folder.
 
 ## 6. Editor brief

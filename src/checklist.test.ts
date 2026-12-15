@@ -66,6 +66,11 @@ describe("no approval stops between the voiceover and the edit", () => {
     });
 });
 
+describe("voiceover speed defaults to 1.15x", () => {
+    it("the playbook sets 1.15x as the default", () => expect(playbook).toContain("1.15x by default"));
+    it("the voiceover checks confirm the speed", () => expect(sections.get("Voiceover")).toMatch(/Sped up to 1\.15x/));
+});
+
 describe("Dan's after-launch and recurring checks are on the list", () => {
     const after = sections.get("After launch") ?? "";
     const recurring = sections.get("Recurring") ?? "";
