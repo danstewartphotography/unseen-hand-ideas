@@ -54,6 +54,12 @@ describe("script feedback rounds are color-coded in one doc", () => {
     });
 });
 
+describe("Dan gets a review copy in Drive before he OKs a video", () => {
+    it("the edit checks require a Drive review copy and its link", () => {
+        expect(sections.get("Edit")).toMatch(/Before asking Dan to OK the video as complete: a review copy .* in the video's Drive folder and its direct link/);
+    });
+});
+
 describe("Dan's after-launch and recurring checks are on the list", () => {
     const after = sections.get("After launch") ?? "";
     const recurring = sections.get("Recurring") ?? "";

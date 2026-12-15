@@ -62,6 +62,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Every one of Dan's notes swept across the whole video, with the list of spots shown before the rebuild.
 - [ ] Watched start to finish at full size and on a phone-size preview before it goes to Dan.
 - [ ] Credits list complete, with each license.
+- [ ] Before asking Dan to OK the video as complete: a review copy (any resolution) is in the video's Drive folder and its direct link is in the message, so he can send it to his coaches.
 
 ## 8. Upload
 - [ ] Title and thumbnails are the locked versions; Test & Compare set with the finals.
