@@ -14,7 +14,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Repo tests pass (`npm test`) and `npm run report` is run after the idea file is added or moved.
 
 ## 2. Title (from the model video)
-- [ ] Models: the course model doc checked first. Only if none fit: about 20 proven outlier videos found, top 12 picked, top 6 built as title and thumbnail pairs, then the strongest remixed. The chosen model is one proven outlier video. Its title and its thumbnail are used together: the title is the model's title with our subject swapped in, keeping its structure and its hook word.
+- [ ] Models: the course model doc checked first. Only if none fit: million-view composed-scene models found, 10+ concepts written and scored (lowest of four lines decides, pass bar 8), and the best 3 shown. The chosen model is one proven outlier video. Its title and its thumbnail are used together: the title is the model's title with our subject swapped in, keeping its structure and its hook word.
 - [ ] Reads naturally for our subject and keeps the model's logic; nothing forced in to fit.
 - [ ] Under 60 characters; title-shape and lane rotation pass (repo tests), unless it runs as a proven series.
 - [ ] Every number in it matches its source exactly.
@@ -22,7 +22,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Payoff not given away; a little-known person is led with the tension, not the name.
 
 ## 3. Thumbnail (from the same model video)
-- [ ] Built from the same model as the title, and placed side by side with it: layout, font (matched by typing the model's words in look-alike fonts), color grade, text boxes, arrows and circles all match. Only the subject changes.
+- [ ] Built from the same model as the title, and placed side by side with it: composition, font (the model's exact font), color grade and text style all match the model's quality, with only the subject changed. Checked at phone size in a feed mockup, and no AI tells (hands, eyes, warped text).
 - [ ] Real people are real photos, never AI faces. Anything AI-made (objects, scenes) looks real; nothing obviously AI.
 - [ ] Contrast: the subject stands out from the background; text has a heavy shadow.
 - [ ] Text adds something new (no word from the title), is short, and reads at phone size (check at 320 px wide).
