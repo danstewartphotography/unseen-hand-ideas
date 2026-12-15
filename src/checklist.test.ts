@@ -60,6 +60,12 @@ describe("Dan gets a review copy in Drive before he OKs a video", () => {
     });
 });
 
+describe("no approval stops between the voiceover and the edit", () => {
+    it("the playbook says the steps after the voiceover run without asking", () => {
+        expect(playbook).toMatch(/once Dan approves the voiceover, every step up to and including starting the edit .* runs without asking him/);
+    });
+});
+
 describe("Dan's after-launch and recurring checks are on the list", () => {
     const after = sections.get("After launch") ?? "";
     const recurring = sections.get("Recurring") ?? "";
