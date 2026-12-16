@@ -44,6 +44,10 @@ describe("title and thumbnail come from one model video", () => {
     });
     it("Claude makes thumbnails by default", () => expect(playbook).toContain("Claude makes the thumbnails by default"));
     it("the playbook says so too", () => expect(playbook).toContain("title and thumbnail from the same model video"));
+    it("AI base scenes are made in Codex", () => {
+        expect(playbook).toMatch(/AI base scenes in \*\*Codex\*\*/);
+        expect(sections.get("Thumbnail")).toMatch(/made in Codex, not ChatGPT/);
+    });
 });
 
 describe("script feedback rounds are color-coded in one doc", () => {

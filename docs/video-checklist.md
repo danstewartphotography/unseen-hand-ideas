@@ -23,6 +23,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 
 ## 3. Thumbnail (from the same model video)
 - [ ] Built from the same model as the title, and placed side by side with it: composition, font (the model's exact font), color grade and text style all match the model's quality, with only the subject changed. Checked at phone size in a feed mockup, and no AI tells (hands, eyes, warped text).
+- [ ] AI base scenes made in Codex, not ChatGPT.
 - [ ] Real people are real photos, never AI faces. Anything AI-made (objects, scenes) looks real; nothing obviously AI.
 - [ ] Contrast: the subject stands out from the background; text has a heavy shadow.
 - [ ] Text adds something new (no word from the title), is short, and reads at phone size (check at 320 px wide).
