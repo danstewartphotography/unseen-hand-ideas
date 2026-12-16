@@ -98,6 +98,14 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Skip cross-posting and Shorts for now.** Replying to comments helps very little; it's optional.
 - **Community posts use an image.** Put links in a pinned comment, not in the post.
 
+## Mac access and uploading (every thread, no re-asking)
+- **Work on the Mac through one Remote Control session** on the DSP TRAVEL folder: `/Volumes/DSP TRAVEL/VP Editor`. Never ask for `~/Documents/VP Editor`. Request the folder once per thread, by its exact path from the device list, and don't ask Dan about it again in that thread.
+- **Claude does the YouTube upload itself, in Dan's Chrome Studio:** file, title, description, tags, thumbnails and Test & Compare, end screen, schedule. Never tell Dan the upload is his step.
+- **Route for a big video (set up Dec 16, 2026):** don't use Studio's file picker. On Dan's Mac, run `python3 "/Volumes/DSP TRAVEL/VP Editor/_youtube_upload/upload.py" upload --channel <this channel's name> --file <final.mp4> --title "<title>"`. It sends the video to YouTube through the official API as a **private draft** and prints the link; then fill in description, tags, thumbnails, end screen and schedule in Studio as usual. Download the final from the video's Drive folder first (it lands on ~/Desktop). The sign-in key files stay on the Mac only (`_youtube_upload/`), never in Drive or GitHub. If the script says the sign-in expired, tell Dan once; he taps Allow again (`upload.py auth --channel <this channel's name>`). A new channel needs one `auth` run with its own `--channel` name first. If an upload fails, say so plainly and fall back to Finder access in Studio's picker.
+- **Check the channel first:** Chrome often opens on another channel. Switch at youtube.com/account to this channel.
+- **Close every browser tab you opened as soon as you're done with it** (Studio, Drive, Codex, Skool, Adobe, everything). Leave Dan's own tabs and tabs another thread is still using. Before ending a thread, list your tabs and close what's left.
+- **If something blocks, say what and why in one line, offer the next option, and keep going on everything else.** Don't stall the thread.
+
 ## After launch: benchmarks
 - **CTR:** 4.5% is the goal, 5% is a hit.
 - **Retention:** 40% or more average.
