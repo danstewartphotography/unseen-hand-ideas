@@ -24,3 +24,7 @@ Only if strictly non-partisan.
 - Dr. Phil Envoy "The Handmaid's Hoax: The Attack on America's Religious Right" 133.1K (3.1x)
 
 Demand shows from both left and right slants. Watch: PBS just released "Evangelicals: From Faith to Power" (86.8K in 2 days).
+
+## Notes
+
+Angle from the idea scout (Dec 17, 2026): the IRS fight over Bob Jones University's tax exemption (1970s, Supreme Court 1983) is often cited by historians as a bigger spark for the Religious Right than Roe. YouTube has almost nothing on it (top result 45K, 14 years old).
