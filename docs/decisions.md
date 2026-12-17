@@ -179,3 +179,4 @@ Newest at the bottom. What was chosen, and why.
 - Dan (14 Dec): Claude is the default thumbnail maker over a one-shot from another AI tool. Models: find about 20, pick the top 12, build the top 6 as title and thumbnail pairs, then remix. Edited the playbook's thumbnail steps and the checklist (tested).
 - 2026-12-15: Thumbnail process upgraded (million-view composed-scene models, 10+ concepts scored, show 3, AI base scenes allowed if they don't look AI). Synced by hand from the template; the private course-doc line was kept.
 - 2026-12-15: Thumbnail AI base scenes are made in Codex instead of ChatGPT (Dan's choice after a side-by-side test on Statistically Speaking #33). Shared rule, changed in the template first.
+- 2026-12-17: No personal photos of Dan or his family in any video or thumbnail, and never ask him for them (Dan's yes to a permanent rule for every channel; template PR 12).
