@@ -21,7 +21,7 @@ _Generated 2026-12-17 from the files in `ideas/`. Don't edit by hand; run `npm r
 | 29 | What Did Mother Teresa's Secret Letters Say? | Faith Under Pressure | D | moderate | any time |
 | 30 | Why It's Still a Crime to Make Whiskey at Home | Faith & Power | F | strong | any time |
 | 31 | Billy Sunday Left Pro Baseball. Then He Drew Millions. | Pulpit & Scandal | C | moderate | 2027-03-20 to 2027-03-31 |
-| 48 | Bill Gothard: The Man Behind the Duggars | Famous Faith | A | strong | any time |
+| 48 | The Cult of Bill Gothard | Famous Faith | B | strong | any time |
 
 ## Backlog (best proof first)
 

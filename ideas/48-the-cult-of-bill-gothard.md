@@ -1,9 +1,9 @@
 ---
-title: "Bill Gothard: The Man Behind the Duggars"
+title: "The Cult of Bill Gothard"
 status: "queued"
 queue: 48
 framework: "The Fallen"
-shape: "A"
+shape: "B"
 audience_fit: "high"
 lane: "Famous Faith"
 proof: "strong"
@@ -11,7 +11,7 @@ window_end: null
 drive: "https://drive.google.com/drive/folders/1_zjoq2UEDp_4dkzYaQ9FSeFxyi1tp3sy"
 ---
 
-# Bill Gothard: The Man Behind the Duggars
+# The Cult of Bill Gothard
 
 Topic: Bill Gothard, founder of the Institute in Basic Life Principles (IBLP), whose seminars and homeschool program shaped millions of American Christian families from the 1960s on, including the Duggars. He resigned in 2014 after more than 30 women accused him of harassment (never charged), and died Dec 15, 2026, at 92. Research dossier is in the Drive folder.
 
