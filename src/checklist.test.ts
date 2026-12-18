@@ -98,3 +98,19 @@ describe("Dan's after-launch and recurring checks are on the list", () => {
     });
     it("the playbook's CTR goal is 4.5%", () => expect(playbook).toContain("4.5% is the goal"));
 });
+
+describe("the video file goes up through Zapier", () => {
+    it("the playbook names the route, the size limit and the private draft", () => {
+        expect(playbook).toMatch(/upload copy under 950 MB/);
+        expect(playbook).toContain("YouTube Upload - <channel name>");
+        expect(playbook).toMatch(/always as a \*\*private draft\*\*/);
+    });
+    it("the old Mac script is never used", () => {
+        expect(playbook).toContain("Don't use `_youtube_upload/upload.py`.");
+        expect(playbook).not.toContain("Route for a big video");
+    });
+    it("the upload checks cover the route and the Eastern publish time", () => {
+        expect(sections.get("Upload")).toMatch(/through the channel's Zapier workflow/);
+        expect(sections.get("Upload")).toMatch(/read back from YouTube after scheduling, in Eastern time/);
+    });
+});
