@@ -120,3 +120,17 @@ describe("the video file goes up through Zapier", () => {
         expect(sections.get("Upload")).toMatch(/read back from YouTube after scheduling, in Eastern time/);
     });
 });
+
+describe("where files go on DSP TRAVEL", () => {
+    it("one titled folder per video, inside its channel's folder, with no number", () => {
+        expect(playbook).toContain("`VP Editor/<channel>/<video title>/`");
+        expect(playbook).toMatch(/`Script`, `VO`, `Thumbnails`, `_edit` .* and `Old Drafts`/);
+        expect(playbook).toMatch(/with \*\*no queue number\*\*/);
+        expect(playbook).not.toContain("VP Editor/Projects/<video>");
+    });
+    it("files go straight in, and old folders only move after posting", () => {
+        expect(playbook).toContain("goes straight into the video's folder");
+        expect(playbook).toContain("stay where they are until the video is posted");
+        expect(sections.get("After launch")).toContain("`VP Editor/<channel>/<video title>/`");
+    });
+});
