@@ -105,6 +105,12 @@ describe("the video file goes up through Zapier", () => {
         expect(playbook).toContain("YouTube Upload - <channel name>");
         expect(playbook).toMatch(/always as a \*\*private draft\*\*/);
     });
+    it("final files live in the video's own Drive project folder", () => {
+        expect(playbook).toMatch(/that video's own project folder/);
+        expect(playbook).toMatch(/Final files live in the video's Drive project folder:\*\* script, thumbnails, dossier, editor notes and the final video/);
+        expect(playbook).not.toContain("~ YouTube Upload");
+        expect(sections.get("Upload")).toMatch(/script, thumbnails, dossier, editor notes and full-quality final video are all in the video's Drive project folder/);
+    });
     it("the old Mac script is never used", () => {
         expect(playbook).toContain("Don't use `_youtube_upload/upload.py`.");
         expect(playbook).not.toContain("Route for a big video");
