@@ -67,7 +67,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Before asking Dan to OK the video as complete: a review copy (any resolution) is in the video's Drive folder and its direct link is in the message, so he can send it to his coaches.
 
 ## 8. Upload
-- [ ] File uploaded through the channel's Zapier workflow (playbook "Mac access and uploading"); full-quality final still on DSP TRAVEL.
+- [ ] File uploaded through the channel's Zapier workflow (playbook "Mac access and uploading"); the script, thumbnails, dossier, editor notes and full-quality final video are all in the video's Drive project folder.
 - [ ] Title and thumbnails are the locked versions; Test & Compare set with the finals.
 - [ ] Description: a short hook, sources, photo and footage credits, and any warning or link the video promises (each link opened to check it works).
 - [ ] Chapters, tags, end screen and cards set; altered-content and ad questions answered honestly.
@@ -77,7 +77,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 ## 9. After launch
 - [ ] 72 hours: compare CTR to the 4.5% goal and check the 30-second hold (60%+), then apply the packaging rule (playbook benchmarks): low CTR means fix the packaging (if the thumbnail is good, change the title, not the thumbnail); a low hold means the video itself is the problem, so note the hook fix for the next video.
 - [ ] Day 7: stuck video check.
-- [ ] Cleanup: trash the leftover files in the video's Drive folder (old versions, samples, option reels, extra thumbnails, temp sources). Keep only the finals (final video, final thumbnails, script, brief, voiceover and credits) plus the most current low-resolution copy of the video, which Dan sends to his coaches for feedback. Working edit files stay on Dan's Mac and are never uploaded.
+- [ ] Cleanup: trash the leftover files in the video's Drive folder (old versions, samples, option reels, extra thumbnails, temp sources, the smaller upload copy). Keep only the finals (final video, final thumbnails, script, dossier, editor notes or brief, voiceover and credits) plus the most current low-resolution copy of the video, which Dan sends to his coaches for feedback. Working edit files stay on Dan's Mac and are never uploaded.
 - [ ] Post-mortem, with any new candidate rules for Dan.
 
 ## Recurring (whole channel)
