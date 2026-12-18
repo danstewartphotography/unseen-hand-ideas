@@ -180,3 +180,4 @@ Newest at the bottom. What was chosen, and why.
 - 2026-12-15: Thumbnail process upgraded (million-view composed-scene models, 10+ concepts scored, show 3, AI base scenes allowed if they don't look AI). Synced by hand from the template; the private course-doc line was kept.
 - 2026-12-15: Thumbnail AI base scenes are made in Codex instead of ChatGPT (Dan's choice after a side-by-side test on Statistically Speaking #33). Shared rule, changed in the template first.
 - 2026-12-17: No personal photos of Dan or his family in any video or thumbnail, and never ask him for them (Dan's yes to a permanent rule for every channel; template PR 12).
+- 2026-12-18: Every voiceover is made through the ElevenLabs connector (MCP), not ElevenLabs Studio (about half the credits); fixes regenerate only the changed lines. Approved by Dan.
