@@ -67,10 +67,11 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Before asking Dan to OK the video as complete: a review copy (any resolution) is in the video's Drive folder and its direct link is in the message, so he can send it to his coaches.
 
 ## 8. Upload
+- [ ] File uploaded through the channel's Zapier workflow (playbook "Mac access and uploading"); full-quality final still on DSP TRAVEL.
 - [ ] Title and thumbnails are the locked versions; Test & Compare set with the finals.
 - [ ] Description: a short hook, sources, photo and footage credits, and any warning or link the video promises (each link opened to check it works).
 - [ ] Chapters, tags, end screen and cards set; altered-content and ad questions answered honestly.
-- [ ] Publish date and time checked, and any dated window respected.
+- [ ] Publish date and time read back from YouTube after scheduling, in Eastern time, and they match what Dan approved; any dated window respected.
 - [ ] Watch the uploaded video once on YouTube (start, middle, end) for a bad render or missing audio, and check Studio for copyright claims.
 
 ## 9. After launch
