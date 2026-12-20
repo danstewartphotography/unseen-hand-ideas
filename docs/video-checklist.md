@@ -29,7 +29,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Text adds something new (no word from the title), is short, and reads at phone size (check at 320 px wide).
 - [ ] The most recognizable face of the subject; no symbols YouTube may hide.
 - [ ] At least 1280×720, 16:9, upscaled; each option keeps its letter from first sheet to finals. Finals beyond the top pick still suit the locked title.
-- [ ] CC photo credits written down for the description; finals saved to the video's Drive "Thumbnails" folder.
+- [ ] CC photo credits written down for the description; thumbnails posted in the chat for Dan to review, and saved to the video's Drive "Thumbnails" folder only after he approves.
 
 ## 4. Script
 - [ ] Fact check: every number, date, name, place and quote is listed with its source link, and each one is checked against that source. Anything unconfirmed is fixed or cut, never left in.
@@ -64,7 +64,8 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Every one of Dan's notes swept across the whole video, with the list of spots shown before the rebuild.
 - [ ] Watched start to finish at full size and on a phone-size preview before it goes to Dan.
 - [ ] Credits list complete, with each license.
-- [ ] Before asking Dan to OK the video as complete: a review copy (any resolution) is in the video's Drive folder and its direct link is in the message, so he can send it to his coaches.
+- [ ] The video proof is posted in the chat for Dan to review. Nothing goes to Drive until he approves it.
+- [ ] Once he approves the proof: a review copy (any resolution) is in the video's Drive folder and its direct link is in the message, so he can send it to his coaches.
 
 ## 8. Upload
 - [ ] File uploaded through the channel's Zapier workflow (playbook "Mac access and uploading"); the script, thumbnails, dossier, editor notes and full-quality final video are all in the video's Drive project folder.
@@ -77,8 +78,8 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 ## 9. After launch
 - [ ] 72 hours: compare CTR to the 4.5% goal and check the 30-second hold (60%+), then apply the packaging rule (playbook benchmarks): low CTR means fix the packaging (if the thumbnail is good, change the title, not the thumbnail); a low hold means the video itself is the problem, so note the hook fix for the next video.
 - [ ] Day 7: stuck video check.
-- [ ] Cleanup: trash the leftover files in the video's Drive folder (old versions, samples, option reels, extra thumbnails, temp sources, the smaller upload copy). Keep only the finals (final video, final thumbnails, script, dossier, editor notes or brief, voiceover and credits) plus the most current low-resolution copy of the video, which Dan sends to his coaches for feedback. Working edit files stay on Dan's Mac and are never uploaded.
-- [ ] The video's DSP TRAVEL folder is in the standard place (`VP Editor/<channel>/<video title>/`); an older folder is moved there now that the video is posted.
+- [ ] Cleanup: trash the leftover files in the video's Drive folder (old versions, samples, option reels, extra thumbnails, temp sources, the smaller upload copy). Keep only the finals (final video, final thumbnails, script, dossier, editor notes or brief, voiceover and credits) plus the most current low-resolution copy of the video, which Dan sends to his coaches for feedback. Working edit files are never uploaded.
+- [ ] DSP TRAVEL: once the video is public and the finals are confirmed on Drive (final video the same size in bytes), its folder on the drive is deleted, after the playbook's checks.
 - [ ] Post-mortem, with any new candidate rules for Dan.
 
 ## Recurring (whole channel)
