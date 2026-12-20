@@ -117,6 +117,11 @@ describe("the video file goes up through Zapier", () => {
         expect(playbook).not.toContain("~ YouTube Upload");
         expect(sections.get("Upload")).toMatch(/script, thumbnails, dossier, editor notes and full-quality final video are all in the video's Drive project folder/);
     });
+    it("the upload copy never drops below the quality floor", () => {
+        expect(playbook).toMatch(/video at \*\*10 Mbps or higher\*\*/);
+        expect(playbook).toMatch(/If it can't meet the floor.*don't squeeze it/);
+        expect(sections.get("Upload")).toMatch(/Upload copy meets the playbook's quality floor/);
+    });
     it("the old Mac script is never used", () => {
         expect(playbook).toContain("Don't use `_youtube_upload/upload.py`.");
         expect(playbook).not.toContain("Route for a big video");

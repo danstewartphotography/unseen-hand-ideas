@@ -68,6 +68,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Once he approves the proof: a review copy (any resolution) is in the video's Drive folder and its direct link is in the message, so he can send it to his coaches.
 
 ## 8. Upload
+- [ ] Upload copy meets the playbook's quality floor (10 Mbps or higher, same size and frame rate as the final) and looks the same as the final side by side.
 - [ ] File uploaded through the channel's Zapier workflow (playbook "Mac access and uploading"); the script, thumbnails, dossier, editor notes and full-quality final video are all in the video's Drive project folder.
 - [ ] Title and thumbnails are the locked versions; Test & Compare set with the finals.
 - [ ] Description: a short hook, sources, photo and footage credits, and any warning or link the video promises (each link opened to check it works).
