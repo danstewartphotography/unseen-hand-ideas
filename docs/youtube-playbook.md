@@ -73,7 +73,8 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Building:** make AI base scenes in **Codex** (chatgpt.com/codex, on Dan's ChatGPT plan; Dan's choice Dec 15, replaces ChatGPT): attach the model thumbnail and ask it to generate the image. They are fine when they do not look AI. Use the skill's realism checklist in every prompt (named light, imperfections, candid framing, physical emotion cues, named lens and grade). Add the text in code in the model's exact font, never inside the AI image. Real people get real photos, never an AI version. Credit every CC-licensed photo in the description.
 - **Check before showing:** AI-tell sweep at full size (hands, eyes, teeth, crowd faces, warped signs), then each concept next to its model and in a phone-size feed mockup among real thumbnails. Fix every weakness first.
 - **Learn from the verdict:** log what Dan picks and every reason he gives for a rejection in project memory so the next round starts higher.
-- **Save finals to the video's Drive "Thumbnails" folder** and delete the unused versions.
+- **Show them in the chat first (Dan, Dec 19, 2026):** post the thumbnail images in the chat for Dan to review. Nothing goes to Drive until he approves.
+- **Once he approves, save finals to the video's Drive "Thumbnails" folder** and delete the unused versions.
 - **A/B test the finals** with YouTube's Test & Compare from upload, and let YouTube pick the winner. Judge by the benchmarks below after 72 hours.
 
 ## Editing
@@ -106,11 +107,13 @@ General rules Dan approved from his course and testing. They apply to **every ch
   - **Make the folder when the video starts**, and check first that it doesn't already have one. One folder per video, never a second one.
   - **Every voiceover, clip and download goes straight into the video's folder.** If a download has to land on the Desktop first, move it right away. Nothing stays on the Mac or loose in `VP Editor`; test and temp files go in `_edit`.
   - Shared things stay at the top: `Styles`, `Music & SFX`, `_vp_tools`.
-  - **Folders from before Dec 18, 2026 stay where they are until the video is posted**, because moving one mid-edit can break the edit. After it's posted, move it into this layout (a move, never a delete).
+  - **Folders from before Dec 18, 2026 stay where they are until the video is posted**, because moving one mid-edit can break the edit.
+  - **After the video is live, delete its DSP TRAVEL folder (Dan, Dec 19, 2026).** Only when all of these are true: the video is public on YouTube (not scheduled or private), the final video on Drive is the same size in bytes as the one on DSP TRAVEL, the other finals are on Drive too, the channel's style file is up to date with that video, and nothing else uses the folder. Delete only that video's folder. If any check fails, keep it and tell Dan.
+- **Video proofs go in the chat first (Dan, Dec 19, 2026):** post every proof (hooks, sections, full cuts) in the chat as a small playable copy for Dan to review. Only after he approves does it go to the video's Drive folder, with the direct link in the chat so he can send it to his coaches.
 - **Claude does the YouTube upload itself:** the file through Zapier (below), then title, description, tags, thumbnails and Test & Compare, end screen and schedule in Dan's Chrome Studio. Never tell Dan the upload is his step.
 - **Route for the video file (Dan, Dec 18, 2026; replaces the Mac upload script and Studio's file picker):** through Zapier, the same way on every channel.
   1. On Dan's Mac, use ffmpeg to make an **upload copy under 950 MB** (1080p, the best quality that fits) next to the final. Zapier runs out of space on 2 GB files; 911 MB worked. Never overwrite the full-quality final on DSP TRAVEL. A final already under 950 MB needs no copy.
-  2. Copy the full-quality final and the upload copy into **that video's own project folder** in Google Drive, through the Mac's synced Google Drive folder (not the Drive connector, which stops at about 7.5 MB). There is no separate upload folder. Wait until Drive shows the full file size.
+  2. Copy the full-quality final and the upload copy into **that video's own project folder** in Google Drive (only after Dan approves the video), through the Mac's synced Google Drive folder (not the Drive connector, which stops at about 7.5 MB). There is no separate upload folder. Wait until Drive shows the full file size.
   - **Final files live in the video's Drive project folder:** script, thumbnails, dossier, editor notes and the final video. DSP TRAVEL is the working drive, not the home for finals.
   3. With the Zapier connector, run the workflow **"YouTube Upload - <channel name>"** with `driveFileId` and `title`. It only uploads to that channel, always as a **private draft**, without notifying subscribers. If it is slow or errors, look at the channel's newest uploads before running it again, so there are no duplicates.
   4. Fill in description, tags, thumbnails, end screen and schedule in Studio as usual. Nothing goes public without Dan's OK.
