@@ -1,13 +1,11 @@
 ---
 title: "The Cult of Bill Gothard"
-status: "queued"
-queue: 48
+status: "published"
 framework: "The Fallen"
 shape: "B"
 audience_fit: "high"
 lane: "Famous Faith"
 proof: "strong"
-window_end: null
 drive: "https://drive.google.com/drive/folders/1_zjoq2UEDp_4dkzYaQ9FSeFxyi1tp3sy"
 ---
 
@@ -15,7 +13,7 @@ drive: "https://drive.google.com/drive/folders/1_zjoq2UEDp_4dkzYaQ9FSeFxyi1tp3sy
 
 Topic: Bill Gothard, founder of the Institute in Basic Life Principles (IBLP), whose seminars and homeschool program shaped millions of American Christian families from the 1960s on, including the Duggars. He resigned in 2014 after more than 30 women accused him of harassment (never charged), and died Dec 15, 2026, at 92. Research dossier is in the Drive folder.
 
-Queue number 48 follows the highest number used in Drive (47), so it never collides with old Ideas-folder numbers. It sits at the end of the queue.
+Published Dec 18, 2026 (YouTube 2qMIhUE0SCM), made right after his death as a timely video. It was added to the queue as #48 on Dec 17 and fast-tracked; it never waited in the queue.
 
 ## Proof
 

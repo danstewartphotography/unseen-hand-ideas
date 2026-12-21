@@ -59,9 +59,15 @@ describe("script feedback rounds are color-coded in one doc", () => {
     });
 });
 
-describe("Dan gets a review copy in Drive before he OKs a video", () => {
-    it("the edit checks require a Drive review copy and its link", () => {
-        expect(sections.get("Edit")).toMatch(/Before asking Dan to OK the video as complete: a review copy .* in the video's Drive folder and its direct link/);
+describe("Dan reviews thumbnails and video proofs in the chat before Drive", () => {
+    it("video proofs: chat first, then a Drive copy and its link", () => {
+        expect(sections.get("Edit")).toMatch(/video proof is posted in the chat for Dan to review\. Nothing goes to Drive until he approves/);
+        expect(sections.get("Edit")).toMatch(/Once he approves the proof: a review copy .* in the video's Drive folder and its direct link/);
+        expect(playbook).toContain("Video proofs go in the chat first");
+    });
+    it("thumbnails: chat first, then Drive", () => {
+        expect(sections.get("Thumbnail")).toMatch(/thumbnails posted in the chat for Dan to review, and saved to .* only after he approves/);
+        expect(playbook).toMatch(/post the thumbnail images in the chat for Dan to review\. Nothing goes to Drive until he approves/);
     });
 });
 
@@ -85,7 +91,7 @@ describe("Dan's after-launch and recurring checks are on the list", () => {
     it("day-7 stuck video check", () => expect(after).toMatch(/Day 7: stuck video check/));
     it("Drive folder cleanup", () => expect(after).toMatch(/Cleanup: trash the leftover files/));
     it("Drive keeps the finals plus the latest low-res copy", () => {
-        expect(after).toMatch(/Keep only the finals.*most current low-resolution copy.*Working edit files stay on Dan's Mac/);
+        expect(after).toMatch(/Keep only the finals.*most current low-resolution copy.*Working edit files are never uploaded/);
     });
     it("analytics review every 2 weeks with buckets and fixes", () => {
         expect(recurring).toMatch(/Every 2 weeks: analytics review.*bucket.*fix/);
@@ -97,4 +103,46 @@ describe("Dan's after-launch and recurring checks are on the list", () => {
         expect(recurring).toMatch(/Every Monday: .*watch hours and subscribers/);
     });
     it("the playbook's CTR goal is 4.5%", () => expect(playbook).toContain("4.5% is the goal"));
+});
+
+describe("the video file goes up through Zapier", () => {
+    it("the playbook names the route, the size limit and the private draft", () => {
+        expect(playbook).toMatch(/upload copy under 950 MB/);
+        expect(playbook).toContain("YouTube Upload - <channel name>");
+        expect(playbook).toMatch(/always as a \*\*private draft\*\*/);
+    });
+    it("final files live in the video's own Drive project folder", () => {
+        expect(playbook).toMatch(/that video's own project folder/);
+        expect(playbook).toMatch(/Final files live in the video's Drive project folder:\*\* script, thumbnails, dossier, editor notes and the final video/);
+        expect(playbook).not.toContain("~ YouTube Upload");
+        expect(sections.get("Upload")).toMatch(/script, thumbnails, dossier, editor notes and full-quality final video are all in the video's Drive project folder/);
+    });
+    it("the upload copy never drops below the quality floor", () => {
+        expect(playbook).toMatch(/video at \*\*10 Mbps or higher\*\*/);
+        expect(playbook).toMatch(/If it can't meet the floor.*don't squeeze it/);
+        expect(sections.get("Upload")).toMatch(/Upload copy meets the playbook's quality floor/);
+    });
+    it("the old Mac script is never used", () => {
+        expect(playbook).toContain("Don't use `_youtube_upload/upload.py`.");
+        expect(playbook).not.toContain("Route for a big video");
+    });
+    it("the upload checks cover the route and the Eastern publish time", () => {
+        expect(sections.get("Upload")).toMatch(/through the channel's Zapier workflow/);
+        expect(sections.get("Upload")).toMatch(/read back from YouTube after scheduling, in Eastern time/);
+    });
+});
+
+describe("where files go on DSP TRAVEL", () => {
+    it("one titled folder per video, inside its channel's folder, with no number", () => {
+        expect(playbook).toContain("`VP Editor/<channel>/<video title>/`");
+        expect(playbook).toMatch(/`Script`, `VO`, `Thumbnails`, `_edit` .* and `Old Drafts`/);
+        expect(playbook).toMatch(/with \*\*no queue number\*\*/);
+        expect(playbook).not.toContain("VP Editor/Projects/<video>");
+    });
+    it("files go straight in, and a folder is only deleted once the video is live and on Drive", () => {
+        expect(playbook).toContain("goes straight into the video's folder");
+        expect(playbook).toContain("stay where they are until the video is posted");
+        expect(playbook).toMatch(/the video is public on YouTube \(not scheduled or private\), the final video on Drive is the same size/);
+        expect(sections.get("After launch")).toMatch(/once the video is public and the finals are confirmed on Drive .* is deleted/);
+    });
 });
