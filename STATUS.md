@@ -1,8 +1,8 @@
 # Unseen Hand idea bank: status
 
-_Generated 2026-12-15 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
+_Generated 2026-12-22 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
 
-**20** published · **9** in the queue · **33** in backlog · **1** on hold · **9** skipped
+**20** published · **10** in the queue · **33** in backlog · **1** on hold · **9** skipped
 
 ## Needs Dan's attention
 
@@ -21,6 +21,7 @@ _Generated 2026-12-15 from the files in `ideas/`. Don't edit by hand; run `npm r
 | 29 | What Did Mother Teresa's Secret Letters Say? | Faith Under Pressure | D | moderate | any time |
 | 30 | Why It's Still a Crime to Make Whiskey at Home | Faith & Power | F | strong | any time |
 | 31 | Billy Sunday Left Pro Baseball. Then He Drew Millions. | Pulpit & Scandal | C | moderate | 2027-03-20 to 2027-03-31 |
+| 49 | How the Ten Commandments Got Back Into Schools | Faith & Power | E | strong | any time |
 
 ## Backlog (best proof first)
 
