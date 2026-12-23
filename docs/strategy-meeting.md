@@ -7,7 +7,7 @@ This repo is public. The meeting packet and minutes hold private channel numbers
 ## The team
 | Seat | Reviews | Must answer |
 |---|---|---|
-| **Chair** | Gathers the facts, runs the meeting, writes the minutes, talks to Dan | What do we do this week? |
+| **Chair** | The Orchestrator (`docs/roles/orchestrator.md`). Gathers the facts, runs the meeting, writes the minutes, talks to Dan | What do we do this week? |
 | **Analyst** | Clicks (CTR), retention, 30-second hold, impressions, traffic sources, watch hours | What do our own numbers say is working, and what is holding us back? |
 | **Researcher** | Trends, news on both sides, breakout videos, competitors, gaps | What does this audience want now that nobody is giving them? |
 | **Designer** | Titles, thumbnails, the look of recent and upcoming videos | Would our viewer click this, and does the video deliver on it? |
@@ -32,10 +32,11 @@ This repo is public. The meeting packet and minutes hold private channel numbers
 - **Small numbers are weak evidence.** Under about 500 impressions, CTR is a hint, not a finding. One video never sets the direction.
 - "Stay the course" is a good answer. Changing direction needs a pattern across at least 3 videos, or a clear outside change.
 - Apply the playbook's benchmarks and stuck-video check as written; don't invent new ones.
-- Views from before Aug 27, 2026 aren't comparable with later ones (YouTube now counts from the first frame). Use engaged views across that date.
+- Views from before late August 2026 aren't comparable with later ones (YouTube now counts from the first frame). Use engaged views for any comparison that crosses that change.
 
 ## What the team may do
-- **Without asking:** fix out-of-date records, reorder the queue from the data (inside the tested rules, then `npm test` and `npm run report`), and send topics to the idea scout's shortlist.
+- **Without asking:** fix out-of-date records, reorder the queue from the data (inside the tested rules), and send topics to the idea scout's shortlist.
+- Every repo change still goes through the normal gate (typecheck, tests, `npm run report`) and a Reviewer. After a reorder, renumber the main Drive folders to match, and say so in the report.
 - **Dan decides:** anything on YouTube (titles, thumbnails, takedowns, re-uploads), a change of channel direction, new rules, new costs, or dropping a video he has started.
 - vidIQ follows the scout's shared daily limit. If it's used up, wait.
 - No email, ever.
