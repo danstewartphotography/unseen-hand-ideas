@@ -82,6 +82,31 @@ describe("voiceover speed defaults to 1.15x", () => {
     it("the voiceover checks confirm the speed", () => expect(sections.get("Voiceover")).toMatch(/Sped up to 1\.15x/));
 });
 
+describe("Dan's edit rules from Dec 23 are written down and checked before every preview", () => {
+    const edit = sections.get("Edit") ?? "";
+    it("videos run at least 8:00, never with filler", () => {
+        expect(playbook).toMatch(/never under 8:00.*never filler/);
+        expect(edit).toMatch(/Runtime is at least 8:00/);
+    });
+    it("interview clips never cut off the voiceover", () => {
+        expect(playbook).toMatch(/Interview clips never cut off the voiceover.*starts and ends on whole words/);
+        expect(edit).toMatch(/every narration sentence finishing before a clip starts/);
+    });
+    it("no frozen frames, checked in the finished file", () => {
+        expect(playbook).toMatch(/No frozen frames.*Check the finished video file/);
+        expect(edit).toMatch(/No frozen frames: .*frame by frame in the finished file/);
+    });
+    it("highlights cover the whole quote or headline", () => {
+        expect(playbook).toMatch(/Highlights cover everything the voiceover quotes/);
+        expect(edit).toMatch(/Every highlight covers the whole quote or headline/);
+    });
+    it("no end-screen section; the next-video box goes over the last footage", () => {
+        expect(playbook).toMatch(/No outro and no end-screen section.*next-video box sits over the last seconds of real footage/);
+        expect(edit).toMatch(/no end-screen section/);
+        expect(sections.get("Upload")).toMatch(/next-video box is over the last seconds of footage/);
+    });
+});
+
 describe("Dan's after-launch and recurring checks are on the list", () => {
     const after = sections.get("After launch") ?? "";
     const recurring = sections.get("Recurring") ?? "";

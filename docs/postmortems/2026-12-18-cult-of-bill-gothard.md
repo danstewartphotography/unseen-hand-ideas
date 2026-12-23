@@ -21,14 +21,14 @@ Took a timely idea (Gothard died 2026-12-15) from title to a scheduled upload in
 ## Proposed new rules (Dan approves each)
 | Proposed rule | Where it goes | Approved? |
 |---|---|---|
-| Every video runs at least 8:00. If it's short, add short interview clips from people affected by the story, never filler. | playbook + checklist | |
-| Interview clips sit only at sentence breaks. The VO is never cut, and each clip starts and ends on whole words. | playbook (editing) + checklist | |
-| No frozen frames anywhere. QA runs on the finished file (frame by frame at every clip start and end), not on the source clips. | checklist | |
-| Highlights cover the whole quote or headline the VO says. | playbook (editing) | |
-| No end screen inside the video. | playbook (editing) | |
-| Titles go over footage, never as slides on black, and appear right away. | channel style | |
-| Real moving footage over stills. Average shot about 3.5 s, and no non-interview shot over about 6 s. | channel style | |
-| Stand-in photos must not suggest a different event or group. | playbook (visuals) | |
+| Every video runs at least 8:00. If it's short, add short interview clips from people affected by the story, never filler. | playbook + checklist | Yes, every channel (Dec 23) |
+| Interview clips sit only at sentence breaks. The VO is never cut, and each clip starts and ends on whole words. | playbook (editing) + checklist | Yes, every channel (Dec 23) |
+| No frozen frames anywhere. QA runs on the finished file (frame by frame at every clip start and end), not on the source clips. | playbook (editing) + checklist | Yes, every channel (Dec 23) |
+| Highlights cover the whole quote or headline the VO says. | playbook (editing) + checklist | Yes, every channel (Dec 23) |
+| No end-screen section. YouTube's clickable next-video box goes over the last seconds of real footage. | playbook (editing) + checklist | Yes, every channel (Dec 23) |
+| Titles go over footage, never as slides on black, and appear right away. | channel style | Yes, The Unseen Hand only (Dec 23) |
+| Real moving footage over stills. Average shot about 3.5 s, and no non-interview shot over about 6 s, except key documents and diagrams. | channel style | Yes, The Unseen Hand only (Dec 23) |
+| Stand-in photos must not suggest a different event or group. | channel style | Yes, The Unseen Hand only (Dec 23) |
 
 ## Next
-72-hour CTR check on the A/B/C test. Clean up the rules tally with Dan.
+72-hour CTR check on the A/B/C test (still to do). Rules tally decided with Dan on 2026-12-23.
