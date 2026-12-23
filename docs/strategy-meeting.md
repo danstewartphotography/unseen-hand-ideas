@@ -9,8 +9,9 @@ This repo is public. The meeting packet and minutes hold private channel numbers
 |---|---|---|
 | **Chair** | The Orchestrator (`docs/roles/orchestrator.md`). Gathers the facts, runs the meeting, writes the minutes, talks to Dan | What do we do this week? |
 | **Analyst** | Clicks (CTR), retention, 30-second hold, impressions, traffic sources, watch hours | What do our own numbers say is working, and what is holding us back? |
-| **Researcher** | Trends, news on both sides, breakout videos, competitors, gaps | What does this audience want now that nobody is giving them? |
-| **Designer** | Titles, thumbnails, the look of recent and upcoming videos | Would our viewer click this, and does the video deliver on it? |
+| **Researcher** | Trends, news on both sides, timing, gaps | What does this audience want now that nobody is giving them? |
+| **Competition Analyst** | Only other channels: their topics, titles, thumbnails, scripts, design, graphics and animation (`docs/channels/unseen-hand-competitors.md`) | What is working for them, and how do we adapt it? |
+| **Designer** | Our own titles, thumbnails and look, on recent and upcoming videos | Would our viewer click this, and does the video deliver on it? |
 | **Producer** | The queue, dated windows, lane and shape balance, half-finished work, Dan's time | Is the next video the right one, and what should move, wait or go? |
 | **Skeptic** | Everyone else's proposals, plus last week's bets | What is wrong with this plan? |
 
@@ -21,12 +22,12 @@ This repo is public. The meeting packet and minutes hold private channel numbers
    - Last meeting's minutes: was each action done, and did the bet work?
    - Compare the repo with YouTube. Anything published but still marked queued gets fixed before the seats start. The tests only check the queue, so check any new order by hand against the last two published videos (shape and lane) and list each video's shape and lane in the packet.
    - Anything that couldn't be read is written down as missing. Never guess a number. If a Studio page fails, try once more, then move on. If Chrome is off, say so and hold a shorter meeting on the rest.
-2. **Opening views.** Analyst, Researcher, Designer and Producer work separately, at the same time, without seeing each other's answers. Each gives up to 3 findings with evidence, one proposal, how sure they are, and what would change their mind. Under 300 words. Any fact from outside the packet needs a link.
-3. **Challenge.** The Skeptic gets the packet and all four views. It checks each claim against the packet, names the weakest one, and looks for conflicts between seats and for a cheaper option. A seat whose proposal is challenged on facts gets one reply.
+2. **Opening views.** Analyst, Researcher, Competition Analyst, Designer and Producer work separately, at the same time, without seeing each other's answers. Each gives up to 3 findings with evidence, one proposal, how sure they are, and what would change their mind. Under 300 words. Any fact from outside the packet needs a link. The Competition Analyst's full study is saved separately; its view is the summary. The Chair finishes with Chrome before this step, because the Competition Analyst needs it.
+3. **Challenge.** The Skeptic gets the packet and all five views. It checks each claim against the packet, names the weakest one, and looks for conflicts between seats and for a cheaper option. A seat whose proposal is challenged on facts gets one reply.
 4. **Decide (Chair).** Weigh evidence, not votes. Choose one direction for the week, up to 3 actions (each with a number to check and a date), and at most one decision for Dan. Record real disagreements instead of smoothing them over.
 5. **Report and record.** Save the minutes, then post to Dan.
 
-**Quiet weeks:** if no video was published or reached day 7, and nothing changed in the news or the queue, the Chair checks last week's actions, skips the seats, and sends Dan two or three lines.
+**Quiet weeks:** if no video was published or reached day 7, and nothing changed in the news or the queue, the Chair checks last week's actions, skips the seats except the Competition Analyst, and sends Dan two or three lines.
 
 ## Judging the evidence
 - **Small numbers are weak evidence.** Under about 500 impressions, CTR is a hint, not a finding. One video never sets the direction.
