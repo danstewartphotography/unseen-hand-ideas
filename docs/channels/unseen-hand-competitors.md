@@ -20,8 +20,8 @@ The Competition Analyst's guide for the Monday strategy meeting (`docs/strategy-
 4. **Adapt it.** For each lesson: what they did (with a link and the time in the video), the evidence that it works, how we would do it, and the next video of ours it fits.
 
 ## Rules
-- Techniques only. Never their footage, music, logos, branding or wording, and no takedown tone.
+- Techniques only. Never their footage, music, logos, branding or script wording, and no takedown tone. Titles and thumbnails follow the playbook's model-video rule.
 - `docs/channels/unseen-hand-style.md` stays the look. A lesson that would change it, or any rule, is a proposal for Dan.
 - Say what was seen directly and what is a guess. Views come from the channel's page, with the date read. Nobody outside can see a competitor's clicks or retention, so never claim them. One pair of videos is a clue, not proof: a lesson counts as a pattern once three studies show it.
-- Use YouTube in Dan's Chrome (free). Never click like, subscribe or comment. Close every tab. The vidIQ panel that shows on YouTube pages is fine to read; paid vidIQ searches only within the scouts' shared daily limit.
+- Use YouTube in Dan's Chrome (free). Never click like, subscribe or comment. Close only the tabs you opened. The vidIQ panel that shows on YouTube pages is fine to read; paid vidIQ searches only within the scouts' shared daily limit.
 - Keep each study in the private project files (`strategy-meetings/competition/<date>.md`), and read the last few first so nothing is studied twice.
