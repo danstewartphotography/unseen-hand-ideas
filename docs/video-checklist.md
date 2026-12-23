@@ -41,11 +41,11 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] The hook speaks to the title and thumbnail in its first lines and opens on what viewers haven't heard; the whole script keeps the title's promise.
 - [ ] Every section ends on a cliffhanger; one call to action, not at the end; no outro.
 - [ ] Narrator personality and the channel's tone dial followed.
-- [ ] Final passes done and noted in the header: extra-info check, AI-isms round one, AI-isms round two, friend check (`docs/script-checks.md`).
+- [ ] Final passes done and noted in the header: extra-info check, AI-isms round one (`src/script-check.ts` says READY), AI-isms round two (read by a Claude that didn't write it), friend check (`docs/script-checks.md`). Dan gets a short list of what changed and what was kept.
 - [ ] Editor notes in [brackets] with links; key words and numbers to show on screen marked.
 - [ ] Length fits the target at the planned voiceover speed (word count checked); YouTube's ad-friendliness checklist answered honestly.
 - [ ] Every revision Dan sees has its new words in color; the color comes off once he approves.
-- [ ] After each feedback round: edited in the same doc, only the changed words highlighted in the round's color (no color bleed), Edit Key entry added with every cut quoted, coach facts checked against primary data, no mention of the coach, changed lines swept for AI-isms.
+- [ ] After each feedback round: edited in the same doc, only the changed words highlighted in the round's color (no color bleed), Edit Key entry added with every cut quoted, coach facts checked against primary data, no mention of the coach, `src/script-check.ts` run again.
 
 ## 5. Voiceover
 - [ ] Settings confirmed on screen before generating (voice, model, stability, clone strength per the playbook).
