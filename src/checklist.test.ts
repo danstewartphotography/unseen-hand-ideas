@@ -211,7 +211,8 @@ describe("Dan's process rules from Dec 23 apply to every channel", () => {
         ["voice stays full quality", /WAV in, WAV out/],
         ["review copies have good sound", /at least 160 kb\/s stereo sound/],
         ["Claude picks the music", /Claude picks the music/],
-        ["two edits at once", /Two edits can run at once/],
+        ["all waiting edits at once, through the job list", /All waiting edits can run at the same time.*no edit may skip it/],
+        ["clip jobs never skip the list", /clip conversions and cuts as well as exports.*Never run them directly on the main Mac.*small groups/],
         ["chapters on every video", /Chapters go in every description/],
         ["scheduled videos move to Completed", /Once a video is scheduled.*Projects Completed/],
     ])("%s", (_name, rule) => expect(playbook).toMatch(rule));
