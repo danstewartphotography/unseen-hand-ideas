@@ -20,6 +20,9 @@ Format: 16:9 1920x1080, 30 fps. Length 8-12 min.
 - Real footage, photos and paintings only. No AI video or AI images unless Dan asks for them in that video.
 - Music from Epidemic Sound only. Natural, context-fitting sound effects only; no stock swishes, whooshes, risers or "cinematic boom" hits.
 - Light grade overall. Reused clips (TV and news clips, anything another channel could also have) get a stronger filter plus text on top.
+- **Moving footage first** (Dan, Dec 23, 2026: the first Gothard cut felt like "a very dull kind of slideshow"). Real moving footage fills most of the video; use a still photo only when no footage of the moment exists.
+- **Text goes over footage and shows right away** (Dan, Dec 23, 2026). No text slides on black or plain color. Only the opening title card and the animated diagrams are exempt.
+- **No misleading stand-ins** (Dan, Dec 23, 2026). When no real picture of a moment exists, the stand-in must not look like a different event, era or group of people (a civil-rights-era bus photo once ran under "staff walked out"). Check every stand-in before a preview; if nothing fits, show a document, a map or the real place.
 - [Bracket] editor notes in scripts are guidance, not strict rules.
 - Audience mostly U.S. men 65+: content text at least 40 px on 1080p (credits 24 px are the only exception); key text 100+ px; never more than 2 lines of keyword text.
 
@@ -38,7 +41,7 @@ A calm, serious investigative documentary about hidden power. Real archival film
 - Dark Docs: 360 shots, median 3.25 s (1.27-6.84), first minute 2.5 s.
 - NOT THE GOOD GIRL: 604 shots, median 4.32 s (0.92-7.97), first minute 1.63 s.
 - Epic History: 128 shots, median 7.14 s; maps hold 15-60 s and keep building.
-- **Target:** cold open (first 30-60 s) a new image every 1.8-2.5 s; body median 3.5 s, range 1.2-7 s; maps and graphics hold 4-10 s while they build (never a static hold); clips run their full sentence.
+- **Target:** cold open (first 30-60 s) a new image every 1.8-2.5 s; body median 3.5 s, range 1.2-6 s; no shot over 6 s except interview clips, key documents being read, and maps or diagrams while they build; maps and graphics hold 4-10 s while they build (never a static hold); clips run their full sentence.
 - Cut on narration phrase starts, never mid-word. Hard cuts; 0.5 s dissolve only on a time jump. No whip pans.
 
 ## Camera and motion (measured)
@@ -54,12 +57,12 @@ A calm, serious investigative documentary about hidden power. Real archival film
 ## Text (Dan's pick 2026-12-12: Cinzel + Montserrat, rise into focus, thin gold rule)
 - Headline (titles, dates, numbers, names): Cinzel Black (big cards) or Cinzel Bold (name tags), ALL CAPS, white #FAF8F2, tracking 30-40, soft shadow. Title and date cards 150-190 px, number cards 220-250 px, name tags 76 px.
 - Sublines: Montserrat SemiBold CAPS, gold #E3B23C, 42-60 px, wide tracking. Both are free Google Fonts.
-- Motion: the headline rises about 28 px while it pulls from soft (blur 9) to sharp over 0.9 s; 0.45 s later a thin gold rule (#E3B23C, 5 px) draws under it (from the centre on centred cards, from the left on name tags, 0.55 s); 0.2 s later the subline rises into focus under the rule (0.7 s). Out: fade over 0.35 s or a hard cut. The shot behind darkens to about 50% on full-screen cards.
+- Motion: the headline rises about 28 px from soft (blur 9) to sharp and is readable within about 0.2 s of the shot starting; the thin gold rule (#E3B23C, 5 px) draws under it (from the centre on centred cards, from the left on name tags) and the subline rises in almost at once after that. Never hold an empty screen waiting for words. Out: fade over 0.35 s or a hard cut. The shot behind darkens to about 50% on full-screen cards.
 - **The rule line (Dan's condition):** the gold line goes only under the line of text it belongs to and runs fully under it. Its ends match that line's measured letter edges (never shorter, never longer, never under the wrong line), 22 px below the lowest letter; the subline sits 26 px under the rule. Never use a fixed width. An automatic check (`rule_check.py`) must pass on every text moment (edges within 3 px) before a build is done.
 - Layouts: centred cards (headline + rule + subline; a second headline line may follow under the rule); name tags left-aligned at x 110 px, bottom-left on photos, top-left on clips with captions.
 - Numbers count up in Cinzel; the rule draws only once the final number lands.
 - Captions on talking clips (Montserrat Bold 50 px white, 5 px outline) and source credits (Montserrat Medium 24 px, white 60%, bottom-right) stay as before. Minimum content text 40 px.
-- Headlines and articles: gold highlighter at 45% sweeps the key line in 0.5 s.
+- Headlines and articles: gold highlighter at 45% sweeps the whole quote or headline the voiceover says, in time with the words.
 
 ## Look (Dark Docs wins, kept light)
 - Measured: Dark Docs brightness 100/255, saturation 49, 11% black-and-white (faded 16 mm color).
@@ -85,8 +88,8 @@ A calm, serious investigative documentary about hidden power. Real archival film
 
 ## Structure
 - Cold open: narration from the first frame straight into the story, about 2 s cuts, strongest real clip within 30 s, at most one keyword text moment.
-- Section title card at each chapter (4-6), music swell under it.
-- Ending: final line over a slow push on the opening image; end screen in the last 20 s with the bottom-right clear.
+- Section title at each chapter (4-6), over moving footage, music swell under it.
+- Ending: final line over a slow push on real footage, then a 2-3 s music tail. No end-screen section; keep the bottom-right clear for YouTube's next-video box.
 
 ## What the Mac can and can't match (Mac Studio M1 Max, 64 GB)
 - Matched: archival cutting and pacing, constant pushes, light faded grade, stronger clip grade with labels and captions, animated keyword text, terrain maps with glowing highlights, label boxes, markers and year tags, headline highlights, music and sound mix, loudness, quality check.
