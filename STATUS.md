@@ -1,8 +1,8 @@
 # Unseen Hand idea bank: status
 
-_Generated 2026-12-22 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
+_Generated 2026-12-23 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
 
-**20** published · **10** in the queue · **33** in backlog · **1** on hold · **9** skipped
+**21** published · **9** in the queue · **33** in backlog · **1** on hold · **9** skipped
 
 ## Needs Dan's attention
 
@@ -12,7 +12,6 @@ _Generated 2026-12-22 from the files in `ideas/`. Don't edit by hand; run `npm r
 
 | # | Title | Lane | Shape | Proof | Window |
 |---|---|---|---|---|---|
-| 23 | Why the FBI Mailed Martin Luther King Jr. a Tape | Faith & Power | F | moderate | by 2027-01-18 |
 | 24 | Did Kathryn Kuhlman Heal Anyone? A Surgeon Checked. | Pulpit & Scandal | D | moderate | any time |
 | 25 | Bob Dylan's Fans Booed Him for Singing About Jesus | Famous Faith | B | strong | any time |
 | 26 | Jimmy Swaggart: Exposed by the Preacher He Exposed | Pulpit & Scandal | A | moderate | any time |

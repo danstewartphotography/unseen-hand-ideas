@@ -1,14 +1,11 @@
 ---
 title: "Why the FBI Mailed Martin Luther King Jr. a Tape"
-status: "queued"
-queue: 23
+status: "published"
 lane: "Faith & Power"
 shape: "F"
 framework: "The Faithful"
 audience_fit: "high"
 proof: "moderate"
-window_start: null
-window_end: "2027-01-18"
 drive: "https://drive.google.com/drive/folders/1arr0_k9IO6yrv6VhIkDhi7JY8G99raJU"
 ---
 
@@ -20,4 +17,4 @@ Wicked Histories "Martin Luther King: The Untold True Story of his Private Life 
 
 ## Notes
 
-MLK Day.
+Published Dec 14, 2026: https://www.youtube.com/watch?v=YQvSbE1zoF4

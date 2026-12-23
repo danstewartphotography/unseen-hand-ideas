@@ -28,4 +28,4 @@ Gap: almost all coverage is short news clips. No history documentary on the topi
 
 ## Notes
 
-Free score 12/12 (Nerve 3, Gap 3, Data 3, Fit 3). The Supreme Court denied review; it did not rule on the merits, so the laws stand only in the Fifth Circuit states (Texas, Louisiana, Mississippi). Arkansas's law is still blocked.
+Free score 12/12 (Nerve 3, Gap 3, Data 3, Fit 3). The Supreme Court denied review; it did not rule on the merits. The appeals-court rulings upholding the laws bind only the Fifth Circuit (Texas, Louisiana, Mississippi). Arkansas's law was blocked by a federal judge in March 2026 (confirm current status).
