@@ -238,9 +238,10 @@ describe("the drive process Dan approved on Dec 23, 2026", () => {
     });
 });
 
-describe("vidIQ is for research only, on the one connected channel (Dan, Dec 23, 2026)", () => {
-    it("reads stats, never makes anything, and stays on Statistically Speaking", () => {
-        expect(playbook).toMatch(/\*\*vidIQ .*research and reading stats only, never to make anything\. Only Statistically Speaking is connected/);
+describe("every channel can use vidIQ, except to make content (Dan, Dec 23, 2026)", () => {
+    it("is free to use, never makes content, and reads private stats for one channel only", () => {
+        expect(playbook).toMatch(/\*\*vidIQ .*every channel can use it freely, without asking, .*except making content/);
+        expect(playbook).toMatch(/connected to Statistically Speaking only.*others get theirs from YouTube Studio/);
         expect(playbook).not.toMatch(/vidIQ only when Dan asks/);
     });
 });
