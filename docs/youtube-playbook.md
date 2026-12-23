@@ -142,7 +142,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
   - **No workflow with this channel's name yet?** Tell Dan once that the channel needs its one-time Zapier sign-in. Until then, fall back to Studio's picker and say plainly that he has to pick the file.
   - **Don't use `_youtube_upload/upload.py`.** Its Google app has no YouTube audit on record, and YouTube can lock videos from unaudited apps as private with no appeal.
 - **Check the channel first:** Chrome often opens on another channel. Switch at youtube.com/account to this channel.
-- **Close every browser tab you opened as soon as you're done with it** (Studio, Drive, Codex, Skool, Adobe, everything). Leave Dan's own tabs and tabs another thread is still using. Before ending a thread, list your tabs and close what's left.
+- **Close your Chrome tabs and end the tab group as soon as you're done** (Studio, Drive, Codex, Skool, Adobe, everything). The full rule is "Leave Dan's Chrome clean" in `AGENTS.md`.
 - **If something blocks, say what and why in one line, offer the next option, and keep going on everything else.** Don't stall the thread.
 
 ## After launch: benchmarks

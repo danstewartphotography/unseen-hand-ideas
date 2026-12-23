@@ -4,6 +4,9 @@ Claude runs each step's checks **itself** and writes pass or fail before showing
 
 Each check points to the rule it enforces. The rule lives in `docs/youtube-playbook.md` or the channel's own files; this list only says **when** to check it. Channel-specific numbers (title shapes, lanes, style file) come from the channel's files.
 
+## Every step that used Chrome
+- [ ] Every tab Claude opened is closed and the tab group is gone, on Dan's Mac sessions too (tabs listed to confirm). Any tab that wouldn't close was named to Dan.
+
 ## 1. Idea
 - [ ] Proof on real numbers: an outlier check (big views for the channel's size), ignoring news clips, music compilations, podcasts and tiny channels. Note the outliers found.
 - [ ] Track record: recent videos on the subject did well, not just one old hit.
