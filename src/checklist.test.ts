@@ -42,11 +42,12 @@ describe("title and thumbnail come from one model video", () => {
         expect(playbook).toContain("Start from the course models.");
         expect(sections.get("Title")).toMatch(/course model doc checked first. Only if none fit/);
     });
-    it("Claude makes thumbnails by default", () => expect(playbook).toContain("Claude makes the thumbnails by default"));
+    it("Codex makes the whole thumbnail", () => expect(playbook).toMatch(/Codex makes the whole thumbnail, text included/));
     it("the playbook says so too", () => expect(playbook).toContain("title and thumbnail from the same model video"));
-    it("AI base scenes are made in Codex", () => {
-        expect(playbook).toMatch(/AI base scenes in \*\*Codex\*\*/);
-        expect(sections.get("Thumbnail")).toMatch(/made in Codex, not ChatGPT/);
+    it("ChatGPT is only the backup, and Claude never builds one in code", () => {
+        expect(playbook).toMatch(/ChatGPT is only the backup/);
+        expect(playbook).toMatch(/never builds a thumbnail or adds text in code/);
+        expect(sections.get("Thumbnail")).toMatch(/made in Codex \(ChatGPT only if Codex couldn't run/);
     });
 });
 
@@ -185,4 +186,33 @@ describe("renders and exports go on the shared job list", () => {
     it("the upload copy goes through the list too", () => {
         expect(playbook).toMatch(/Through the shared job list \(`submit.py export --two-pass`\), make an \*\*upload copy/);
     });
+});
+
+describe("Dan's process rules from Dec 23 apply to every channel", () => {
+    const agents = readFileSync("AGENTS.md", "utf8");
+    const narrator = readFileSync("docs/narrator-personality.md", "utf8");
+    const scriptChecks = readFileSync("docs/script-checks.md", "utf8");
+    it("GitHub is the only rulebook", () => expect(agents).toMatch(/GitHub is the only rulebook/));
+    it("never uses Dan's passwords", () => expect(agents).toMatch(/Never use Dan's password manager, Keychain or saved sign-ins/));
+    it("scripts pass the friend check and the banned list", () => {
+        expect(scriptChecks).toMatch(/say this to a friend\?/);
+        expect(scriptChecks).toMatch(/## Banned/);
+        expect(sections.get("Script")).toMatch(/friend check/);
+    });
+    it("no assumed or changed-my-mind moments", () => {
+        expect(narrator).toMatch(/No "I assumed" or "I changed my mind" moments/);
+        expect(playbook).not.toMatch(/what I assumed/);
+    });
+    it.each([
+        ["revisions are colored until approved", /every revision marks its new words in color.*comes off once he approves/],
+        ["thumbnails borrow the idea", /Borrow the idea, don't copy it/],
+        ["thumbnails start over", /Start over, don't re-edit/],
+        ["famous faces need an obvious link", /instantly see why the person fits the topic/],
+        ["voice stays full quality", /WAV in, WAV out/],
+        ["review copies have good sound", /at least 160 kb\/s stereo sound/],
+        ["Claude picks the music", /Claude picks the music/],
+        ["two edits at once", /Two edits can run at once/],
+        ["chapters on every video", /Chapters go in every description/],
+        ["scheduled videos move to Completed", /Once a video is scheduled.*Projects Completed/],
+    ])("%s", (_name, rule) => expect(playbook).toMatch(rule));
 });

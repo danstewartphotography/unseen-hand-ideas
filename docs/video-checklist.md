@@ -23,7 +23,8 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 
 ## 3. Thumbnail (from the same model video)
 - [ ] Built from the same model as the title, and placed side by side with it: composition, font (the model's exact font), color grade and text style all match the model's quality, with only the subject changed. Checked at phone size in a feed mockup, and no AI tells (hands, eyes, warped text).
-- [ ] AI base scenes made in Codex, not ChatGPT.
+- [ ] The whole thumbnail, text included, was made in Codex (ChatGPT only if Codex couldn't run, and Dan was told). It uses the model's idea without being a near-copy, and it was made fresh, not re-edited over and over.
+- [ ] Any famous face has an obvious link to the topic.
 - [ ] Real people are real photos, never AI faces. Anything AI-made (objects, scenes) looks real; nothing obviously AI.
 - [ ] Contrast: the subject stands out from the background; text has a heavy shadow.
 - [ ] Text adds something new (no word from the title), is short, and reads at phone size (check at 320 px wide).
@@ -37,9 +38,10 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] The hook speaks to the title and thumbnail in its first lines and opens on what viewers haven't heard; the whole script keeps the title's promise.
 - [ ] Every section ends on a cliffhanger; one call to action, not at the end; no outro.
 - [ ] Narrator personality and the channel's tone dial followed.
-- [ ] Final passes done and noted in the header: extra-info check, AI-isms round one, AI-isms round two.
+- [ ] Final passes done and noted in the header: extra-info check, AI-isms round one, AI-isms round two, friend check (`docs/script-checks.md`).
 - [ ] Editor notes in [brackets] with links; key words and numbers to show on screen marked.
 - [ ] Length fits the target at the planned voiceover speed (word count checked); YouTube's ad-friendliness checklist answered honestly.
+- [ ] Every revision Dan sees has its new words in color; the color comes off once he approves.
 - [ ] After each feedback round: edited in the same doc, only the changed words highlighted in the round's color (no color bleed), Edit Key entry added with every cut quoted, coach facts checked against primary data, no mention of the coach, changed lines swept for AI-isms.
 
 ## 5. Voiceover
@@ -47,7 +49,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Transcript of the voiceover compared line by line with the script: no skipped or repeated lines, names and numbers said right, no glitches or odd breaths.
 - [ ] Length matches the estimate; any line that fails is regenerated, not left in.
 - [ ] Sped up to 1.15x (pitch unchanged) unless Dan picked another speed for this video.
-- [ ] Enhance run the standard way on default settings; final WAV and MP3 in the video's Drive folder.
+- [ ] Enhance run the standard way on default settings, WAV in and WAV out; final WAV and MP3 in the video's Drive folder.
 
 ## 6. Editor brief
 - [ ] Made from the locked script and the final voiceover, in the playbook's brief format, pointing to the channel's style file.
@@ -69,6 +71,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Every one of Dan's notes swept across the whole video, with the list of spots shown before the rebuild.
 - [ ] Watched start to finish at full size and on a phone-size preview before it goes to Dan.
 - [ ] Credits list complete, with each license.
+- [ ] The review copy has at least 160 kb/s stereo sound.
 - [ ] The video proof is posted in the chat for Dan to review. Nothing goes to Drive until he approves it.
 - [ ] Once he approves the proof: a review copy (any resolution) is in the video's Drive folder and its direct link is in the message, so he can send it to his coaches.
 
@@ -78,7 +81,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Title and thumbnails are the locked versions; Test & Compare set with the finals.
 - [ ] Description: a short hook, sources, photo and footage credits, and any warning or link the video promises (each link opened to check it works).
 - [ ] Chapters, tags and cards set; the clickable next-video box is over the last seconds of footage, clear of faces and text; altered-content and ad questions answered honestly.
-- [ ] Publish date and time read back from YouTube after scheduling, in Eastern time, and they match what Dan approved; any dated window respected.
+- [ ] Publish date and time read back from YouTube after scheduling, in Eastern time, and they match what Dan approved; any dated window respected. Then the video's Drive folder moves to "~ Projects Completed".
 - [ ] Watch the uploaded video once on YouTube (start, middle, end) for a bad render or missing audio, and check Studio for copyright claims.
 
 ## 9. After launch
