@@ -61,9 +61,9 @@ describe("script feedback rounds are color-coded in one doc", () => {
 });
 
 describe("Dan reviews thumbnails and video proofs in the chat before Drive", () => {
-    it("video proofs: chat first, then a Drive copy and its link", () => {
+    it("video proofs: chat first, then a low-resolution copy straight to the coaches", () => {
         expect(sections.get("Edit")).toMatch(/video proof is posted in the chat for Dan to review\. Nothing goes to Drive until he approves/);
-        expect(sections.get("Edit")).toMatch(/Once he approves the proof: a review copy .* in the video's Drive folder and its direct link/);
+        expect(sections.get("Edit")).toMatch(/Once he approves the proof.*low-resolution copy with good sound is uploaded straight into the coach post/);
         expect(playbook).toContain("Video proofs go in the chat first");
     });
     it("thumbnails: chat first, then Drive", () => {
@@ -116,8 +116,8 @@ describe("Dan's after-launch and recurring checks are on the list", () => {
     });
     it("day-7 stuck video check", () => expect(after).toMatch(/Day 7: stuck video check/));
     it("Drive folder cleanup", () => expect(after).toMatch(/Cleanup: trash the leftover files/));
-    it("Drive keeps the finals plus the latest low-res copy", () => {
-        expect(after).toMatch(/Keep only the finals.*most current low-resolution copy.*Working edit files are never uploaded/);
+    it("Drive keeps only the seven main files", () => {
+        expect(after).toMatch(/Keep only the seven main files \(final video, final thumbnails, script, dossier, editor notes, final voiceover and credits\)\. Test and working files are never uploaded/);
     });
     it("analytics review every 2 weeks with buckets and fixes", () => {
         expect(recurring).toMatch(/Every 2 weeks: analytics review.*bucket.*fix/);
@@ -137,11 +137,11 @@ describe("the video file goes up through Zapier", () => {
         expect(playbook).toContain("YouTube Upload - <channel name>");
         expect(playbook).toMatch(/always as a \*\*private draft\*\*/);
     });
-    it("final files live in the video's own Drive project folder", () => {
+    it("only the main files go to the video's own Drive project folder, the same list on every channel", () => {
         expect(playbook).toMatch(/that video's own project folder/);
-        expect(playbook).toMatch(/Final files live in the video's Drive project folder:\*\* script, thumbnails, dossier, editor notes and the final video/);
+        expect(playbook).toMatch(/Only the main files go to Google Drive .*every channel\):\*\* final video, final thumbnails, script, dossier, editor notes, final voiceover and credits\. Nothing else: no test files/);
         expect(playbook).not.toContain("~ YouTube Upload");
-        expect(sections.get("Upload")).toMatch(/script, thumbnails, dossier, editor notes and full-quality final video are all in the video's Drive project folder/);
+        expect(sections.get("Upload")).toMatch(/all seven main files \(final video, final thumbnails, script, dossier, editor notes, final voiceover and credits\) are in the video's Drive project folder, and no test files/);
     });
     it("the upload copy never drops below the quality floor", () => {
         expect(playbook).toMatch(/video at \*\*10 Mbps or higher\*\*/);
@@ -215,4 +215,25 @@ describe("Dan's process rules from Dec 23 apply to every channel", () => {
         ["chapters on every video", /Chapters go in every description/],
         ["scheduled videos move to Completed", /Once a video is scheduled.*Projects Completed/],
     ])("%s", (_name, rule) => expect(playbook).toMatch(rule));
+});
+
+describe("the drive process Dan approved on Dec 23, 2026", () => {
+    it("the Mac gets its rules from GitHub, through the thread", () => {
+        expect(playbook).toMatch(/The Mac gets its rules from GitHub, through the thread.*holds setup facts only, never rules/);
+    });
+    it("sizes are checked with Google itself before anything is deleted", () => {
+        expect(playbook).toMatch(/Check sizes with Google itself.*before deleting anything from DSP TRAVEL/);
+        expect(sections.get("After launch")).toMatch(/checked with Google itself/);
+    });
+    it("coach videos are low resolution with good sound and go straight into the post", () => {
+        expect(playbook).toMatch(/Coach copies .*low-resolution copy with good sound.*straight into the coach post.*trash it once the video is live/);
+    });
+    it("the transfer folder is cleared, and folders are renamed when a title changes", () => {
+        expect(playbook).toMatch(/_claude_transfer` folder; each thread clears its own files/);
+        expect(playbook).toMatch(/When a title changes, rename the video's folder on both drives/);
+    });
+    it("unnecessary files come off DSP TRAVEL once the project is in Completed", () => {
+        expect(playbook).toMatch(/moves to "~ Projects Completed", clear the unnecessary files off DSP TRAVEL/);
+        expect(sections.get("Upload")).toMatch(/tests, drafts and old versions come off DSP TRAVEL/);
+    });
 });
