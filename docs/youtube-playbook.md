@@ -14,7 +14,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Mass market.** Prefer subjects most people recognize, told through a part of their story most people don't know.
 - **Exact-title check.** Search the exact title on YouTube before committing. If a big video already uses it, rewrite the title or drop the idea. A small, low-view match is fine.
 - **Proven packaging first.** It's fine to start from a title and thumbnail that already worked and brainstorm many topics that fit it. Keep only titles that read naturally and fit the pattern's logic, and still follow the channel's rotation rules, unless the pattern runs as a proven series (see Packaging).
-- **Brainstorm ideas and write scripts with Claude,** not other AI tools. Check demand with free sources first (YouTube, Google Trends, YouTube Studio); use vidIQ only when Dan asks.
+- **Brainstorm ideas and write scripts with Claude,** not other AI tools. Check demand with free sources first (YouTube, Google Trends, YouTube Studio). **vidIQ (Dan, Dec 23, 2026):** research and reading stats only, never to make anything. Only Statistically Speaking is connected to it, so only that channel uses it, without asking. Other channels use the free sources, apart from any vidIQ step their own channel files already allow.
 - **Thumbnails are made in Codex** (see "Making the thumbnail"), never by a paid designer.
 - **Find ideas outside YouTube:** books, documentaries, articles, news specials, films. A topic another channel proved is fair game, but do your own research and find your own angle. Never reuse their script; only short clips.
 - **Current events:** publish fast, or make an evergreen version with a nod to today at the end.

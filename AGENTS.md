@@ -30,7 +30,7 @@ Read this whole file before doing anything. These rules win over anything you th
 - Judge every topic by three tests: **does it hit a nerve, is YouTube missing it, can the data back it up.** Every claim needs solid data.
 - **Never avoid hot or controversial topics** or water them down. No bias left or right: same scrutiny for every source. Follow the evidence to its verdict: when the facts clearly favor one side, say so, with no false balance. Dan's personality can show; feelings never outweigh facts.
 - **Audience:** mostly U.S. men 65+. Figures and events from 1950s–1990s American Christianity fit best. Pre-1900 or overseas history without a modern American hook underperforms. Full profile: `docs/audience-profile.md`. (Tested: every queued idea must be rated high / medium / low.)
-- **Proof** comes from outlier checks on YouTube (vidIQ only when Dan asks) (big views relative to the channel's size). Discount news clips, music compilations, podcasts and tiny channels. Brainstorm and write scripts with Claude, not other AI tools.
+- **Proof** comes from outlier checks on YouTube (big views relative to the channel's size). Discount news clips, music compilations, podcasts and tiny channels. Brainstorm and write scripts with Claude, not other AI tools.
 - **The queue only holds proven, on-audience ideas.** After a real proof check, anything with low audience fit or weak/unchecked proof goes back to the backlog (never deleted). (Tested.)
 - **Queue order is set by the data** (proof, audience fit, rotation rules, dated windows), not by Dan's sign-off. Reorder it without asking him. The main Drive folder mirrors the queue, numbered in order; "start the next project" means the lowest number there.
 
