@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 const checklist = readFileSync("docs/video-checklist.md", "utf8");
 const playbook = readFileSync("docs/youtube-playbook.md", "utf8");
 
-const steps = ["Idea", "Title", "Thumbnail", "Script", "Voiceover", "Editor brief", "Edit", "Upload", "After launch", "Recurring"];
+const steps = ["Every step that used Chrome", "Idea", "Title", "Thumbnail", "Script", "Voiceover", "Editor brief", "Edit", "Upload", "After launch", "Recurring"];
 
 // Splits the checklist into its "## N. Step" sections.
 const sections = new Map(
@@ -243,5 +243,21 @@ describe("every channel can use vidIQ, except to make content (Dan, Dec 23, 2026
         expect(playbook).toMatch(/\*\*vidIQ .*every channel can use it freely, without asking, .*except making content/);
         expect(playbook).toMatch(/connected to Statistically Speaking only.*others get theirs from YouTube Studio/);
         expect(playbook).not.toMatch(/vidIQ only when Dan asks/);
+    });
+});
+
+describe("Claude leaves Dan's Chrome clean (Dan, Dec 16 and 23, 2026)", () => {
+    const agents = readFileSync("AGENTS.md", "utf8");
+    it("closes tabs and the group after every job, even a failed one, on the Mac too", () => {
+        expect(agents).toMatch(/Leave Dan's Chrome clean.*close every tab you opened and end its tab group/);
+        expect(agents).toMatch(/before you stop to wait.*when a job fails or stops partway/);
+        expect(agents).toMatch(/a session on Dan's Mac follows this for its own tabs/);
+    });
+    it("names a tab that won't close, and never touches Dan's tabs", () => {
+        expect(agents).toMatch(/If a tab won't close:.*tell Dan which one/);
+        expect(agents).toMatch(/Only close tabs Claude opened.*Never Dan's own tabs/);
+    });
+    it("is a checklist step, not only a rule", () => {
+        expect(sections.get("Every step that used Chrome")).toMatch(/tab group is gone/);
     });
 });

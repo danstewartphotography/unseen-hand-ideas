@@ -23,6 +23,11 @@ Read this whole file before doing anything. These rules win over anything you th
 6. **Don't move, rename or delete anything in Google Drive** without asking. Exceptions (no need to ask): unused thumbnail versions Claude made, the post-launch cleanup in `docs/video-checklist.md`, moving a scheduled video's folder to "~ Projects Completed", and renaming a video's folder when its title changes (Dan, Dec 23, 2026).
 7. **If a screen or app is ever built on top of this repo:** use the Untitled UI design system, and build it as a **separate repo** that only reads this one.
 8. **One task at a time.** Finish, test and show one piece before starting the next.
+9. **Leave Dan's Chrome clean (Dan, Dec 16 and 23, 2026).** The moment a job is done with Chrome, close every tab you opened and end its tab group (closing the group's last tab ends it). This covers every job, not just videos:
+   - **When:** before you send the result, before you stop to wait for Dan or anything else, and when a job fails or stops partway. Never leave it for the end of the thread. Then list your tabs and confirm none are left.
+   - **Mac sessions too:** a session on Dan's Mac follows this for its own tabs. Put it in that session's instructions, and have it report that its tabs are closed before you stop it.
+   - **If a tab won't close:** try once more, then tell Dan which one (site and page name) so he can close it. The same goes for tabs left by a job that was cut off.
+   - **Only close tabs Claude opened for this job.** Never Dan's own tabs or another thread's.
 
 ## The channel (editorial rules from Dan)
 - Investigative, fair, cinematic. **Never preachy, never a takedown.**
