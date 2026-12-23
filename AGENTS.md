@@ -58,4 +58,4 @@ See `docs/roles/`: **Orchestrator** (talks to Dan, plans, delegates), **Research
 
 ## Check-ins
 - **End of each task or session:** short post-mortem in `docs/postmortems/` (template: `docs/postmortem-template.md`). Propose lessons as rules; Dan approves each.
-- **Weekly:** bloat check (`docs/bloat-check.md`).
+- **Weekly:** bloat check (`docs/bloat-check.md`), and the Monday strategy meeting (`docs/strategy-meeting.md`).
