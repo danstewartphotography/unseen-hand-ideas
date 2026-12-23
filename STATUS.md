@@ -2,7 +2,7 @@
 
 _Generated 2026-12-23 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
 
-**21** published · **9** in the queue · **33** in backlog · **1** on hold · **9** skipped
+**22** published · **9** in the queue · **33** in backlog · **1** on hold · **9** skipped
 
 ## Needs Dan's attention
 
