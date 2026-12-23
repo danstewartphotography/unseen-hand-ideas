@@ -171,3 +171,18 @@ describe("where files go on DSP TRAVEL", () => {
         expect(sections.get("After launch")).toMatch(/once the video is public and the finals are confirmed on Drive .* is deleted/);
     });
 });
+
+describe("renders and exports go on the shared job list", () => {
+    it("the two Macs decide who does each job, and Dan never picks", () => {
+        expect(playbook).toMatch(/Renders and exports go on the shared job list.*Dan never picks a Mac/);
+        expect(playbook).toContain("`VP Editor/_studio_jobs`");
+        expect(playbook).toMatch(/If the list isn't running, render on the main Mac and tell him/);
+    });
+    it("editing tools stay on the main Mac, and results are checked first", () => {
+        expect(playbook).toMatch(/The VP editing tools, Remotion and anything done live in an open app still run on the main Mac/);
+        expect(playbook).toMatch(/shared job list.*Check the result before telling Dan it's done/);
+    });
+    it("the upload copy goes through the list too", () => {
+        expect(playbook).toMatch(/Through the shared job list \(`submit.py export --two-pass`\), make an \*\*upload copy/);
+    });
+});
