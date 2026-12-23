@@ -56,7 +56,12 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Footage sources named for each section, with real footage first and licenses noted.
 
 ## 7. Edit (before every preview Dan sees)
+- [ ] Runtime is at least 8:00 (or the channel's own longer minimum), with no filler added to get there.
 - [ ] Repeat check: no clip or still used twice anywhere.
+- [ ] Interview clips: a transcript of the finished video shows every narration sentence finishing before a clip starts, and every clip starting and ending on whole words.
+- [ ] No frozen frames: the first and last 1.5 seconds of every clip compared frame by frame in the finished file and in the copy Dan will watch.
+- [ ] Every highlight covers the whole quote or headline the voiceover says.
+- [ ] Ends on the closing beat, with no end-screen section.
 - [ ] On-screen text: spelled right, matches the script, only says what the voiceover says, lands as the words are spoken, never covers a face or text already in the image.
 - [ ] Sound: loudness about -14 LUFS, no clipping, voice always clear over music, music under every section with smooth changes, no lyrics, sound effects are real recordings that fit the picture.
 - [ ] Picture: real footage only (no AI images unless Dan asked); every shot moves per the style file; each borrowed clip about 10 seconds or less; no black frames or gaps.
@@ -72,7 +77,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] File uploaded through the channel's Zapier workflow (playbook "Mac access and uploading"); the script, thumbnails, dossier, editor notes and full-quality final video are all in the video's Drive project folder.
 - [ ] Title and thumbnails are the locked versions; Test & Compare set with the finals.
 - [ ] Description: a short hook, sources, photo and footage credits, and any warning or link the video promises (each link opened to check it works).
-- [ ] Chapters, tags, end screen and cards set; altered-content and ad questions answered honestly.
+- [ ] Chapters, tags and cards set; the clickable next-video box is over the last seconds of footage, clear of faces and text; altered-content and ad questions answered honestly.
 - [ ] Publish date and time read back from YouTube after scheduling, in Eastern time, and they match what Dan approved; any dated window respected.
 - [ ] Watch the uploaded video once on YouTube (start, middle, end) for a bad render or missing audio, and check Studio for copyright claims.
 
