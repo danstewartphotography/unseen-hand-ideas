@@ -80,7 +80,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 
 ## 8. Upload
 - [ ] Upload copy meets the playbook's quality floor (10 Mbps or higher, same size and frame rate as the final) and looks the same as the final side by side.
-- [ ] File uploaded through the channel's Zapier workflow (playbook "Mac access and uploading"); all seven main files (final video, final thumbnails, script, dossier, editor notes, final voiceover and credits) are in the video's Drive project folder, and no test files or old versions are (thumbnails that have been live stay).
+- [ ] File uploaded through the channel's Zapier workflow, or its backup if Zapier refuses (playbook "Mac access and uploading"); all seven main files (final video, final thumbnails, script, dossier, editor notes, final voiceover and credits) are in the video's Drive project folder, and no test files or old versions are (thumbnails that have been live stay).
 - [ ] Title and thumbnails are the locked versions; Test & Compare set with the finals.
 - [ ] Description: a short hook, sources, photo and footage credits, and any warning or link the video promises (each link opened to check it works).
 - [ ] Chapters, tags and cards set; the clickable next-video box is over the last seconds of footage, clear of faces and text; altered-content and ad questions answered honestly.
