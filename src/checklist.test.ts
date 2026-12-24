@@ -148,6 +148,11 @@ describe("the video file goes up through Zapier", () => {
         expect(playbook).toMatch(/If it can't meet the floor.*don't squeeze it/);
         expect(sections.get("Upload")).toMatch(/Upload copy meets the playbook's quality floor/);
     });
+    it("if Zapier refuses, Claude loads the file into Studio before asking Dan to pick it", () => {
+        expect(playbook).toMatch(/Backup when Zapier refuses or the file is too big.*every channel\):\*\* Claude loads the file into Studio itself/);
+        expect(playbook).toContain("Only if this fails too, ask Dan to pick the file.");
+        expect(playbook).not.toContain("where he picks the file");
+    });
     it("the old Mac script is never used", () => {
         expect(playbook).toContain("Don't use `_youtube_upload/upload.py`.");
         expect(playbook).not.toContain("Route for a big video");
