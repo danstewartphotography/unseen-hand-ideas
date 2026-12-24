@@ -115,6 +115,13 @@ describe("Dan's after-launch and recurring checks are on the list", () => {
         expect(after).toMatch(/72 hours.*4\.5%.*30-second hold/);
     });
     it("day-7 stuck video check", () => expect(after).toMatch(/Day 7: stuck video check/));
+    it("thumbnails that have been live stay on Drive", () => {
+        expect(playbook).toMatch(/Every thumbnail that has been live stays in that folder .*every channel\),\*\* including Test & Compare versions and ones later replaced\. Never trash them/);
+        expect(playbook).toMatch(/trash the old one Claude put there, except a thumbnail that has been live/);
+        expect(playbook).not.toContain("delete the unused versions");
+        expect(after).toMatch(/Every thumbnail that has been live on YouTube stays/);
+        expect(after).not.toContain("extra thumbnails");
+    });
     it("Drive folder cleanup", () => expect(after).toMatch(/Cleanup: trash the leftover files/));
     it("Drive keeps only the seven main files", () => {
         expect(after).toMatch(/Keep only the seven main files \(final video, final thumbnails, script, dossier, editor notes, final voiceover and credits\)\. Test and working files are never uploaded/);

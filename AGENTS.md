@@ -20,7 +20,7 @@ Read this whole file before doing anything. These rules win over anything you th
 3. **Videos, thumbnails and other media stay in Google Drive.** Never put them in GitHub. Each idea links to its Drive folder.
 4. **No new paid services or accounts** without asking Dan first.
 5. **No passwords (Dan, Dec 21 and 23, 2026).** Never use Dan's password manager, Keychain or saved sign-ins. If a sign-in is needed, stop and ask him. **No personal email.** Never connect to or read Dan's personal or business email accounts.
-6. **Don't move, rename or delete anything in Google Drive** without asking. Exceptions (no need to ask): unused thumbnail versions Claude made, the post-launch cleanup in `docs/video-checklist.md`, moving a scheduled video's folder to "~ Projects Completed", and renaming a video's folder when its title changes (Dan, Dec 23, 2026).
+6. **Don't move, rename or delete anything in Google Drive** without asking. Exceptions (no need to ask): thumbnail versions Claude made that were never live or in a test, the post-launch cleanup in `docs/video-checklist.md`, moving a scheduled video's folder to "~ Projects Completed", and renaming a video's folder when its title changes (Dan, Dec 23, 2026).
 7. **If a screen or app is ever built on top of this repo:** use the Untitled UI design system, and build it as a **separate repo** that only reads this one.
 8. **One task at a time.** Finish, test and show one piece before starting the next.
 9. **Leave Dan's Chrome clean (Dan, Dec 16 and 23, 2026).** The moment a job is done with Chrome, close every tab you opened and end its tab group (closing the group's last tab ends it). This covers every job, not just videos:

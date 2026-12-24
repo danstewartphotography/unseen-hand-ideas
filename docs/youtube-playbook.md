@@ -79,7 +79,8 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Check before showing:** AI-tell sweep at full size (hands, eyes, teeth, crowd faces, warped signs), then each concept next to its model and in a phone-size feed mockup among real thumbnails. Fix every weakness first.
 - **Learn from the verdict:** log what Dan picks and every reason he gives for a rejection in `docs/channels/thumbnail-log.md` so the next round starts higher.
 - **Show them in the chat first (Dan, Dec 19, 2026):** post the thumbnail images in the chat for Dan to review. Nothing goes to Drive until he approves.
-- **Once he approves, save finals to the video's Drive "Thumbnails" folder** and delete the unused versions.
+- **Once he approves, save finals to the video's Drive "Thumbnails" folder** and delete the versions that never went live.
+- **Every thumbnail that has been live stays in that folder (Dan, Dec 24, 2026, every channel),** including Test & Compare versions and ones later replaced. Never trash them, even in a cleanup. Before replacing a live thumbnail, make sure a copy is saved there.
 - **A/B test the finals** with YouTube's Test & Compare from upload, and let YouTube pick the winner. Judge by the benchmarks below after 72 hours.
 
 ## Editing
@@ -133,7 +134,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
      - Make the copy from the full-quality final, never from a preview or an earlier copy. Compare a few busy moments side by side with the final before uploading.
      - **If it can't meet the floor** (over about 12 minutes at 1080p 30 fps, or any 4K or 60 fps video that won't fit), don't squeeze it. Tell Dan and upload the full-quality final through Studio, where he picks the file.
   2. Copy the full-quality final and the upload copy into **that video's own project folder** in Google Drive (only after Dan approves the video), through the Mac's synced Google Drive folder (not the Drive connector, which stops at about 7.5 MB). There is no separate upload folder. Wait until Drive shows the full file size.
-  - **Only the main files go to Google Drive (Dan, Dec 23, 2026; the same list on every channel):** final video, final thumbnails, script, dossier, editor notes, final voiceover and credits. Nothing else: no test files, samples, footage, working files or old versions. Those stay in the video's folder on DSP TRAVEL. When a new version replaces a main file, trash the old one Claude put there.
+  - **Only the main files go to Google Drive (Dan, Dec 23, 2026; the same list on every channel):** final video, final thumbnails, script, dossier, editor notes, final voiceover and credits. Nothing else: no test files, samples, footage, working files or old versions. Those stay in the video's folder on DSP TRAVEL. When a new version replaces a main file, trash the old one Claude put there, except a thumbnail that has been live: those stay.
     - **Coach copies (Dan, Dec 23, 2026; only on a channel with coach review):** script versions the coaches need do go to Drive, because they get a link. Videos don't: a **low-resolution copy with good sound** (at least 160 kb/s stereo) is uploaded straight into the coach post. If that upload fails, put the low-resolution copy in the video's Drive folder, post its link, and trash it once the video is live. Only the finished video goes to Drive in full quality, once.
     - **The smaller YouTube upload copy** only passes through: trash it once the upload is checked.
     - The final voiceover is one WAV and one MP3.

@@ -80,7 +80,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 
 ## 8. Upload
 - [ ] Upload copy meets the playbook's quality floor (10 Mbps or higher, same size and frame rate as the final) and looks the same as the final side by side.
-- [ ] File uploaded through the channel's Zapier workflow (playbook "Mac access and uploading"); all seven main files (final video, final thumbnails, script, dossier, editor notes, final voiceover and credits) are in the video's Drive project folder, and no test files or old versions are.
+- [ ] File uploaded through the channel's Zapier workflow (playbook "Mac access and uploading"); all seven main files (final video, final thumbnails, script, dossier, editor notes, final voiceover and credits) are in the video's Drive project folder, and no test files or old versions are (thumbnails that have been live stay).
 - [ ] Title and thumbnails are the locked versions; Test & Compare set with the finals.
 - [ ] Description: a short hook, sources, photo and footage credits, and any warning or link the video promises (each link opened to check it works).
 - [ ] Chapters, tags and cards set; the clickable next-video box is over the last seconds of footage, clear of faces and text; altered-content and ad questions answered honestly.
@@ -90,7 +90,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 ## 9. After launch
 - [ ] 72 hours: compare CTR to the 4.5% goal and check the 30-second hold (60%+), then apply the packaging rule (playbook benchmarks): low CTR means fix the packaging (if the thumbnail is good, change the title, not the thumbnail); a low hold means the video itself is the problem, so note the hook fix for the next video.
 - [ ] Day 7: stuck video check.
-- [ ] Cleanup: trash the leftover files in the video's Drive folder (old versions, samples, option reels, extra thumbnails, temp sources, review copies, the smaller upload copy). Keep only the seven main files (final video, final thumbnails, script, dossier, editor notes, final voiceover and credits). Test and working files are never uploaded.
+- [ ] Cleanup: trash the leftover files in the video's Drive folder (old versions, samples, option reels, thumbnails that never went live, temp sources, review copies, the smaller upload copy). Keep only the seven main files (final video, final thumbnails, script, dossier, editor notes, final voiceover and credits). Test and working files are never uploaded. Every thumbnail that has been live on YouTube stays, even if it was replaced or lost a test.
 - [ ] DSP TRAVEL: once the video is public and the finals are confirmed on Drive (final video the same size in bytes, checked with Google itself), its folder on the drive is deleted, after the playbook's checks.
 - [ ] Post-mortem, with any new candidate rules for Dan.
 
