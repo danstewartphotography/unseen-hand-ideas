@@ -79,7 +79,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Check before showing:** AI-tell sweep at full size (hands, eyes, teeth, crowd faces, warped signs), then each concept next to its model and in a phone-size feed mockup among real thumbnails. Fix every weakness first.
 - **Learn from the verdict:** log what Dan picks and every reason he gives for a rejection in `docs/channels/thumbnail-log.md` so the next round starts higher.
 - **Show them in the chat first (Dan, Dec 19, 2026):** post the thumbnail images in the chat for Dan to review. Nothing goes to Drive until he approves.
-- **Once he approves, save finals to the video's Drive "Thumbnails" folder** and delete the versions that never went live.
+- **Once he approves, save finals to the video's Drive "Thumbnails" folder** and delete the versions he didn't pick, unless they've been live.
 - **Every thumbnail that has been live stays in that folder (Dan, Dec 24, 2026, every channel),** including Test & Compare versions and ones later replaced. Never trash them, even in a cleanup. Before replacing a live thumbnail, make sure a copy is saved there.
 - **A/B test the finals** with YouTube's Test & Compare from upload, and let YouTube pick the winner. Judge by the benchmarks below after 72 hours.
 
