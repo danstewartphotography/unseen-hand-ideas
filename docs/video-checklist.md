@@ -26,7 +26,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 
 ## 3. Thumbnail (from the same model video)
 - [ ] Built from the same model as the title, and placed side by side with it: composition, font (the model's exact font), color grade and text style all match the model's quality, with only the subject changed. Checked at phone size in a feed mockup, and no AI tells (hands, eyes, warped text).
-- [ ] The whole thumbnail, text included, was made in Codex (ChatGPT only if Codex couldn't run, and Dan was told). It uses the model's idea without being a near-copy, and it was made fresh, not re-edited over and over.
+- [ ] The whole thumbnail, text included, was made in Codex (ChatGPT only if Codex couldn't run, and Dan was told). It is as close to the model as possible, adapted to our topic, with none of the model's own photos, artwork or logos, and it was made fresh, not re-edited over and over.
 - [ ] Any famous face has an obvious link to the topic.
 - [ ] Real people are real photos, never AI faces. Anything AI-made (objects, scenes) looks real; nothing obviously AI.
 - [ ] Contrast: the subject stands out from the background; text has a heavy shadow.
