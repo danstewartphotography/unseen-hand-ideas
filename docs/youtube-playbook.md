@@ -28,7 +28,8 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Faces:** use a face when the script is about a specific person or a famous person comes up in it.
 - **Contrast:** the subject must stand out from the background (thick outline or shadow, or a darkened or blurred background). Text needs a heavy shadow to read on a phone.
 - **Thumbnail text adds something new**, never a word already in the title.
-- **Take the title and thumbnail from the same model video:** one proven outlier gives both. Use its title with our subject swapped in, and build the thumbnail from its thumbnail's idea, changing the scene so it is never a near-copy: fewer, bigger elements, realistic skin, upscaled, 16:9.
+- **Take the title and thumbnail from the same model video:** one proven outlier gives both. Every title we offer, spare options included, is a model's title adapted to our content (Dan, Dec 25, 2026): keep its structure and hook word, and swap in our subject. Then build the thumbnail from its thumbnail's idea, changing the scene so it is never a near-copy: fewer, bigger elements, realistic skin, upscaled, 16:9.
+- **Search YouTube for each title before showing it (Dan, Dec 25, 2026, every channel).** If a near-identical video on the same topic has about 50,000 or more views, reword ours, keeping the model title's structure.
 - **Famous faces (Dan, Dec 23, 2026):** only when viewers would instantly see why the person fits the topic. Use the most recognizable one.
 - **No risky symbols.** Avoid symbols YouTube may hide (such as swastikas).
 - **Don't give the payoff away in the title.** If few people know the person, lead with the story's tension, not their name.
@@ -79,6 +80,10 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Check before showing:** AI-tell sweep at full size (hands, eyes, teeth, crowd faces, warped signs), then each concept next to its model and in a phone-size feed mockup among real thumbnails. Fix every weakness first.
 - **Learn from the verdict:** log what Dan picks and every reason he gives for a rejection in `docs/channels/thumbnail-log.md` so the next round starts higher.
 - **Show them in the chat first (Dan, Dec 19, 2026):** post the thumbnail images in the chat for Dan to review. Nothing goes to Drive until he approves.
+- **Show the options three ways (Dan, Dec 23 and 25, 2026, every channel):**
+  1. **Model sheet:** each of our thumbnails next to its model. Above the model: its channel name and its video title. With ours: our title, adapted from that one.
+  2. **ClickLab mockup:** each thumbnail with its title in the free mockup tool (ClickLab), checked in the Home, Search, Up Next and Mobile views. The link is kept privately in the project notes, since this repo is public.
+  3. **Each thumbnail on its own,** full size.
 - **Once he approves, save finals to the video's Drive "Thumbnails" folder** and delete the versions he didn't pick, unless they've been live.
 - **Every thumbnail that has been live stays in that folder (Dan, Dec 24, 2026, every channel),** including Test & Compare versions and ones later replaced. Never trash them, even in a cleanup. Before replacing a live thumbnail, make sure a copy is saved there.
 - **A/B test the finals** with YouTube's Test & Compare from upload, and let YouTube pick the winner. Judge by the benchmarks below after 72 hours.
