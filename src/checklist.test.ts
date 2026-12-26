@@ -217,7 +217,7 @@ describe("Dan's process rules from Dec 23 apply to every channel", () => {
     });
     it.each([
         ["revisions are colored until approved", /every revision marks its new words in color.*comes off once he approves/],
-        ["thumbnails borrow the idea", /Borrow the idea, don't copy it/],
+        ["thumbnails stay close to the model", /Stay as close to the model as possible.*Change only what our topic needs/],
         ["thumbnails start over", /Start over, don't re-edit/],
         ["famous faces need an obvious link", /instantly see why the person fits the topic/],
         ["voice stays full quality", /WAV in, WAV out/],
@@ -283,6 +283,10 @@ describe("thumbnail options are shown three ways, with titles from the models (D
     it("a title too close to a big video on the same topic is reworded", () => {
         expect(playbook).toMatch(/Search YouTube for each title.*near-identical video on the same topic has about 50,000 or more views, reword/);
         expect(sections.get("Title")).toMatch(/Each title searched on YouTube.*50,000\+ views was reworded/);
+    });
+    it("no rule still asks for a changed scene", () => {
+        expect(playbook).not.toMatch(/never a near-copy|change the scene|changing the scene/i);
+        expect(sections.get("Thumbnail")).toMatch(/as close to the model as possible, adapted to our topic/);
     });
     it("the model sheet names the model's channel and title", () => {
         expect(playbook).toMatch(/\*\*Model sheet:\*\* each of our thumbnails next to its model\. Above the model: its channel name and its video title/);
