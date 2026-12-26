@@ -1,12 +1,12 @@
 # Unseen Hand idea bank: status
 
-_Generated 2026-12-24 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
+_Generated 2026-12-26 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
 
-**22** published · **9** in the queue · **33** in backlog · **1** on hold · **9** skipped
+**22** published · **10** in the queue · **33** in backlog · **1** on hold · **9** skipped
 
 ## Needs Dan's attention
 
-- No missed date windows.
+- "How A Christmas Carol Reinvented Christmas" missed its window (2026-12-25). Move it to next year's window.
 
 ## Production queue
 
@@ -21,6 +21,7 @@ _Generated 2026-12-24 from the files in `ideas/`. Don't edit by hand; run `npm r
 | 30 | Why It's Still a Crime to Make Whiskey at Home | Faith & Power | F | strong | any time |
 | 31 | Billy Sunday Left Pro Baseball. Then He Drew Millions. | Pulpit & Scandal | C | moderate | 2027-03-20 to 2027-03-31 |
 | 49 | How the Ten Commandments Got Back Into Schools | Faith & Power | E | strong | any time |
+| 50 | Madalyn Murray O'Hair: The Atheist Who Vanished | Faith Under Pressure | A | strong | any time |
 
 ## Backlog (best proof first)
 
