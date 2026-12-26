@@ -1,12 +1,12 @@
 # Unseen Hand idea bank: status
 
-_Generated 2026-12-24 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
+_Generated 2026-12-26 from the files in `ideas/`. Don't edit by hand; run `npm run report`._
 
 **22** published · **10** in the queue · **33** in backlog · **1** on hold · **9** skipped
 
 ## Needs Dan's attention
 
-- No missed date windows.
+- "How A Christmas Carol Reinvented Christmas" missed its window (2026-12-25). Move it to next year's window.
 
 ## Production queue
 
