@@ -12,7 +12,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Name the emotion.** Every idea states the feeling it gives the viewer (anger, awe, fear, hope, outrage, feeling smart). An idea that leaves people bored is dropped.
 - **Not overplayed.** Best is a story YouTube hasn't covered. If it has been covered a lot, the idea needs one fresh angle: a smaller story inside the big one, the opposite side of the argument, a new argument, or new information since the big videos came out.
 - **Mass market.** Prefer subjects most people recognize, told through a part of their story most people don't know.
-- **Exact-title check.** Search the exact title on YouTube before committing. If a big video already uses it, rewrite the title or drop the idea. A small, low-view match is fine.
+- **Search YouTube for each title before showing it (Dan, Dec 25, 2026, every channel).** If a near-identical video on the same topic has about 50,000 or more views, reword ours, keeping the model title's structure, or drop the idea. A small, low-view match is fine.
 - **Proven packaging first.** It's fine to start from a title and thumbnail that already worked and brainstorm many topics that fit it. Keep only titles that read naturally and fit the pattern's logic, and still follow the channel's rotation rules, unless the pattern runs as a proven series (see Packaging).
 - **Brainstorm ideas and write scripts with Claude,** not other AI tools. Check demand with YouTube, Google Trends, YouTube Studio and vidIQ. **vidIQ (Dan, Dec 23, 2026):** every channel can use it freely, without asking, for research and anything else except making content (no titles, scripts, thumbnails, voiceovers, music or video from it). It's connected to Statistically Speaking only, so that's the one channel whose own private stats it can read; the others get theirs from YouTube Studio.
 - **Thumbnails are made in Codex** (see "Making the thumbnail"), never by a paid designer.
@@ -28,7 +28,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Faces:** use a face when the script is about a specific person or a famous person comes up in it.
 - **Contrast:** the subject must stand out from the background (thick outline or shadow, or a darkened or blurred background). Text needs a heavy shadow to read on a phone.
 - **Thumbnail text adds something new**, never a word already in the title.
-- **Take the title and thumbnail from the same model video:** one proven outlier gives both. Use its title with our subject swapped in, and build the thumbnail from its thumbnail's idea, changing the scene so it is never a near-copy: fewer, bigger elements, realistic skin, upscaled, 16:9.
+- **Take the title and thumbnail from the same model video:** one proven outlier gives both. Every title we offer, spare options included, is a model's title adapted to our content (Dan, Dec 25, 2026): keep its structure and hook word, and swap in our subject. Then build the thumbnail as close to the model's as possible, adapted to our topic (see "Making the thumbnail"): big, clear elements, realistic skin, upscaled, 16:9.
 - **Famous faces (Dan, Dec 23, 2026):** only when viewers would instantly see why the person fits the topic. Use the most recognizable one.
 - **No risky symbols.** Avoid symbols YouTube may hide (such as swastikas).
 - **Don't give the payoff away in the title.** If few people know the person, lead with the story's tension, not their name.
@@ -69,7 +69,7 @@ General rules Dan approved from his course and testing. They apply to **every ch
 ## Making the thumbnail
 - **Codex makes the whole thumbnail, text included (Dan, Dec 16 and 23, 2026)** (chatgpt.com/codex, on Dan's ChatGPT plan). Claude finds the models, writes the concepts and the Codex requests, and checks the results. Claude never builds a thumbnail or adds text in code; this wins over the `model-matched-thumbnails` skill, whose other steps still apply. Start once the idea is locked, before the script: the title and thumbnail come out of this step together. The first set Dan sees should be good enough to post, so Claude does the rejecting first.
 - **ChatGPT is only the backup (Dan, Dec 23, 2026):** when Codex can't run, such as when Dan's Mac is locked. Tell him when it was used.
-- **Borrow the idea, don't copy it (Dan, Dec 23, 2026):** keep what makes the model work and change the scene. Never a near-copy.
+- **Stay as close to the model as possible (Dan, Dec 25, 2026, every channel; replaces "borrow the idea, don't copy it"):** keep its scene, layout, crop, positions, colors and text spot. Change only what our topic needs: the subject and the words. Make every part fresh; never reuse the model's own photo, artwork or logo.
 - **Start over, don't re-edit (Dan, Dec 23, 2026):** when a thumbnail needs real changes, make a fresh one. Editing the same image again and again turns it blurry.
 - **Start from the course models.** Dan's course doc of proven title and thumbnail models (the link is kept privately in the project notes, since the doc is confidential and this repo is public) is the first place to look. Pick the models whose title template fits the video and build pairs from them, as close to the original as possible in style and substance (the same emotion). Only if none of them fit the video, run the wider search below.
 - **Models:** about 1M+ views, or 3x+ their channel's median, posted within about 2 years, and a composed scene where something is happening (never plain photo + text, plain maps or flat charts). Look at every model image before judging it. Take the title template from the same model.
@@ -79,7 +79,12 @@ General rules Dan approved from his course and testing. They apply to **every ch
 - **Check before showing:** AI-tell sweep at full size (hands, eyes, teeth, crowd faces, warped signs), then each concept next to its model and in a phone-size feed mockup among real thumbnails. Fix every weakness first.
 - **Learn from the verdict:** log what Dan picks and every reason he gives for a rejection in `docs/channels/thumbnail-log.md` so the next round starts higher.
 - **Show them in the chat first (Dan, Dec 19, 2026):** post the thumbnail images in the chat for Dan to review. Nothing goes to Drive until he approves.
-- **Once he approves, save finals to the video's Drive "Thumbnails" folder** and delete the unused versions.
+- **Show the options three ways (Dan, Dec 23 and 25, 2026, every channel):**
+  1. **Model sheet:** each of our thumbnails next to its model. Above the model: its channel name and its video title. With ours: our title, adapted from that one.
+  2. **ClickLab mockup:** each thumbnail with its title in the free mockup tool (ClickLab), checked in the Home, Search, Up Next and Mobile views. The link is kept privately in the project notes, since this repo is public.
+  3. **Each thumbnail on its own,** full size.
+- **Once he approves, save finals to the video's Drive "Thumbnails" folder** and delete the versions he didn't pick, unless they've been live.
+- **Every thumbnail that has been live stays in that folder (Dan, Dec 24, 2026, every channel),** including Test & Compare versions and ones later replaced. Never trash them, even in a cleanup. Before replacing a live thumbnail, make sure a copy is saved there.
 - **A/B test the finals** with YouTube's Test & Compare from upload, and let YouTube pick the winner. Judge by the benchmarks below after 72 hours.
 
 ## Editing
@@ -131,15 +136,20 @@ General rules Dan approved from his course and testing. They apply to **every ch
   1. Through the shared job list (`submit.py export --two-pass`), make an **upload copy under 950 MB** (1080p, the best quality that fits) next to the final. Zapier runs out of space on 2 GB files; 911 MB worked. Never overwrite the full-quality final on DSP TRAVEL. A final already under 950 MB needs no copy.
      - **Quality floor (Dan, Dec 19, 2026: never trade quality for the upload):** same size and frame rate as the final, two-pass H.264 High, audio 384 kbps, and video at **10 Mbps or higher** (YouTube recommends 8 for 1080p at 30 fps). Use as much of the 950 MB as the length allows; a 10-minute video gets about 12 Mbps.
      - Make the copy from the full-quality final, never from a preview or an earlier copy. Compare a few busy moments side by side with the final before uploading.
-     - **If it can't meet the floor** (over about 12 minutes at 1080p 30 fps, or any 4K or 60 fps video that won't fit), don't squeeze it. Tell Dan and upload the full-quality final through Studio, where he picks the file.
+     - **If it can't meet the floor** (over about 12 minutes at 1080p 30 fps, or any 4K or 60 fps video that won't fit), don't squeeze it. Tell Dan and load the full-quality final with the backup below.
   2. Copy the full-quality final and the upload copy into **that video's own project folder** in Google Drive (only after Dan approves the video), through the Mac's synced Google Drive folder (not the Drive connector, which stops at about 7.5 MB). There is no separate upload folder. Wait until Drive shows the full file size.
-  - **Only the main files go to Google Drive (Dan, Dec 23, 2026; the same list on every channel):** final video, final thumbnails, script, dossier, editor notes, final voiceover and credits. Nothing else: no test files, samples, footage, working files or old versions. Those stay in the video's folder on DSP TRAVEL. When a new version replaces a main file, trash the old one Claude put there.
+  - **Only the main files go to Google Drive (Dan, Dec 23, 2026; the same list on every channel):** final video, final thumbnails, script, dossier, editor notes, final voiceover and credits. Nothing else: no test files, samples, footage, working files or old versions. Those stay in the video's folder on DSP TRAVEL. When a new version replaces a main file, trash the old one Claude put there, except a thumbnail that has been live: those stay.
     - **Coach copies (Dan, Dec 23, 2026; only on a channel with coach review):** script versions the coaches need do go to Drive, because they get a link. Videos don't: a **low-resolution copy with good sound** (at least 160 kb/s stereo) is uploaded straight into the coach post. If that upload fails, put the low-resolution copy in the video's Drive folder, post its link, and trash it once the video is live. Only the finished video goes to Drive in full quality, once.
     - **The smaller YouTube upload copy** only passes through: trash it once the upload is checked.
     - The final voiceover is one WAV and one MP3.
   3. With the Zapier connector, run the workflow **"YouTube Upload - <channel name>"** with `driveFileId` and `title`. It only uploads to that channel, always as a **private draft**, without notifying subscribers. If it is slow or errors, look at the channel's newest uploads before running it again, so there are no duplicates.
   4. Fill in description, tags, thumbnails, the next-video box and schedule in Studio as usual. Nothing goes public without Dan's OK.
-  - **No workflow with this channel's name yet?** Tell Dan once that the channel needs its one-time Zapier sign-in. Until then, fall back to Studio's picker and say plainly that he has to pick the file.
+  - **Backup when Zapier refuses or the file is too big for it (Dan, Dec 23, 2026, every channel):** Claude loads the file into Studio itself; Dan doesn't drag it in.
+    - First check the channel's newest uploads, so there's no duplicate. The Mac must be on with Chrome open.
+    - On the Mac, a Remote Control session runs `VP Editor/_vp_tools/yt_handoff_serve.py "<final video>"`. If port 8765 is busy, use another port and leave the other program alone.
+    - In the Studio tab, a clicked button opens the script's page, which hands the file to Studio, and Claude puts it into the upload window. Then stop the server and close the tabs.
+    - Only if this fails too, ask Dan to pick the file. (Tested Dec 23 up to handing a 902 MB file to Studio; starting a real upload this way is not tested yet.)
+  - **No workflow with this channel's name yet?** Tell Dan once that the channel needs its one-time Zapier sign-in. Until then, use the backup below.
   - **Don't use `_youtube_upload/upload.py`.** Its Google app has no YouTube audit on record, and YouTube can lock videos from unaudited apps as private with no appeal.
 - **Check the channel first:** Chrome often opens on another channel. Switch at youtube.com/account to this channel.
 - **Close your Chrome tabs and end the tab group as soon as you're done** (Studio, Drive, Codex, Skool, Adobe, everything). The full rule is "Leave Dan's Chrome clean" in `AGENTS.md`.

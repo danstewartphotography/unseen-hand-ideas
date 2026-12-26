@@ -115,6 +115,13 @@ describe("Dan's after-launch and recurring checks are on the list", () => {
         expect(after).toMatch(/72 hours.*4\.5%.*30-second hold/);
     });
     it("day-7 stuck video check", () => expect(after).toMatch(/Day 7: stuck video check/));
+    it("thumbnails that have been live stay on Drive", () => {
+        expect(playbook).toMatch(/Every thumbnail that has been live stays in that folder .*every channel\),\*\* including Test & Compare versions and ones later replaced\. Never trash them/);
+        expect(playbook).toMatch(/trash the old one Claude put there, except a thumbnail that has been live/);
+        expect(playbook).not.toContain("delete the unused versions");
+        expect(after).toMatch(/Every thumbnail that has been live on YouTube stays/);
+        expect(after).not.toContain("extra thumbnails");
+    });
     it("Drive folder cleanup", () => expect(after).toMatch(/Cleanup: trash the leftover files/));
     it("Drive keeps only the seven main files", () => {
         expect(after).toMatch(/Keep only the seven main files \(final video, final thumbnails, script, dossier, editor notes, final voiceover and credits\)\. Test and working files are never uploaded/);
@@ -147,6 +154,11 @@ describe("the video file goes up through Zapier", () => {
         expect(playbook).toMatch(/video at \*\*10 Mbps or higher\*\*/);
         expect(playbook).toMatch(/If it can't meet the floor.*don't squeeze it/);
         expect(sections.get("Upload")).toMatch(/Upload copy meets the playbook's quality floor/);
+    });
+    it("if Zapier refuses, Claude loads the file into Studio before asking Dan to pick it", () => {
+        expect(playbook).toMatch(/Backup when Zapier refuses or the file is too big.*every channel\):\*\* Claude loads the file into Studio itself/);
+        expect(playbook).toContain("Only if this fails too, ask Dan to pick the file.");
+        expect(playbook).not.toContain("where he picks the file");
     });
     it("the old Mac script is never used", () => {
         expect(playbook).toContain("Don't use `_youtube_upload/upload.py`.");
@@ -205,7 +217,7 @@ describe("Dan's process rules from Dec 23 apply to every channel", () => {
     });
     it.each([
         ["revisions are colored until approved", /every revision marks its new words in color.*comes off once he approves/],
-        ["thumbnails borrow the idea", /Borrow the idea, don't copy it/],
+        ["thumbnails stay close to the model", /Stay as close to the model as possible.*Change only what our topic needs/],
         ["thumbnails start over", /Start over, don't re-edit/],
         ["famous faces need an obvious link", /instantly see why the person fits the topic/],
         ["voice stays full quality", /WAV in, WAV out/],
@@ -260,5 +272,27 @@ describe("Claude leaves Dan's Chrome clean (Dan, Dec 16 and 23, 2026)", () => {
     });
     it("is a checklist step, not only a rule", () => {
         expect(sections.get("Every step that used Chrome")).toMatch(/tab group is gone/);
+    });
+});
+
+describe("thumbnail options are shown three ways, with titles from the models (Dan, Dec 23 and 25, 2026)", () => {
+    it("every title option is a model's title adapted to our content", () => {
+        expect(playbook).toMatch(/Every title we offer, spare options included, is a model's title adapted to our content/);
+        expect(sections.get("Title")).toMatch(/The same goes for every spare title option/);
+    });
+    it("a title too close to a big video on the same topic is reworded", () => {
+        expect(playbook).toMatch(/Search YouTube for each title.*near-identical video on the same topic has about 50,000 or more views, reword/);
+        expect(sections.get("Title")).toMatch(/Each title searched on YouTube.*50,000\+ views was reworded/);
+    });
+    it("no rule still asks for a changed scene", () => {
+        expect(playbook).not.toMatch(/never a near-copy|change the scene|changing the scene/i);
+        expect(sections.get("Thumbnail")).toMatch(/as close to the model as possible, adapted to our topic/);
+    });
+    it("the model sheet names the model's channel and title", () => {
+        expect(playbook).toMatch(/\*\*Model sheet:\*\* each of our thumbnails next to its model\. Above the model: its channel name and its video title/);
+    });
+    it("there is a ClickLab mockup and each thumbnail alone", () => {
+        expect(playbook).toMatch(/\*\*ClickLab mockup:\*\*.*\n.*\*\*Each thumbnail on its own,\*\*/);
+        expect(sections.get("Thumbnail")).toMatch(/Options shown three ways: a model sheet .*ClickLab mockup, and each thumbnail on its own/);
     });
 });
