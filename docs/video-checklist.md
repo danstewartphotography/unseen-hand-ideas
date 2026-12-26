@@ -17,11 +17,11 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] Repo tests pass (`npm test`) and `npm run report` is run after the idea file is added or moved.
 
 ## 2. Title (from the model video)
-- [ ] Models: the course model doc checked first. Only if none fit: million-view composed-scene models found, 10+ concepts written and scored (lowest of four lines decides, pass bar 8), and the best 3 shown. The chosen model is one proven outlier video. Its title and its thumbnail are used together: the title is the model's title with our subject swapped in, keeping its structure and its hook word.
+- [ ] Models: the course model doc checked first. Only if none fit: million-view composed-scene models found, 10+ concepts written and scored (lowest of four lines decides, pass bar 8), and the best 3 shown. The chosen model is one proven outlier video. Its title and its thumbnail are used together: the title is the model's title with our subject swapped in, keeping its structure and its hook word. The same goes for every spare title option.
 - [ ] Reads naturally for our subject and keeps the model's logic; nothing forced in to fit.
 - [ ] Under 60 characters; title-shape and lane rotation pass (repo tests), unless it runs as a proven series.
 - [ ] Every number in it matches its source exactly.
-- [ ] Exact-title search on YouTube: no big video already uses our version.
+- [ ] Each title searched on YouTube: any with a near-identical video on the same topic at about 50,000+ views was reworded.
 - [ ] Payoff not given away; a little-known person is led with the tension, not the name.
 
 ## 3. Thumbnail (from the same model video)
@@ -34,6 +34,7 @@ Each check points to the rule it enforces. The rule lives in `docs/youtube-playb
 - [ ] The most recognizable face of the subject; no symbols YouTube may hide.
 - [ ] At least 1280×720, 16:9, upscaled; each option keeps its letter from first sheet to finals. Finals beyond the top pick still suit the locked title.
 - [ ] CC photo credits written down for the description; thumbnails posted in the chat for Dan to review, and saved to the video's Drive "Thumbnails" folder only after he approves.
+- [ ] Options shown three ways: a model sheet (ours next to its model, with the model's channel name and title, and our title adapted from it), a ClickLab mockup, and each thumbnail on its own.
 
 ## 4. Script
 - [ ] Fact check: every number, date, name, place and quote is listed with its source link, and each one is checked against that source. Anything unconfirmed is fixed or cut, never left in.

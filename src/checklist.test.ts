@@ -274,3 +274,21 @@ describe("Claude leaves Dan's Chrome clean (Dan, Dec 16 and 23, 2026)", () => {
         expect(sections.get("Every step that used Chrome")).toMatch(/tab group is gone/);
     });
 });
+
+describe("thumbnail options are shown three ways, with titles from the models (Dan, Dec 23 and 25, 2026)", () => {
+    it("every title option is a model's title adapted to our content", () => {
+        expect(playbook).toMatch(/Every title we offer, spare options included, is a model's title adapted to our content/);
+        expect(sections.get("Title")).toMatch(/The same goes for every spare title option/);
+    });
+    it("a title too close to a big video on the same topic is reworded", () => {
+        expect(playbook).toMatch(/Search YouTube for each title.*near-identical video on the same topic has about 50,000 or more views, reword/);
+        expect(sections.get("Title")).toMatch(/Each title searched on YouTube.*50,000\+ views was reworded/);
+    });
+    it("the model sheet names the model's channel and title", () => {
+        expect(playbook).toMatch(/\*\*Model sheet:\*\* each of our thumbnails next to its model\. Above the model: its channel name and its video title/);
+    });
+    it("there is a ClickLab mockup and each thumbnail alone", () => {
+        expect(playbook).toMatch(/\*\*ClickLab mockup:\*\*.*\n.*\*\*Each thumbnail on its own,\*\*/);
+        expect(sections.get("Thumbnail")).toMatch(/Options shown three ways: a model sheet .*ClickLab mockup, and each thumbnail on its own/);
+    });
+});
